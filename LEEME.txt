@@ -1,26 +1,94 @@
-MUSICA ARCANUM — V0.1.1 · El bosque de los ecos
-Actualización de combate y protección.
+MUSICA ARCANUM — V0.2.0
+ORFEO · EL DESCENSO A LOS INFIERNOS
+============================================================
 
-Para jugar, abre index.html en un navegador moderno o sustituye el index.html
-de tu repositorio de GitHub Pages por el de este paquete. No requiere dependencias.
-Controles: izquierda/derecha, arriba o espacio (saltar), X (disparar), E (cofre),
-Esc (pausa). En móvil, utiliza los controles táctiles; mejor en horizontal.
+ACTUALIZACIÓN EN GITHUB PAGES
+1. Descarga y descomprime el ZIP.
+2. En tu repositorio existente, entra en la carpeta raíz (o donde
+   esté publicado el index.html de la versión anterior).
+3. Add file > Upload files; sube el index.html descomprimido
+   para reemplazar el anterior. LEEME.txt es opcional.
+4. Commit changes en la misma rama que sirve GitHub Pages.
+5. Espera a que termine el despliegue (Actions / Pages).
+6. Abre tu URL habitual. Debe mostrar V0.2.0. Si ves V0.1.2,
+   recarga o abre una pestaña privada.
+No hace falta cambiar Pages ni crear un repositorio nuevo.
+El juego es autocontenido, sin dependencias externas para jugar.
 
-NOVEDADES
-- Tres escudos turquesa recogibles por contacto. Solo puedes llevar uno a la vez.
-- Bloquea un impacto de contacto o proyectil, también del jefe. Se rompe al
-  hacerlo, sin consumir una vida. Caer al vacío no consume el escudo, pero sí
-  una vida; la protección restante se conserva al volver al punto de control.
-- Indicador de escudo en pantalla y aura visible alrededor del personaje.
-- Resistencia de caminantes/murciélagos/hechiceros:
-  Aprendiz: 1/1/2. Disparan los hechiceros.
-  Arcade: 2/2/3. Disparan hechiceros y murciélagos.
-  Recreativa: 3/3/4. Disparan los tres tipos, con mayor velocidad y cadencia.
-- Señal visual antes de disparar y pequeñas marcas rosas de vida restante.
-- Las puertas cerradas bloquean los proyectiles enemigos.
-- Se mantienen el escenario, jefe, preguntas, recompensas de cofres, banda
-  sonora original, controles y récord local de la V0.1.0.
+CAMPAÑA DE SEIS CAPÍTULOS
+I. El descenso al Aqueronte — Caronte.
+II. Las puertas del Hades — Cerbero.
+III. El trono de los muertos — Hades (prueba de persuasión musical).
+IV. Los prados de Asfódelos — Erinia.
+V. El sendero de la duda — Coro de sombras.
+VI. La última puerta del Tártaro — Diablo del Abismo.
 
-Validación: pruebas automatizadas del motor con las nuevas mecánicas y las
-anteriores; comprobación del inicio y recogida del escudo en Chrome.
-Pendiente: partida manual completa y ajuste fino de dificultad en iPhone/Safari.
+En cada capítulo: plataformas, enemigos, escudos, cofres,
+dos sellos musicales y jefe con dos fases de protección.
+Los enemigos seleccionados dejan páginas de partitura. Los
+jefes conceden 4–6 páginas por victoria. Las notas flotantes
+siguen dando puntos de arcade, no páginas.
+
+MERCADO ENTRE CAPÍTULOS (después de I a V)
+Égida de Atenea — 4 páginas por mejora; escudo máximo 3 impactos.
+Salto de Hermes — 6; doble salto (pulsar salto otra vez en el aire).
+Lira de Apolo — 5; disparo más rápido.
+Cuerdas de oro — 8; doble daño de cada nota.
+Favor de Calíope — 5 por mejora; máximo dos niveles de vida extra.
+Ambrosía — 2; cura una vida.
+Óbolo protector — 2; recarga el escudo.
+Las compras son permanentes durante la campaña, no entre
+campañas nuevas. Puedes continuar sin gastar nada. La vida y
+escudos restantes se conservan; el mercado permite recuperarlos.
+
+GUARDADO Y REGRESO
+Se guarda localmente al entrar a un capítulo y en el mercado,
+incluidas las compras. Continuar campaña recupera ese punto.
+Al perder se puede reintentar el capítulo desde su inicio,
+con el saldo y las mejoras que tenía al comenzarlo. No se guarda
+en mitad de un nivel. Una nueva aventura sustituye la anterior.
+El récord arcade anterior se conserva.
+
+En el capítulo V las zonas de tentación están señalizadas.
+Si mantienes izquierda durante 24 fotogramas de juego en una
+zona, Orfeo mira atrás y Eurídice desaparece. Una pulsación breve
+permite corregir la trayectoria. Si se rompe la promesa,
+la aventura continúa: la victoria en el combate final ofrece
+una última oportunidad de recuperarla. Si se pierde ese combate,
+hay un desenlace adverso y la opción de reintentar el capítulo.
+Esta mecánica es una adaptación, no un hecho del mito.
+
+CONTROLES
+Teclado: flechas/AD, salto arriba/espacio/W, disparar X/J,
+abrir cofre E/K. Táctil: botones independientes; se mantienen
+las correcciones de V0.1.2 contra desplazamiento y zoom durante
+el juego. Recomendado jugar en horizontal en móvil.
+
+EDUCACIÓN
+56 preguntas (28 de 1.º ESO y 28 de 2.º ESO, o modo mixto),
+con explicaciones y algunos ejemplos auditivos. Se han añadido
+contenidos sobre la lira, la ópera y Orfeo en Monteverdi y Gluck.
+
+FUENTES DEL MITO Y LICENCIAS
+Pseudo-Apolodoro, Biblioteca I, 3, 2:
+https://www.theoi.com/Text/Apollodorus1.html
+Ovidio, Metamorfosis X, 1–85:
+https://ovid.lib.virginia.edu/book10.html
+Virgilio, Geórgicas IV, 453–527:
+https://www.yorku.ca/pswarney/Texts/vergil-georgics-4.htm
+La tradición difiere sobre la paternidad de Orfeo (Eagro o Apolo).
+El mito clásico acaba con la pérdida de Eurídice. Los combates,
+el mercader, la Erinia como guardiana de Eurídice, el Diablo del
+Abismo (no es el propio Hades), las voces que tientan y el final
+alternativo son licencias narrativas del juego.
+El apartado EL MITO del menú lo explica.
+
+VALIDACIÓN
+Pruebas automatizadas del motor: 6 capítulos, 12 sellos,
+12 fases de jefe y preguntas, recompensas, recogida, compras,
+límites, escudos, doble salto, reintento, guardado/recuperación,
+finales alternativos y 47 saltos de hueco sin mejoras.
+También pruebas de multitáctil simultáneo, eventos de cancelación,
+pausa y rotación. Introducción y juego inicial probados en Chrome.
+Pendiente: partida humana completa en iPhone/Safari y afinación
+del equilibrio de dificultad mediante partidas reales.
