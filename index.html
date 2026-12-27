@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#141226"><title>Musica Arcanum · V0.2.0</title>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#141226"><title>Musica Arcanum · V0.2.1</title>
 <style>
 :root{color-scheme:dark;--ink:#13101f;--panel:#201b32;--line:#5a456e;--gold:#ffcf77;--mint:#83dfbe;--muted:#bcb2d0;--pink:#fa8daa}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#100f1c;color:#fff4d7;font-family:ui-monospace,SFMono-Regular,Consolas,"Courier New",monospace}body{background:radial-gradient(ellipse at 50% 0,#27213e 0,#100f1c 60%);padding:14px max(10px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));overscroll-behavior:none}button,select{font:inherit}button{cursor:pointer;touch-action:manipulation;color:#fff4d7;background:#302742;border:2px solid #6c5584;padding:9px 13px;border-radius:3px;box-shadow:0 3px #100d18;font-weight:bold}button:hover,button:focus-visible{border-color:var(--gold);outline:0;background:#433453}button:active{transform:translateY(2px);box-shadow:none}button:disabled{opacity:.55;cursor:default}select{background:#211c34;color:#fff4d7;padding:8px;border:1px solid #7b6393;border-radius:2px;max-width:100%}.wrap{max-width:1120px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.brand{font-weight:900;color:var(--gold);letter-spacing:1px;font-size:clamp(12px,2.1vw,19px)}.tools{display:flex;gap:6px;align-items:center}.tools button{padding:7px 9px;font-size:12px}.frame{position:relative;background:#090914;border:3px solid #66517b;box-shadow:0 0 0 4px #1e1830,0 10px 40px #0009;overflow:hidden}.frame canvas{width:100%;display:block;aspect-ratio:16/9;image-rendering:pixelated;background:#17162e;touch-action:none}.scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#08071926 0px,#08071926 1px,transparent 1px,transparent 4px);opacity:.28}.overlay{position:absolute;inset:0;background:#0d0b1bd6;display:flex;align-items:center;justify-content:center;padding:12px;z-index:5;overflow:auto}.overlay[hidden]{display:none!important}.panel{width:min(650px,95%);max-height:100%;overflow:auto;background:linear-gradient(150deg,#292139,#1d192c);border:2px solid #a48ac0;box-shadow:5px 5px #090812,inset 0 0 0 3px #34283f;padding:clamp(12px,2.3vw,26px)}.startpanel{text-align:center;background:#16132cea;border:2px solid #c69b6b}.eyebrow{font-size:12px;color:var(--mint);letter-spacing:2px;font-weight:bold;text-transform:uppercase}.game-title{font-size:clamp(32px,6.8vw,82px);font-weight:1000;line-height:.9;letter-spacing:-.07em;margin:12px 0;color:var(--gold);text-shadow:3px 3px #a95f64,6px 6px #40293e,-1px -1px #fff4bc}.game-title span{display:block;color:#ffaf95;font-size:.69em;letter-spacing:.08em;text-shadow:3px 3px #814159,5px 5px #40293e}.subtitle{font-size:clamp(12px,1.8vw,16px);color:#e2c7af;margin:10px 0 16px}.config{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;text-align:left;margin:12px 0}.config label{font-size:12px;display:grid;gap:4px;color:#ded0e8}.primary{background:#a96842;border-color:#ffc986;color:#fff9e6;box-shadow:0 4px #502d2b;padding:12px 22px}.primary:hover{background:#c0804d}.startpanel .help{margin:12px 0 0;font-size:11px;color:#c6bbd1;line-height:1.55}.panel h2{color:var(--gold);font-size:clamp(18px,3vw,29px);margin:7px 0 10px;line-height:1.2}.question{font-size:clamp(14px,2.1vw,19px);font-weight:bold;line-height:1.4;margin:12px 0}.answers{display:grid;gap:7px}.answers button{text-align:left;font-size:clamp(12px,1.6vw,16px);padding:10px;line-height:1.25}.answers button.good{border-color:#82ebbc;background:#205443}.answers button.bad{border-color:#fa8daa;background:#6c3044}.feedback{margin:10px 0;font-size:13px;line-height:1.4;color:#e3def3}.feedback.ok{color:#a5f2c7}.feedback.no{color:#ffb5c5}.foot{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.hudnote{font-size:11px;color:var(--muted);line-height:1.5}.touch{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;touch-action:none;user-select:none;-webkit-user-select:none}.cluster{display:flex;gap:7px}.key{min-width:60px;height:53px;padding:4px 12px;font-size:22px;border-color:#766089;touch-action:none;user-select:none;-webkit-user-select:none}.key small{display:block;font-size:9px;color:#c7bad6;letter-spacing:.7px}.key.pressed{background:#80546c;transform:translateY(2px);box-shadow:none;border-color:#ffc986}.key[data-control=jump]{border-color:#deac67;color:#ffcf77}.key[data-control=shoot]{border-color:#7bb49a;color:#a1e5c7}.key[data-control=action]{font-size:15px;min-width:57px}.bottomline{display:flex;justify-content:space-between;gap:12px;margin:12px 0;color:#a99cb9;font-size:11px;line-height:1.4}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}.stat{border:1px solid #594769;background:#171427;padding:10px;color:#cbbcd9;font-size:12px}.stat strong{display:block;font-size:23px;margin-top:3px;color:var(--mint)}.review{font-size:12px;max-height:100px;overflow:auto;line-height:1.45;color:#d0c3e1}.review li{margin-bottom:4px}.progress{height:7px;background:#302742;margin-top:8px}.progress i{display:block;height:100%;background:#f4c679;width:0%}.soundbtn{padding:6px 10px;font-size:12px;margin:0 0 8px}.pauseactions{display:flex;gap:10px;flex-wrap:wrap}.alert{color:#ffb3cb}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
@@ -37,8 +37,40 @@ html.arcade-playing .key{flex-shrink:0;}
 #codex p,#codex li{font-size:13px;line-height:1.5}#codex a{color:var(--mint)}
 @media(max-width:480px){.shoplist{grid-template-columns:1fr 1fr}.shopitem{padding:7px}.shopitem strong{font-size:12px}.shopitem button{font-size:11px}.storyart{max-height:110px}}
 @media(max-height:520px) and (orientation:landscape){.storyart{max-height:85px}.shoplist{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Full-screen: native when permitted, viewport-filling fallback otherwise.
+   Canvas retains its 480×270 logical resolution and 16:9 aspect ratio. */
+#full .full-label{margin-left:4px}
+html.arcade-expanded,html.arcade-expanded body{height:100%;width:100%;overflow:hidden;overscroll-behavior:none;background:#090914}
+html.arcade-expanded body{position:fixed;inset:0;min-height:0;height:100dvh;padding:max(5px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))}
+html.arcade-expanded .wrap{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto auto;gap:5px;width:100%;height:100%;max-width:none;min-height:0;margin:0 auto}
+html.arcade-expanded .top{margin:0;min-width:0}
+html.arcade-expanded .tools{flex-shrink:0}
+html.arcade-expanded .frame{min-height:0;width:100%;height:100%;margin:0;box-shadow:none;background:#090914}
+html.arcade-expanded #canvas{width:100%;height:100%;max-width:100%;max-height:100%;display:block;aspect-ratio:auto;object-fit:contain;object-position:center;background:#090914}
+html.arcade-expanded .progress{height:5px;margin:0}
+html.arcade-expanded .touch{margin:0}
+html.arcade-expanded .bottomline{display:none;margin:0}
+html.arcade-expanded .overlay{position:absolute;inset:0;padding:8px;z-index:20}
+html.arcade-expanded .panel{max-height:100%;overscroll-behavior:contain}
+html.arcade-expanded .frame canvas.storyart{max-height:150px;aspect-ratio:16/5;object-fit:contain}
+@media (hover:hover) and (pointer:fine){
+ html.arcade-expanded .touch{display:none}
+ html.arcade-expanded .bottomline{display:flex}
+}
+@media (any-pointer:coarse){
+ html.arcade-expanded .touch{display:flex}
+ html.arcade-expanded .bottomline{display:none}
+}
+@media(max-height:520px) and (orientation:landscape){
+ html.arcade-expanded .frame canvas.storyart{max-height:85px}
+ html.arcade-expanded .bottomline{display:none}
+}
+@media(max-width:600px){
+ #full .full-label{display:none}
+ #full{min-width:30px}
+}
 </style></head>
-<body><main class="wrap"><header class="top"><div class="brand">MUSICA ARCANUM <span style="color:#a99cb9;font-size:10px">V0.2.0</span></div><div class="tools"><button id="mute" aria-label="Activar o desactivar sonido">SONIDO: SÍ</button><button id="pause">PAUSA</button><button id="full" aria-label="Pantalla completa">⛶</button></div></header>
+<body><main class="wrap"><header class="top"><div class="brand">MUSICA ARCANUM <span style="color:#a99cb9;font-size:10px">V0.2.1</span></div><div class="tools"><button id="mute" aria-label="Activar o desactivar sonido">SONIDO: SÍ</button><button id="pause">PAUSA</button><button id="full" type="button" aria-label="Pantalla completa" aria-pressed="false" title="Pantalla completa (F)"><span id="fullIcon" aria-hidden="true">⛶</span><span id="fullLabel" class="full-label">PANTALLA COMPLETA</span></button></div></header>
 <div class="frame" id="frame"><canvas id="canvas" width="480" height="270" aria-label="Musica Arcanum: Orfeo y el inframundo"></canvas><div class="scan"></div>
 <section class="overlay" id="menu"><div class="panel startpanel"><div class="eyebrow">Música · arcade de 8 bits</div><div class="game-title">MUSICA<span>ARCANUM</span></div><p class="subtitle">ORFEO · EL DESCENSO A LOS INFIERNOS</p><div class="config"><label>CONTENIDO<select id="grade"><option value="1">1.º ESO · Sonido y lenguaje</option><option value="2">2.º ESO · Música e historia</option><option value="mix">Mixto · Todos los contenidos</option></select></label><label>DIFICULTAD<select id="difficulty"><option value="easy">Aprendiz</option><option value="normal" selected>Arcade</option><option value="hard">Recreativa</option></select></label></div><button class="primary" id="start">NUEVA AVENTURA</button> <button id="continueGame" hidden>CONTINUAR CAMPAÑA</button><button id="codexBtn">EL MITO</button><p class="help">← → mover · ↑ / espacio saltar · X disparar · E abrir cofre<br>En pantalla táctil, mantén pulsadas varias teclas a la vez.</p><div id="record" class="hudnote"></div></div></section>
 <section class="overlay" id="story" hidden><div class="panel"><div class="eyebrow" id="storyChapter"></div><h2 id="storyTitle"></h2><canvas id="storyArt" class="storyart" width="320" height="100" aria-label="Ilustración de la escena"></canvas><p class="storybody" id="storyText"></p><div class="foot"><span class="storyindex" id="storyIndex"></span><button id="storyNext" class="primary">CONTINUAR</button></div></div></section>
@@ -49,7 +81,7 @@ html.arcade-playing .key{flex-shrink:0;}
 <section class="overlay" id="endMenu" hidden><div class="panel"><div class="eyebrow" id="endLabel"></div><h2 id="endTitle"></h2><p id="endText" class="hudnote"></p><div class="stats" id="stats"></div><div id="review"></div><div class="pauseactions"><button id="retryLevel" class="primary" hidden>REINTENTAR CAPÍTULO</button><button id="again">NUEVA AVENTURA</button><button id="back">MENÚ</button></div></div></section>
 </div><div class="progress" title="Avance del nivel"><i id="progress"></i></div>
 <div class="touch" aria-label="Controles táctiles"><div class="cluster"><button class="key" data-control="left" aria-label="Izquierda">◀<small>IZQ.</small></button><button class="key" data-control="right" aria-label="Derecha">▶<small>DER.</small></button></div><div class="cluster"><button class="key" data-control="action" aria-label="Abrir cofre">E<small>COFRE</small></button><button class="key" data-control="jump" aria-label="Saltar">▲<small>SALTO</small></button><button class="key" data-control="shoot" aria-label="Disparar">✦<small>NOTA</small></button></div></div>
-<div class="bottomline"><span>Recoge páginas de partitura, mejora tu lira y abre los sellos con música.</span><span>Teclado y táctil · Sin cuentas</span></div></main>
+<div class="bottomline"><span>Recoge páginas de partitura, mejora tu lira y abre los sellos con música.</span><span>Teclado y táctil · F: pantalla completa</span></div></main>
 <script>
 'use strict';
 const $=id=>document.getElementById(id), cvs=$('canvas'), ctx=cvs.getContext('2d',{alpha:false});
@@ -214,9 +246,58 @@ $('back').onclick=goMenu;$('restart').onclick=goMenu;
 
 function pause(){if(mode==='play'){mode='pause';show('pauseMenu')}else if(mode==='pause'){mode='play';show(null)}}
 $('pause').onclick=pause;$('resume').onclick=pause;
-$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(document.documentElement.requestFullscreen)await document.documentElement.requestFullscreen();else notice('Gira el dispositivo para una vista más amplia.')}catch{notice('Pantalla completa no disponible.')}};
+// Expand layout immediately, even in browsers/iframes that deny fullscreen.
+// Browser-native fullscreen is best effort, not a prerequisite for playing.
+let expanded=false,wasNativeFullscreen=false,fullPending=false;
+const nativeFullscreen=()=>document.fullscreenElement||document.webkitFullscreenElement||null;
+function setExpanded(on){
+ expanded=!!on;
+ document.documentElement?.classList.toggle('arcade-expanded',expanded);
+ const label=expanded?'Salir de pantalla completa':'Pantalla completa';
+ $('full').setAttribute?.('aria-label',label);
+ $('full').setAttribute?.('aria-pressed',String(expanded));
+ $('full').title=label+' (F)';
+ $('fullLabel').textContent=expanded?'SALIR':'PANTALLA COMPLETA';
+ $('fullIcon').textContent=expanded?'↙':'⛶';
+ clearInput();
+}
+function fullscreenChanged(){
+ const native=!!nativeFullscreen();
+ if(native){wasNativeFullscreen=true;if(!expanded)setExpanded(true)}
+ else if(wasNativeFullscreen){wasNativeFullscreen=false;setExpanded(false)}
+}
+document.addEventListener('fullscreenchange',fullscreenChanged);
+document.addEventListener('webkitfullscreenchange',fullscreenChanged);
+async function toggleFullscreen(){
+ if(fullPending)return;
+ if(expanded||nativeFullscreen()){
+   if(nativeFullscreen()){
+     fullPending=true;
+     try{
+       const exit=document.exitFullscreen||document.webkitExitFullscreen;
+       if(exit)await exit.call(document);
+     }catch{}finally{fullPending=false;}
+     if(nativeFullscreen())return; // Browser still owns the screen; keep exit available.
+     wasNativeFullscreen=false;
+   }
+   setExpanded(false);return;
+ }
+ setExpanded(true);
+ const root=document.documentElement;
+ const request=root?.requestFullscreen||root?.webkitRequestFullscreen;
+ if(!request)return; // CSS theatre mode fills the available viewport.
+ fullPending=true;
+ try{
+   await request.call(root); // call directly in the initiating user gesture
+   if(nativeFullscreen())wasNativeFullscreen=true;
+ }catch{}finally{fullPending=false;} // denied: keep the expanded viewport
+}
+$('full').onclick=toggleFullscreen;
 const KEY={ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowUp:'jump',Space:'jump',KeyW:'jump',KeyX:'shoot',KeyJ:'shoot',KeyE:'action',KeyK:'action'};
-window.addEventListener('keydown',e=>{if(e.code==='Escape'&&mode!=='menu'&&mode!=='quiz'){e.preventDefault();if(!e.repeat)pause();return}if(mode==='quiz'&&['Digit1','Digit2','Digit3'].includes(e.code)){let b=$('answers').children[Number(e.code.slice(-1))-1];if(b&&!b.disabled)b.click();return}if(KEY[e.code]&&mode==='play'){e.preventDefault();keyboardHeld.add(e.code);refreshInput();}});
+window.addEventListener('keydown',e=>{
+ if(e.code==='KeyF'&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!['INPUT','TEXTAREA','SELECT'].includes(e.target?.tagName)&&!e.target?.isContentEditable){e.preventDefault();if(!e.repeat)toggleFullscreen();return}
+ if(e.code==='Escape'&&expanded){if(!nativeFullscreen()){e.preventDefault();if(!e.repeat)toggleFullscreen()}return}
+ if(e.code==='Escape'&&mode!=='menu'&&mode!=='quiz'){e.preventDefault();if(!e.repeat)pause();return}if(mode==='quiz'&&['Digit1','Digit2','Digit3'].includes(e.code)){let b=$('answers').children[Number(e.code.slice(-1))-1];if(b&&!b.disabled)b.click();return}if(KEY[e.code]&&mode==='play'){e.preventDefault();keyboardHeld.add(e.code);refreshInput();}});
 window.addEventListener('keyup',e=>{if(keyboardHeld.delete(e.code))refreshInput();});
 const activeGesture={capture:true,passive:false};
 const cancelNative=e=>{if(e.cancelable)e.preventDefault();};
