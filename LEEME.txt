@@ -1,0 +1,26 @@
+MUSICA ARCANUM — V0.1.1 · El bosque de los ecos
+Actualización de combate y protección.
+
+Para jugar, abre index.html en un navegador moderno o sustituye el index.html
+de tu repositorio de GitHub Pages por el de este paquete. No requiere dependencias.
+Controles: izquierda/derecha, arriba o espacio (saltar), X (disparar), E (cofre),
+Esc (pausa). En móvil, utiliza los controles táctiles; mejor en horizontal.
+
+NOVEDADES
+- Tres escudos turquesa recogibles por contacto. Solo puedes llevar uno a la vez.
+- Bloquea un impacto de contacto o proyectil, también del jefe. Se rompe al
+  hacerlo, sin consumir una vida. Caer al vacío no consume el escudo, pero sí
+  una vida; la protección restante se conserva al volver al punto de control.
+- Indicador de escudo en pantalla y aura visible alrededor del personaje.
+- Resistencia de caminantes/murciélagos/hechiceros:
+  Aprendiz: 1/1/2. Disparan los hechiceros.
+  Arcade: 2/2/3. Disparan hechiceros y murciélagos.
+  Recreativa: 3/3/4. Disparan los tres tipos, con mayor velocidad y cadencia.
+- Señal visual antes de disparar y pequeñas marcas rosas de vida restante.
+- Las puertas cerradas bloquean los proyectiles enemigos.
+- Se mantienen el escenario, jefe, preguntas, recompensas de cofres, banda
+  sonora original, controles y récord local de la V0.1.0.
+
+Validación: pruebas automatizadas del motor con las nuevas mecánicas y las
+anteriores; comprobación del inicio y recogida del escudo en Chrome.
+Pendiente: partida manual completa y ajuste fino de dificultad en iPhone/Safari.
