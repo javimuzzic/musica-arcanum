@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#141226"><title>Musica Arcanum · V0.2.2</title>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#141226"><title>Musica Arcanum · V0.4.0</title>
 <style>
 :root{color-scheme:dark;--ink:#13101f;--panel:#201b32;--line:#5a456e;--gold:#ffcf77;--mint:#83dfbe;--muted:#bcb2d0;--pink:#fa8daa}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#100f1c;color:#fff4d7;font-family:ui-monospace,SFMono-Regular,Consolas,"Courier New",monospace}body{background:radial-gradient(ellipse at 50% 0,#27213e 0,#100f1c 60%);padding:14px max(10px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));overscroll-behavior:none}button,select{font:inherit}button{cursor:pointer;touch-action:manipulation;color:#fff4d7;background:#302742;border:2px solid #6c5584;padding:9px 13px;border-radius:3px;box-shadow:0 3px #100d18;font-weight:bold}button:hover,button:focus-visible{border-color:var(--gold);outline:0;background:#433453}button:active{transform:translateY(2px);box-shadow:none}button:disabled{opacity:.55;cursor:default}select{background:#211c34;color:#fff4d7;padding:8px;border:1px solid #7b6393;border-radius:2px;max-width:100%}.wrap{max-width:1120px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.brand{font-weight:900;color:var(--gold);letter-spacing:1px;font-size:clamp(12px,2.1vw,19px)}.tools{display:flex;gap:6px;align-items:center}.tools button{padding:7px 9px;font-size:12px}.frame{position:relative;background:#090914;border:3px solid #66517b;box-shadow:0 0 0 4px #1e1830,0 10px 40px #0009;overflow:hidden}.frame canvas{width:100%;display:block;aspect-ratio:16/9;image-rendering:pixelated;background:#17162e;touch-action:none}.scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#08071926 0px,#08071926 1px,transparent 1px,transparent 4px);opacity:.28}.overlay{position:absolute;inset:0;background:#0d0b1bd6;display:flex;align-items:center;justify-content:center;padding:12px;z-index:5;overflow:auto}.overlay[hidden]{display:none!important}.panel{width:min(650px,95%);max-height:100%;overflow:auto;background:linear-gradient(150deg,#292139,#1d192c);border:2px solid #a48ac0;box-shadow:5px 5px #090812,inset 0 0 0 3px #34283f;padding:clamp(12px,2.3vw,26px)}.startpanel{text-align:center;background:#16132cea;border:2px solid #c69b6b}.eyebrow{font-size:12px;color:var(--mint);letter-spacing:2px;font-weight:bold;text-transform:uppercase}.game-title{font-size:clamp(32px,6.8vw,82px);font-weight:1000;line-height:.9;letter-spacing:-.07em;margin:12px 0;color:var(--gold);text-shadow:3px 3px #a95f64,6px 6px #40293e,-1px -1px #fff4bc}.game-title span{display:block;color:#ffaf95;font-size:.69em;letter-spacing:.08em;text-shadow:3px 3px #814159,5px 5px #40293e}.subtitle{font-size:clamp(12px,1.8vw,16px);color:#e2c7af;margin:10px 0 16px}.config{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;text-align:left;margin:12px 0}.config label{font-size:12px;display:grid;gap:4px;color:#ded0e8}.primary{background:#a96842;border-color:#ffc986;color:#fff9e6;box-shadow:0 4px #502d2b;padding:12px 22px}.primary:hover{background:#c0804d}.startpanel .help{margin:12px 0 0;font-size:11px;color:#c6bbd1;line-height:1.55}.panel h2{color:var(--gold);font-size:clamp(18px,3vw,29px);margin:7px 0 10px;line-height:1.2}.question{font-size:clamp(14px,2.1vw,19px);font-weight:bold;line-height:1.4;margin:12px 0}.answers{display:grid;gap:7px}.answers button{text-align:left;font-size:clamp(12px,1.6vw,16px);padding:10px;line-height:1.25}.answers button.good{border-color:#82ebbc;background:#205443}.answers button.bad{border-color:#fa8daa;background:#6c3044}.feedback{margin:10px 0;font-size:13px;line-height:1.4;color:#e3def3}.feedback.ok{color:#a5f2c7}.feedback.no{color:#ffb5c5}.foot{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.hudnote{font-size:11px;color:var(--muted);line-height:1.5}.touch{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;touch-action:none;user-select:none;-webkit-user-select:none}.cluster{display:flex;gap:7px}.key{min-width:60px;height:53px;padding:4px 12px;font-size:22px;border-color:#766089;touch-action:none;user-select:none;-webkit-user-select:none}.key small{display:block;font-size:9px;color:#c7bad6;letter-spacing:.7px}.key.pressed{background:#80546c;transform:translateY(2px);box-shadow:none;border-color:#ffc986}.key[data-control=jump]{border-color:#deac67;color:#ffcf77}.key[data-control=shoot]{border-color:#7bb49a;color:#a1e5c7}.key[data-control=action]{font-size:15px;min-width:57px}.bottomline{display:flex;justify-content:space-between;gap:12px;margin:12px 0;color:#a99cb9;font-size:11px;line-height:1.4}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}.stat{border:1px solid #594769;background:#171427;padding:10px;color:#cbbcd9;font-size:12px}.stat strong{display:block;font-size:23px;margin-top:3px;color:var(--mint)}.review{font-size:12px;max-height:100px;overflow:auto;line-height:1.45;color:#d0c3e1}.review li{margin-bottom:4px}.progress{height:7px;background:#302742;margin-top:8px}.progress i{display:block;height:100%;background:#f4c679;width:0%}.soundbtn{padding:6px 10px;font-size:12px;margin:0 0 8px}.pauseactions{display:flex;gap:10px;flex-wrap:wrap}.alert{color:#ffb3cb}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
@@ -85,19 +85,36 @@ button{background:linear-gradient(#3e3048,#29243a);border-color:#806954;color:#f
 .progress{background:#211c2c}.progress i{background:linear-gradient(#ffdf9a,#b77e4b)}
 .stat,.shopitem{background:#191c2b;border-color:#785c54}
 .frame canvas.storyart{border-color:#b29468}
+
+.rpg-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:9px 0}
+.rpg-tabs button{font-size:clamp(10px,1.8vw,13px);padding:9px 3px;white-space:normal}
+.rpg-tabs .selected{border-color:#f6cb83;background:#654939;color:#ffe8b6}
+.rpgcard{border:1px solid #795f66;background:#1a2030;padding:9px;min-width:0;display:flex;flex-direction:column;gap:7px}
+.rpgcard strong{font-size:14px;color:#ffdaa0}
+.rpgcard small{font-size:12px;line-height:1.35;color:#e0d4c8;flex:1}
+.rpgcard button{font-size:12px;padding:8px 4px;margin-top:auto}
+.rpgcard.equipped{border-color:#8ad6b3;background:#26383b}
+#inventory h3{margin:13px 0 3px;color:#d9b786;font-size:15px}
+#inventory .panel{max-width:760px}
+#inventory .shoplist{grid-template-columns:repeat(2,minmax(0,1fr))}
+#inventory .foot{position:sticky;bottom:0;background:#191c2c;padding:7px 0}
+.key[data-control=power]{border-color:#ae93d5;color:#e6cafa;font-size:19px}
+@media(max-width:600px){.touch .key{min-width:0;width:clamp(40px,14vw,57px);padding:3px 4px}.touch .key small{font-size:8px}.cluster{gap:4px}.touch{gap:5px}}
+@media(max-height:520px) and (orientation:landscape){#inventory .shoplist{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style></head>
-<body><main class="wrap"><header class="top"><div class="brand">MUSICA ARCANUM <span style="color:#a99cb9;font-size:10px">V0.2.2</span></div><div class="tools"><button id="mute" aria-label="Activar o desactivar sonido">SONIDO: SÍ</button><button id="pause">PAUSA</button><button id="full" type="button" aria-label="Pantalla completa" aria-pressed="false" title="Pantalla completa (F)"><span id="fullIcon" aria-hidden="true">⛶</span><span id="fullLabel" class="full-label">PANTALLA COMPLETA</span></button></div></header>
+<body><main class="wrap"><header class="top"><div class="brand">MUSICA ARCANUM <span style="color:#a99cb9;font-size:10px">V0.4.0</span></div><div class="tools"><button id="mute" aria-label="Activar o desactivar sonido">SONIDO: SÍ</button><button id="pause">PAUSA</button><button id="full" type="button" aria-label="Pantalla completa" aria-pressed="false" title="Pantalla completa (F)"><span id="fullIcon" aria-hidden="true">⛶</span><span id="fullLabel" class="full-label">PANTALLA COMPLETA</span></button></div></header>
 <div class="frame" id="frame"><canvas id="canvas" width="480" height="270" aria-label="Musica Arcanum: Orfeo y el inframundo"></canvas><div class="scan"></div>
-<section class="overlay" id="menu"><div class="panel startpanel"><div class="eyebrow">Música · arcade de 16 bits</div><div class="game-title">MUSICA<span>ARCANUM</span></div><p class="subtitle">ORFEO · EL DESCENSO A LOS INFIERNOS</p><div class="config"><label>CONTENIDO<select id="grade"><option value="1">1.º ESO · Sonido y lenguaje</option><option value="2">2.º ESO · Música e historia</option><option value="mix">Mixto · Todos los contenidos</option></select></label><label>DIFICULTAD<select id="difficulty"><option value="easy">Aprendiz</option><option value="normal" selected>Arcade</option><option value="hard">Recreativa</option></select></label></div><button class="primary" id="start">NUEVA AVENTURA</button> <button id="continueGame" hidden>CONTINUAR CAMPAÑA</button><button id="codexBtn">EL MITO</button><p class="help">← → mover · ↑ / espacio saltar · X disparar · E abrir cofre<br>En pantalla táctil, mantén pulsadas varias teclas a la vez.</p><div id="record" class="hudnote"></div></div></section>
+<section class="overlay" id="menu"><div class="panel startpanel"><div class="eyebrow">Música · arcade de 16 bits</div><div class="game-title">MUSICA<span>ARCANUM</span></div><p class="subtitle">ORFEO · EL DESCENSO A LOS INFIERNOS</p><div class="config"><label>CONTENIDO<select id="grade"><option value="1">1.º ESO · Sonido y lenguaje</option><option value="2">2.º ESO · Música e historia</option><option value="mix">Mixto · Todos los contenidos</option></select></label><label>DIFICULTAD<select id="difficulty"><option value="easy">Aprendiz</option><option value="normal" selected>Arcade</option><option value="hard">Recreativa</option></select></label></div><button class="primary" id="start">NUEVA AVENTURA</button> <button id="continueGame" hidden>CONTINUAR CAMPAÑA</button><button id="codexBtn">EL MITO</button><p class="help">← → mover · ↑ / espacio saltar · X disparar · E abrir cofre · C poder musical<br>Plataformas móviles, frágiles y musicales. Los faros guardan tu punto de control.<br>En pantalla táctil, mantén pulsadas varias teclas a la vez.</p><div id="record" class="hudnote"></div></div></section>
 <section class="overlay" id="story" hidden><div class="panel"><div class="eyebrow" id="storyChapter"></div><h2 id="storyTitle"></h2><canvas id="storyArt" class="storyart" width="320" height="100" aria-label="Ilustración de la escena"></canvas><p class="storybody" id="storyText"></p><div class="foot"><span class="storyindex" id="storyIndex"></span><button id="storyNext" class="primary">CONTINUAR</button></div></div></section>
-<section class="overlay" id="market" hidden><div class="panel"><div class="eyebrow" id="marketChapter"></div><h2>El mercader de las Musas</h2><p class="hudnote">Canjea las páginas recuperadas por mejoras para esta aventura.</p><div class="shopbalance" id="balance"></div><div class="shoplist" id="shopItems"></div><div id="shopStatus" class="shopstatus" aria-live="polite"></div><div class="foot"><span class="hudnote" id="shopLives"></span><button class="primary" id="depart">PROSIGUE →</button></div></div></section>
+<section class="overlay" id="market" hidden><div class="panel"><div class="eyebrow" id="marketChapter"></div><h2>El mercader de las Musas</h2><p class="hudnote">Especialízate en las ramas de Apolo, Atenea o Hermes. Las páginas son limitadas: elige tus dones.</p><div class="shopbalance" id="balance"></div><div class="rpg-tabs" id="marketTabs" aria-label="Ramas de habilidades"></div><div class="shoplist" id="shopItems"></div><button id="marketInventory" type="button">PODERES Y RELIQUIAS</button><div id="shopStatus" class="shopstatus" aria-live="polite"></div><div class="foot"><span class="hudnote" id="shopLives"></span><button class="primary" id="depart">PROSIGUE →</button></div></div></section>
 <section class="overlay" id="codex" hidden><div class="panel"><div class="eyebrow">Cuaderno de las Musas</div><h2>Orfeo y Eurídice</h2><p>Orfeo, cantor de origen tracio, es hijo de la musa Calíope. Las tradiciones divergen sobre su padre: Eagro o Apolo. Su música conmovía incluso a los seres inanimados. Tras la muerte de Eurídice por una mordedura de serpiente, desciende al reino de los muertos y persuade a sus soberanos. Puede llevarla consigo si no vuelve la mirada antes de salir. En la tradición más conocida, la duda vence y pierde a Eurídice.</p><p>Esta recreación transforma el poder de la lira en combate, introduce guardianes, mercado y un desafío final del Diablo del Abismo. Es una licencia fantástica: Hades no es el diablo de las tradiciones cristianas, y la posibilidad de rescatar a Eurídice al final es un desenlace alternativo original.</p><p>Fuentes clásicas: <a href="https://ovid.lib.virginia.edu/book10.html" target="_blank" rel="noopener">Ovidio, Metamorfosis X, 1–85</a>; <a href="https://www.theoi.com/Text/Apollodorus1.html" target="_blank" rel="noopener">Pseudo-Apolodoro, Biblioteca I, 3, 2</a>; Virgilio, Geórgicas IV, 453–527.</p><button id="codexBack" class="primary">VOLVER</button></div></section>
 <section class="overlay" id="quiz" hidden><div class="panel"><div class="eyebrow" id="quizType"></div><h2 id="quizTitle"></h2><p class="question" id="question"></p><button id="listen" class="soundbtn" hidden>▶ Escuchar ejemplo</button><div class="answers" id="answers"></div><div class="feedback" aria-live="polite" id="feedback"></div><div class="foot"><span class="hudnote" id="quizHint">Elige una respuesta.</span><button class="primary" id="nextQ" hidden>CONTINUAR</button></div></div></section>
-<section class="overlay" id="pauseMenu" hidden><div class="panel"><div class="eyebrow">Arcade en pausa</div><h2>Descansa, músico.</h2><p class="hudnote">El tiempo y los enemigos se detienen mientras estás en pausa o respondes a una pregunta.</p><div class="pauseactions"><button id="resume" class="primary">CONTINUAR</button><button id="restart">MENÚ PRINCIPAL</button></div></div></section>
+<section class="overlay" id="pauseMenu" hidden><div class="panel"><div class="eyebrow">Arcade en pausa</div><h2>Descansa, músico.</h2><p class="hudnote">El tiempo y los enemigos se detienen mientras estás en pausa o respondes a una pregunta.</p><div class="pauseactions"><button id="resume" class="primary">CONTINUAR</button><button id="pauseInventory">PODERES Y RELIQUIAS</button><button id="restart">MENÚ PRINCIPAL</button></div></div></section>
+<section class="overlay" id="inventory" hidden><div class="panel"><div class="eyebrow">Los dones de Orfeo</div><h2>Inventario de la lira</h2><p class="hudnote">Equipa un poder musical (C o DON) y hasta dos reliquias. La resonancia se recarga con tiempo y aciertos; cambiar de poder no reinicia la recarga.</p><div class="shopbalance" id="inventoryBalance"></div><h3>Composiciones mágicas</h3><div class="shoplist" id="inventoryPowers"></div><h3>Reliquias legendarias</h3><div class="shoplist" id="inventoryRelics"></div><div class="foot"><button id="inventoryBack" class="primary">VOLVER</button></div></div></section>
 <section class="overlay" id="endMenu" hidden><div class="panel"><div class="eyebrow" id="endLabel"></div><h2 id="endTitle"></h2><p id="endText" class="hudnote"></p><div class="stats" id="stats"></div><div id="review"></div><div class="pauseactions"><button id="retryLevel" class="primary" hidden>REINTENTAR CAPÍTULO</button><button id="again">NUEVA AVENTURA</button><button id="back">MENÚ</button></div></div></section>
 </div><div class="progress" title="Avance del nivel"><i id="progress"></i></div>
-<div class="touch" aria-label="Controles táctiles"><div class="cluster"><button class="key" data-control="left" aria-label="Izquierda">◀<small>IZQ.</small></button><button class="key" data-control="right" aria-label="Derecha">▶<small>DER.</small></button></div><div class="cluster"><button class="key" data-control="action" aria-label="Abrir cofre">E<small>COFRE</small></button><button class="key" data-control="jump" aria-label="Saltar">▲<small>SALTO</small></button><button class="key" data-control="shoot" aria-label="Disparar">✦<small>NOTA</small></button></div></div>
-<div class="bottomline"><span>Recoge páginas de partitura, mejora tu lira y abre los sellos con música.</span><span>Teclado y táctil · F: pantalla completa</span></div></main>
+<div class="touch" aria-label="Controles táctiles"><div class="cluster"><button class="key" data-control="left" aria-label="Izquierda">◀<small>IZQ.</small></button><button class="key" data-control="right" aria-label="Derecha">▶<small>DER.</small></button></div><div class="cluster"><button class="key" data-control="power" aria-label="Activar poder musical">✧<small>DON</small></button><button class="key" data-control="action" aria-label="Abrir cofre">E<small>COFRE</small></button><button class="key" data-control="jump" aria-label="Saltar">▲<small>SALTO</small></button><button class="key" data-control="shoot" aria-label="Disparar">✦<small>NOTA</small></button></div></div>
+<div class="bottomline"><span>Recoge páginas de partitura, mejora tu lira y abre los sellos con música.</span><span>C: poder musical · F: pantalla completa</span></div></main>
 <script>
 'use strict';
 const $=id=>document.getElementById(id), cvs=$('canvas'), ctx=cvs.getContext('2d',{alpha:false});
@@ -107,7 +124,7 @@ const clamp=(v,l,h)=>Math.max(l,Math.min(h,v)), rnd=(a,b)=>a+Math.random()*(b-a)
 const hit=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
 const rect=(x,y,w,h,c)=>{ctx.fillStyle=c;ctx.fillRect(Math.floor(x),Math.floor(y),Math.ceil(w),Math.ceil(h));};
 const text=(s,x,y,color='#fff4d7',size=10,align='left')=>{ctx.font='bold '+size+'px monospace';ctx.textAlign=align;ctx.fillStyle='#100c1e';ctx.fillText(s,x+1,y+1);ctx.fillStyle=color;ctx.fillText(s,x,y);ctx.textAlign='left';};
-let mode='menu', input={left:false,right:false,jump:false,shoot:false,action:false}, prevJump=false,prevAction=false;
+let mode='menu', input={left:false,right:false,jump:false,shoot:false,action:false,power:false}, prevJump=false,prevAction=false;
 let P, enemies=[],shots=[],hazards=[],particles=[],gates=[],chests=[],coins=[],shields=[],platforms=[],grounds=[],boss=null, bossActive=false, elapsed=0, camera=0, ticks=0, score=0, correct=0, attempts=0, wrongLog=[], used=new Set, progressMax=0, currentQ=null, quizContext=null, selectedGrade='1', cfg, shake=0, message='',messageTimer=0, last=performance.now(),accum=0,muted=false,audioCtx=null;
 const DIFF={
  easy:{lives:6,enemy:.72,boss:9,damageInv:120,hp:{walker:1,bat:1,caster:2},shooters:['caster'],shotSpeed:1.75,shotDelay:158},
@@ -194,9 +211,9 @@ function refreshInput(){
   document.querySelectorAll('.key').forEach(b=>{if(input[b.dataset.control])b.classList.add('pressed');else b.classList.remove('pressed');});
 }
 function clearInput(){
- touchHeld.clear();pointerHeld.clear();keyboardHeld.clear();refreshInput();prevJump=false;prevAction=false;
+ touchHeld.clear();pointerHeld.clear();keyboardHeld.clear();refreshInput();prevJump=false;prevAction=false;prevPower=false;
 }
-function show(id){['menu','quiz','pauseMenu','endMenu','story','market','codex'].forEach(x=>$(x).hidden=x!==id);clearInput();document.documentElement?.classList.toggle('arcade-playing',mode==='play');syncMusic();}
+function show(id){['menu','quiz','pauseMenu','endMenu','story','market','codex','inventory'].forEach(x=>$(x).hidden=x!==id);clearInput();document.documentElement?.classList.toggle('arcade-playing',mode==='play');syncMusic();}
 function record(){try{$('continueGame').hidden=!readSave();let n=localStorage.getItem('ma-record');$('record').textContent=n?'RÉCORD LOCAL: '+Number(n).toLocaleString('es-ES')+' PTS':'';}catch{}}
 function notice(s,t=140){message=s;messageTimer=t;}
 function ground(a,b){grounds.push({x:a,y:FLOOR,w:b-a,h:H-FLOOR});}
@@ -217,39 +234,334 @@ const CHAPTERS=[
  {name:'El sendero de la duda',boss:'CORO DE SOMBRAS',theme:'shadows',len:3900,trigger:3360,bx:3600,bw:68,bh:66,bonus:3,colors:['#28213b','#3d3053','#534064','#9b6aa2','#2a243f','#b39ccf'],intro:['Eurídice camina tras Orfeo. Las voces del abismo susurran su nombre. En los círculos de sombra, no mantengas pulsada IZQUIERDA: puedes corregir un paso breve sin romper el pacto. Avanza, confía y no mires atrás.'],out:['El coro enmudece. La luz del mundo exterior está cerca. Pero una última presencia surge del Tártaro, negándose a aceptar que una sombra abandone el reino.'],g:[[0,380],[445,790],[855,1180],[1245,1550],[1615,1970],[2035,2380],[2445,2780],[2845,3170],[3235,3980]],p:[[165,172,110],[340,192,115],[570,150,90],[780,191,100],[980,174,98],[1160,192,107],[1390,155,100],[1530,191,110],[1760,175,105],[1950,191,115],[2190,156,107],[2360,192,115],[2600,170,105],[2760,191,125],[2990,155,120],[3150,192,115],[3285,170,100]],gate:[1100,2650],shield:[105,1665,3295],chest:[[195,152],[1420,135],[2630,150]],e:[[260,'walker',45],[545,'bat',48],[695,'caster',35],[960,'walker',45],[1115,'bat',37],[1370,'caster',42],[1490,'walker',40],[1740,'bat',45],[1890,'caster',42],[2170,'walker',49],[2310,'bat',38],[2510,'caster',42],[2710,'walker',35],[2960,'bat',48],[3120,'caster',30],[3290,'walker',28]],tempt:[[480,710],[1670,1900],[2540,2740]]},
  {name:'La última puerta del Tártaro',boss:'DIABLO DEL ABISMO',theme:'inferno',len:4110,trigger:3520,bx:3780,bw:78,bh:80,bonus:5,colors:['#351e31','#572d3d','#774039','#e18c54','#432537','#f0a466'],intro:['Una entidad nacida del caos del Tártaro desafía el pacto de Hades. Es el Diablo del Abismo, una amenaza de esta leyenda reinventada. Si Eurídice cayó de nuevo, esta es tu última oportunidad de recuperarla. La música será tu arma.'],out:[],g:[[0,420],[488,790],[858,1255],[1323,1640],[1708,2040],[2108,2470],[2538,2865],[2933,3260],[3328,4190]],p:[[145,175,95],[380,192,125],[600,153,100],[780,191,115],[1020,174,100],[1230,192,115],[1460,154,105],[1620,192,113],[1830,166,110],[2020,192,115],[2260,155,105],[2445,192,120],[2680,178,100],[2850,192,115],[3070,150,115],[3240,192,116],[3410,172,110]],gate:[1130,2700],shield:[104,1755,3470],chest:[[175,155],[1490,134],[2700,158]],e:[[270,'caster',42],[375,'walker',30],[563,'bat',45],[720,'caster',35],[982,'walker',50],[1160,'caster',45],[1440,'bat',42],[1575,'walker',38],[1830,'caster',40],[1960,'bat',42],[2240,'walker',45],[2405,'caster',32],[2620,'bat',42],[2780,'caster',35],[3070,'walker',42],[3190,'bat',40],[3420,'caster',38]]}
 ];
-let chapter=0,pages=0,drops=[],upgrades={shield:0,double:0,rapid:0,power:0,heart:0},lostEurydice=false,lookFrames=0,temptSeen=-1,storyQueue=[],storyAfter=null,storyPos=0,entrySave=null,gradeChoice='mix',diffChoice='normal',shopMessage='',completed=false;
+// V0.4 — Los dones de Orfeo. Campaign upgrades, two relic slots and one active composition.
+const POWER_LIST=[
+ {id:'fortissimo',name:'Fortissimo',branch:'apolo',cost:50,desc:'Muy fuerte: lanza una nota de gran potencia (3 de daño extra).'},
+ {id:'crescendo',name:'Crescendo',branch:'apolo',cost:60,desc:'Cada nota se hace más fuerte durante 6 segundos: +1, +2, hasta +3 de daño.'},
+ {id:'ostinato',name:'Ostinato',branch:'apolo',cost:60,desc:'Repite una secuencia automática de notas durante 4 segundos.'},
+ {id:'pianissimo',name:'Pianissimo',branch:'atenea',cost:55,desc:'Muy suave: durante 5 segundos los enemigos normales no te detectan ni dañan por contacto. Los jefes, trampas y proyectiles siguen siendo peligrosos.'},
+ {id:'ritardando',name:'Ritardando',branch:'atenea',cost:60,desc:'Durante 5 segundos ralentiza el desplazamiento de enemigos y proyectiles.'},
+ {id:'accelerando',name:'Accelerando',branch:'hermes',cost:50,desc:'Durante 5 segundos aumenta la velocidad de carrera.'},
+ {id:'glissando',name:'Glissando',branch:'hermes',cost:45,desc:'Deslízate velozmente por el aire en la dirección que miras.'},
+ {id:'fermata',name:'Fermata',branch:'hermes',cost:65,desc:'Mantén una pausa: durante 4 segundos quedan suspendidas las plataformas y trampas.'}
+];
+const RELICS=[
+ {id:'lyre',name:'Lira de Apolo',sigil:'♫',color:'#ffd57f',desc:'Las notas normales infligen +1 de daño.'},
+ {id:'aegis',name:'Égida de Atenea',sigil:'◆',color:'#85deca',desc:'Añade una carga a la capacidad máxima del escudo.'},
+ {id:'sandals',name:'Sandalias de Hermes',sigil:'≈',color:'#f9a673',desc:'Incrementa la velocidad de carrera.'},
+ {id:'crown',name:'Corona de Calíope',sigil:'♛',color:'#d7d591',desc:'Cada acierto musical otorga una página de partitura adicional.'},
+ {id:'obol',name:'Óbolo de Caronte',sigil:'●',color:'#ccc6ec',desc:'Una vez por capítulo, evita la pérdida de la última vida. Si caes, vuelves al faro.'},
+ {id:'amulet',name:'Amuleto de Perséfone',sigil:'✿',color:'#ee9eb8',desc:'Amplía el margen para corregir la dirección en las zonas de tentación.'}
+];
+const SKILL_DEFAULT={shield:0,double:0,rapid:0,power:0,heart:0,twin:0,pierce:0,regen:0,reflect:0,feather:0,crescendo:0,ostinato:0,pianissimo:0,ritardando:0,accelerando:0,glissando:0,fermata:0};
+let relicOwned=[],relicEquipped=[],relicItems=[],activePower='fortissimo',resonance=100,powerTimers={},powerLock=0,prevPower=false,powerCharge=0,obolUsed=false,regenUsed=false,inventoryReturn='pause',marketTab='apolo';
+const relicOn=id=>relicEquipped.includes(id);
+const shieldCap=()=>1+(upgrades.shield||0)+(relicOn('aegis')?1:0);
+const unlocked=id=>id==='fortissimo'||!!upgrades[id];
+const powerInfo=()=>POWER_LIST.find(p=>p.id===activePower)||POWER_LIST[0];
+const powerOn=id=>(powerTimers[id]||0)>0;
+const slowFactor=()=>powerOn('ritardando')?.48:1;
+const temptationLimit=()=>relicOn('amulet')?42:24;
+function freshRPG(){relicOwned=[];relicEquipped=[];activePower='fortissimo';resetRPGStage();}
+function resetRPGStage(){resonance=100;powerTimers={};powerLock=0;prevPower=false;powerCharge=0;obolUsed=false;regenUsed=false;relicItems=[];}
+function recoverRPG(data){
+ relicOwned=Array.isArray(data.relicOwned)?RELICS.filter(r=>data.relicOwned.includes(r.id)).map(r=>r.id):[];
+ relicEquipped=Array.isArray(data.relicEquipped)?[...new Set(data.relicEquipped.filter(id=>relicOwned.includes(id)))].slice(0,2):[];
+ activePower=POWER_LIST.some(p=>p.id===data.activePower&&unlocked(p.id))?data.activePower:'fortissimo';
+ resetRPGStage();
+}
+function placeRelic(){
+ let r=RELICS[chapter];if(relicOwned.includes(r.id))return;
+ let candidates=platforms.filter(p=>!p.kind&&p.y>=150&&p.y<=176&&p.x>480&&p.x<boss.trigger-100&&grounds.some(g=>p.x+p.w/2>=g.x+12&&p.x+p.w/2<g.x+g.w-12)&&!chests.some(c=>Math.abs(c.x-p.x-p.w/2)<25));
+ let p=candidates.sort((a,b)=>a.y-b.y||Math.abs(a.x-END*.56)-Math.abs(b.x-END*.56))[0]||platforms.find(p=>!p.kind&&p.y>=150&&p.y<=185);
+ if(p)relicItems=[{...r,x:p.x+p.w/2-9,y:p.y-23,w:18,h:20,on:true}];
+}
+function collectRelics(){
+ for(let r of relicItems)if(r.on&&hit(P,r)){
+   r.on=false;if(relicOwned.includes(r.id))continue;relicOwned.push(r.id);score+=250;
+   // Auto-equip only if a free slot exists, never displace a chosen relic.
+   if(relicEquipped.length<2){relicEquipped.push(r.id);P.shieldMax=shieldCap();}
+   fx('ok');burst(r.x+9,r.y+10,r.color,28);notice('RELIQUIA · '+r.name.toUpperCase(),160);
+ }
+}
+function drawRelics(cam){
+ for(const r of relicItems)if(r.on){let x=r.x-cam,y=r.y+Math.sin(ticks*.08)*3;
+   rect(x-3,y-3,24,24,'#252137');rect(x-2,y-2,22,22,r.color);rect(x,y,18,18,'#201e2e');rect(x+2,y+2,14,14,'#483952');text(r.sigil,x+9,y+13,r.color,13,'center');
+   rect(x+8,y-7,2,2,'#fff2c0');rect(x-5,y+7,2,2,r.color);rect(x+21,y+7,2,2,r.color);
+ }
+}
+function createNote(extra=0,dy=0,big=false,allowPierce=true){
+ const w=big?18:11,h=big?16:11;
+ let dmg=1+(upgrades.power||0)+(relicOn('lyre')?1:0)+extra;
+ if(powerOn('crescendo'))dmg+=Math.min(3,1+Math.floor(powerCharge++/3));
+ shots.push({x:P.x+P.w/2+P.face*13,y:P.y+17+dy,w,h,vx:P.face*(big?6.6:5.7),life:big?90:80,dmg,pierce:allowPierce&&upgrades.pierce?1:0,hitEnemies:new Set(),big});
+}
+function usePower(){
+ if(mode!=='play'||powerLock>0||Object.values(powerTimers).some(v=>v>0))return false;
+ let p=powerInfo();if(!unlocked(p.id)||resonance<p.cost){notice('RESONANCIA INSUFICIENTE',65);return false;}
+ resonance-=p.cost;powerLock=95;powerCharge=0;
+ if(p.id==='fortissimo'){createNote(3,-3,true,false);burst(P.x+P.w/2,P.y+19,'#ffde81',20);}
+ else powerTimers[p.id]=p.id==='glissando'?16:p.id==='crescendo'?360:p.id==='ostinato'||p.id==='fermata'?240:300;
+ if(p.id==='glissando'){P.grounded=false;P.support=null;P.dashDir=P.face;P.vy=0;}
+ fx('shield');notice(p.name.toUpperCase()+' · '+(p.id==='fortissimo'?'¡ACORDE PODEROSO!':'DON ACTIVO'),100);
+ return true;
+}
+function tickRPG(){
+ if(powerLock>0)powerLock--;
+ resonance=Math.min(100,resonance+.095);
+ for(let id in powerTimers)if(powerTimers[id]>0)powerTimers[id]--;
+ if(input.power&&!prevPower)usePower();prevPower=input.power;
+ if(powerOn('ostinato')&&powerTimers.ostinato%14===0){createNote();fx('shoot');}
+}
+function addResonance(n){resonance=Math.min(100,resonance+n);}
+function setPower(id){
+ if(!unlocked(id)||!POWER_LIST.some(p=>p.id===id))return false;
+ activePower=id;if(inventoryReturn==='market')persist(snapshot('market'));renderInventory();return true;
+}
+function toggleRelic(id){
+ if(!relicOwned.includes(id))return false;
+ if(relicOn(id))relicEquipped=relicEquipped.filter(x=>x!==id);
+ else{if(relicEquipped.length>=2)return false;relicEquipped.push(id);}
+ P.shieldMax=shieldCap();P.shield=Math.min(P.shield,P.shieldMax);
+ if(inventoryReturn==='market')persist(snapshot('market'));renderInventory();return true;
+}
+function openInventory(){
+ if(!['pause','market'].includes(mode))return;inventoryReturn=mode;mode='inventory';show('inventory');renderInventory();
+}
+function closeInventory(){
+ mode=inventoryReturn;show(mode==='market'?'market':'pauseMenu');if(mode==='market'){persist(snapshot('market'));renderMarket();}
+}
+function renderInventory(){
+ $('inventoryBalance').textContent='RELIQUIAS '+relicOwned.length+'/6 · EQUIPADAS '+relicEquipped.length+'/2';
+ $('inventoryPowers').replaceChildren();$('inventoryRelics').replaceChildren();
+ for(const p of POWER_LIST){
+   let card=document.createElement('div');card.className='rpgcard '+(activePower===p.id?'equipped':'');
+   let title=document.createElement('strong');title.textContent=p.name+' · '+p.cost+'%';
+   let desc=document.createElement('small');desc.textContent=p.desc;
+   let b=document.createElement('button');b.textContent=!unlocked(p.id)?'BLOQUEADO':activePower===p.id?'EQUIPADO':'EQUIPAR';b.disabled=!unlocked(p.id)||activePower===p.id;b.onclick=()=>setPower(p.id);card.append(title,desc,b);$('inventoryPowers').appendChild(card);
+ }
+ for(const r of RELICS){
+   let card=document.createElement('div');card.className='rpgcard '+(relicOn(r.id)?'equipped':'');
+   let title=document.createElement('strong');title.textContent=r.sigil+' '+(relicOwned.includes(r.id)?r.name:'Reliquia por descubrir');
+   if(relicOwned.includes(r.id))title.style.color=r.color;
+   let desc=document.createElement('small');desc.textContent=relicOwned.includes(r.id)?r.desc:'Busca una reliquia en una plataforma secundaria del capítulo '+(RELICS.indexOf(r)+1)+'.';
+   let b=document.createElement('button');b.textContent=relicOn(r.id)?'DESEQUIPAR':!relicOwned.includes(r.id)?'NO ENCONTRADA':relicEquipped.length>=2?'SIN HUECO':'EQUIPAR';b.disabled=!relicOwned.includes(r.id)||(!relicOn(r.id)&&relicEquipped.length>=2);b.onclick=()=>toggleRelic(r.id);card.append(title,desc,b);$('inventoryRelics').appendChild(card);
+ }
+}
+function drawPowerHUD(){
+ if(!P||mode==='menu')return;let p=powerInfo(),ready=resonance>=p.cost&&powerLock<=0&&!Object.values(powerTimers).some(v=>v>0);
+ let x=5,y=33,w=104;
+ rect(x,y,w,19,'#141523');rect(x,y,w,1,'#886e56');rect(x,y+18,w,1,'#886e56');
+ text(p.name.toUpperCase(),x+4,y+8,ready?'#ffe5a0':'#b8b0c9',7);text('C',x+w-5,y+8,'#fff1c8',8,'right');
+ rect(x+4,y+12,w-8,3,'#493d59');rect(x+4,y+12,(w-8)*resonance/100,3,ready?'#85dabc':'#b79163');
+ if(Object.values(powerTimers).some(v=>v>0))rect(x,y+17,w* Math.min(1,Math.max(...Object.values(powerTimers))/240),1,'#ffe58f');
+}
+
+let chapter=0,pages=0,drops=[],upgrades={...SKILL_DEFAULT},lostEurydice=false,lookFrames=0,temptSeen=-1,storyQueue=[],storyAfter=null,storyPos=0,entrySave=null,gradeChoice='mix',diffChoice='normal',shopMessage='',completed=false;
 const SAVE='ma-campaign-020';
-function snapshot(phase){return {v:1,phase,chapter,pages,upgrades:{...upgrades},lostEurydice,gradeChoice,diffChoice,score,correct,attempts,elapsed,wrongLog:wrongLog.slice(),used:[...used],life:P.life,maxLife:P.maxLife,shield:P.shield};}
+function snapshot(phase){return {v:1,phase,chapter,pages,upgrades:{...upgrades},lostEurydice,gradeChoice,diffChoice,score,correct,attempts,elapsed,wrongLog:wrongLog.slice(),used:[...used],life:P.life,maxLife:P.maxLife,shield:P.shield,relicOwned:[...relicOwned],relicEquipped:[...relicEquipped],activePower};}
 function persist(data){try{localStorage.setItem(SAVE,JSON.stringify(data))}catch{}}
 function readSave(){try{let v=JSON.parse(localStorage.getItem(SAVE)||'null');return v&&v.v===1&&Number.isInteger(v.chapter)&&v.chapter>=0&&v.chapter<6&&['level','market'].includes(v.phase)&&DIFF[v.diffChoice]?v:null}catch{return null}}
-function restore(data){chapter=data.chapter;pages=data.pages;upgrades={...data.upgrades};lostEurydice=data.lostEurydice;gradeChoice=data.gradeChoice;diffChoice=data.diffChoice;selectedGrade=gradeChoice;cfg=DIFF[diffChoice];score=data.score;correct=data.correct;attempts=data.attempts;elapsed=data.elapsed;wrongLog=data.wrongLog.slice();used=new Set(data.used);P={life:data.life,maxLife:data.maxLife,shield:data.shield};}
+function restore(data){chapter=data.chapter;pages=data.pages;upgrades={...SKILL_DEFAULT,...data.upgrades};recoverRPG(data);lostEurydice=data.lostEurydice;gradeChoice=data.gradeChoice;diffChoice=data.diffChoice;selectedGrade=gradeChoice;cfg=DIFF[diffChoice];score=data.score;correct=data.correct;attempts=data.attempts;elapsed=data.elapsed;wrongLog=data.wrongLog.slice();used=new Set(data.used);P={life:data.life,maxLife:data.maxLife,shield:Math.min(data.shield,shieldCap()),shieldMax:shieldCap()};}
+// V0.3 — El desafío del Hades. Every compulsory sequence works without upgrades.
+const STAGE_DESIGNS=[
+ {label:'Puentes del Aqueronte',gaps:[[0,'moving'],[3,'crumble'],[5,'moving']],trap:['current','spike'],hint:'Salta sobre las plataformas móviles. Las losas agrietadas ceden.'},
+ {label:'La gruta de Cerbero',gaps:[[1,'lift'],[4,'crumble'],[6,'moving']],trap:['spike','rock'],hint:'Vigila los ascensores, las losas frágiles y las rocas.'},
+ {label:'El compás del palacio',gaps:[[0,'beat'],[3,'lift'],[6,'beat']],trap:['spike','flame'],hint:'Sigue el pulso 1 · 2 · 3 · 4. Las losas musicales se iluminan al activarse.'},
+ {label:'Los caminos de las almas',gaps:[[1,'vanish'],[4,'moving'],[6,'crumble']],trap:['current','rock'],hint:'Las plataformas espectrales alternan entre sólido y etéreo.'},
+ {label:'El puente de las sombras',gaps:[[0,'crumble'],[3,'beat'],[6,'vanish']],trap:['spike','flame'],hint:'Avanza con cuidado. Las zonas de tentación conservan su regla.'},
+ {label:'La ascensión de Tártaro',gaps:[[0,'lift'],[3,'crumble'],[6,'rise']],trap:['flame','rock','spike'],hint:'Sube por las losas del Tártaro antes de que alcance la lava.'}
+];
+let stageTraps=[],stageFlags=[],stageChallenges=[],stageClock=0;
+const trapPeriod=()=>diffChoice==='easy'?162:diffChoice==='hard'?112:138;
+const standable=p=>!p.kind||p.active!==false;
+function configureStage(){
+ const sd=STAGE_DESIGNS[chapter];stageClock=0;stageTraps=[];stageFlags=[];stageChallenges=[];
+ for(const [idx,kind] of sd.gaps){
+   let a=grounds[idx],b=grounds[idx+1];if(!a||!b)continue;
+   const before=a.x+a.w,after=b.x;
+   // Widen the existing gap without moving the surrounding level, enemies or seals.
+   const trimA=chapter===0&&idx===0?24:31,trimB=chapter===0&&idx===0?36:43;
+   a.w-=trimA;b.x+=trimB;b.w-=trimB;
+   const left=a.x+a.w,right=b.x,mid=(left+right)/2;
+   // Remove overlapping former bridges. Chests on these bridges are relocated to the safe rim.
+   const removed=platforms.filter(p=>p.x<right+10&&p.x+p.w>left-10&&p.y>168);
+   platforms=platforms.filter(p=>!removed.includes(p));
+   for(let c of chests)if(removed.some(p=>c.x>=p.x-12&&c.x<=p.x+p.w&&Math.abs(c.y+20-p.y)<15)){c.x=left-50;c.y=FLOOR-20;}
+   // Prevent walkers and casters standing in a newly opened pit.
+   for(let e of enemies)if(e.type!=='bat'&&e.base>=left-e.w&&e.base<=right){e.base=e.x=right+18;e.range=0;}
+   for(let s of shields)if(s.x>=left&&s.x<right)s.x=right+20;
+   const p={x:mid-27,y:191,w:54,h:10,kind,baseX:mid-27,baseY:191,phase:idx*19,active:true,dx:0,dy:0,crack:0,recover:0};
+   if(kind==='rise'){
+      p.x=p.baseX=left+22;p.w=39;p.y=p.baseY=194;
+      platforms.push({...p,x:right-62,baseX:right-62,y:160,baseY:160,w:45,kind:'lift',phase:30});
+   }
+   if(kind==='beat'||kind==='vanish'){p.w=62;p.x=p.baseX=mid-31;}
+   platforms.push(p);
+   stageFlags.push({x:left-75,active:false},{x:right+22,active:false});
+   stageChallenges.push({idx,left,right,kind,mid,platform:p});
+ }
+ // Ground patrol ranges are clipped at edges, so enlarged voids remain readable.
+ for(let e of enemies)if(e.type!=='bat'){
+   const r=grounds.find(g=>e.base>=g.x&&e.base+e.w<=g.x+g.w);
+   if(r)e.range=Math.max(0,Math.min(e.range,e.base-r.x,r.x+r.w-e.base-e.w));
+   else {const g=grounds.find(g=>g.x>=e.base);if(g){e.x=e.base=g.x+15;e.range=0;}}
+ }
+ // Each trap is on an open stretch, away from gates, chests and checkpoints.
+ const placements=[2,4,6];
+ for(let i=0;i<sd.trap.length;i++){
+   let g=grounds[placements[i]];if(!g)continue;
+   let x=g.x+Math.round(g.w*.46);
+   const blocked=xx=>gates.some(s=>Math.abs(s.x-xx)<82)||chests.some(s=>Math.abs(s.x-xx)<45)||stageFlags.some(s=>Math.abs(s.x-xx)<45);
+   for(let j=0;j<8&&blocked(x);j++)x=g.x+45+j*26;
+   if(blocked(x)||x>g.x+g.w-60)continue;
+   stageTraps.push({kind:sd.trap[i],x,y:FLOOR,w:sd.trap[i]==='current'?92:sd.trap[i]==='rock'?24:30,phase:i*49+chapter*9,origin:x,dx:0});
+ }
+ stageFlags.sort((a,b)=>a.x-b.x);
+}
+function advanceStage(){
+ if(typeof powerTimers!=='undefined'&&powerTimers.fermata>0){for(let p of platforms){p.dx=0;p.dy=0;}return;}
+ stageClock++;
+ let easy=diffChoice==='easy',hard=diffChoice==='hard';
+ for(let p of platforms){
+   if(!p.kind)continue;
+   let x=p.x,y=p.y,phase=stageClock+p.phase;
+   if(p.kind==='moving'){p.x=p.baseX+Math.sin(phase/(easy?43:hard?28:34))*20;}
+   if(p.kind==='lift'){p.y=p.baseY+Math.sin(phase/(easy?45:hard?29:36))*16;}
+   if(p.kind==='beat'||p.kind==='vanish'){
+      // Four beats: 1–3 solid, 4 off; pulse remains visible even with sound muted.
+      let beat=easy?38:hard?26:32;p.beat=Math.floor(phase/beat)%4;p.sub=phase%beat;p.active=p.beat<3;if(p.kind==='beat'&&p.sub===0&&Math.abs(P.x-p.x)<145)tone(p.beat===0?720:480,.035,'triangle',.045);
+   }
+   if(p.kind==='crumble'||p.kind==='rise'){
+      if(p.recover>0){p.recover--;p.active=false;if(!p.recover){p.active=true;p.crack=0;}}
+      else if(p.crack>0&&++p.crack>(easy?47:hard?25:34)){p.active=false;p.recover=easy?75:105;}
+   }
+   p.dx=p.x-x;p.dy=p.y-y;
+ }
+ for(let r of stageTraps){
+   if(r.kind==='rock'){let old=r.x;r.x=r.origin+Math.sin((stageClock+r.phase)/37)*38;r.dx=r.x-old;}
+ }
+}
+function carryPlatform(){
+ if(!P.support||!P.grounded)return;
+ let p=P.support;if(!standable(p)){P.grounded=false;P.support=null;return;}
+ if(p.kind){P.x+=p.dx||0;P.y+=p.dy||0;}
+}
+function landStage(p){
+ P.support=p;if(p.kind==='crumble'||p.kind==='rise'){if(!p.crack){p.crack=1;burst(P.x+10,p.y,'#c7ab8b',5);}}
+}
+function updateStageHazards(){
+ for(let flag of stageFlags){
+   if(!flag.active&&P.grounded&&P.support&&grounds.includes(P.support)&&P.x+P.w>=flag.x&&P.x<=flag.x+19&&flag.x>P.checkpoint){
+      flag.active=true;P.checkpoint=flag.x;if(upgrades.regen&&!regenUsed&&P.life<P.maxLife){P.life++;regenUsed=true;burst(P.x+10,P.y+12,'#8de1b5',16);}notice('FARO DE LAS MUSAS · PUNTO DE CONTROL',100);fx('ok');
+   }
+ }
+ if(powerOn('fermata'))return;
+ for(const r of stageTraps){
+   if(r.kind==='current')continue;
+   let p=(stageClock+r.phase)%trapPeriod(),warning=p>=trapPeriod()-25,active=p<Math.round(trapPeriod()*.38);
+   if(r.kind==='spike')active=p<Math.round(trapPeriod()*.51);
+   if(r.kind==='rock')active=true;
+   if(!active)continue;
+   const box={x:r.x,y:FLOOR-(r.kind==='flame'?58:r.kind==='rock'?23:17),w:r.w,h:r.kind==='flame'?58:r.kind==='rock'?23:17};
+   if(hit(P,box)){damage();if(mode!=='play')return;}
+ }
+ // Volcanic chase: lava rises within the last gap, sinks on leaving it.
+ for(const c of stageChallenges)if(c.kind==='rise'){
+   if(P.x+P.w>c.left&&P.x<c.right){c.rise=Math.min(100,(c.rise||0)+(diffChoice==='easy'?.22:diffChoice==='hard'?.63:.45));}
+   else c.rise=Math.max(0,(c.rise||0)-2);
+   if((c.rise||0)>0&&hit(P,{x:c.left,y:H+9-c.rise,w:c.right-c.left,h:c.rise}))damage();
+ }
+}
+function drawStagePlatform(p,cam){
+ let x=p.x-cam,y=p.y;if(x+p.w<0||x>W)return;
+ if(!p.kind){stone16(x,y,p.w,p.h);return;}
+ const color=p.kind==='moving'||p.kind==='lift'?'#86cce2':p.kind==='beat'?'#f4d17e':p.kind==='vanish'?'#b9a2ff':'#e9a47e';
+ if(!standable(p)){for(let i=0;i<p.w;i+=6)rect(x+i,y,3,2,p.kind==='crumble'||p.kind==='rise'?'#7b554d':'#796792');return;}
+ stone16(x,y,p.w,p.h);rect(x,y,p.w,2,color);
+ if(p.kind==='moving'||p.kind==='lift'){rect(x+p.w/2-9,y+4,18,3,'#31495d');text(p.kind==='lift'?'↕':'↔',x+p.w/2,y-5,color,10,'center');}
+ if(p.kind==='crumble'||p.kind==='rise'){for(let i=8;i<p.w;i+=13){rect(x+i,y+2,1,7,'#221d26');rect(x+i+1,y+5,4,1,'#221d26');}if(p.crack)rect(x,y-3,p.w*Math.min(1,p.crack/34),2,'#ffb37a');}
+ if(p.kind==='beat'||p.kind==='vanish'){for(let i=0;i<4;i++){rect(x+4+i*(p.w-8)/4,y-8,5,4,i===(p.beat||0)?'#fff5bc':'#4e425f');}if(p.kind==='beat')text('1  2  3  4',x+p.w/2,y-13,color,7,'center');}
+}
+function drawStageHazards(cam){
+ for(const f of stageFlags){let x=f.x-cam;if(x<-20||x>W+20)continue;rect(x+7,FLOOR-34,2,34,'#c69c74');rect(x+2,FLOOR-34,13,9,f.active?'#90e5bf':'#7c7392');rect(x+4,FLOOR-32,9,5,f.active?'#e1ffe6':'#b0a6ce');}
+ for(const c of stageChallenges){
+  if(c.kind==='rise'&&c.rise){let x=c.left-cam,y=H+9-c.rise;rect(x,y,c.right-c.left,Math.max(1,c.rise),'#983e3c');rect(x,y,c.right-c.left,3,'#ffae4d');}
+ }
+ for(const r of stageTraps){let x=r.x-cam;if(x+r.w<-10||x>W+10)continue;
+  if(r.kind==='current'){rect(x,FLOOR-3,r.w,3,'#60a6bd');for(let i=0;i<r.w;i+=15)text('‹',x+i,FLOOR-7,'#9dddde',8);continue;}
+  let p=(stageClock+r.phase)%trapPeriod(),warning=p>=trapPeriod()-25,active=p<Math.round(trapPeriod()*(r.kind==='spike'?.51:.38));
+  if(r.kind==='rock'){let y=FLOOR-24;poly([[x+5,y],[x+19,y],[x+24,y+8],[x+21,y+21],[x+10,y+24],[x,y+17],[x,y+7]],'#a58b83');rect(x+5,y+4,10,3,'#d7c0a3');rect(x+12,y+13,5,4,'#61525d');continue;}
+  rect(x,FLOOR-4,r.w,4,warning?'#fff08c':'#824d56');
+  if(warning){text('!',x+r.w/2,FLOOR-14,'#ffdd8a',10,'center');}
+  if(!active)continue;
+  if(r.kind==='spike')for(let j=0;j<r.w;j+=10)poly([[x+j,FLOOR],[x+j+5,FLOOR-17],[x+j+10,FLOOR]],'#e6cdbe');
+  else {for(let j=0;j<r.w;j+=9){let h=43+Math.sin(ticks*.23+j)*10;poly([[x+j,FLOOR],[x+j+4,FLOOR-h],[x+j+10,FLOOR]],'#d86145');poly([[x+j+2,FLOOR],[x+j+5,FLOOR-h*.7],[x+j+8,FLOOR]],'#ffcf74');}}
+ }
+}
+
 function level(){
  let d=CHAPTERS[chapter];END=d.len;grounds=[];platforms=[];gates=[];chests=[];coins=[];shields=[];enemies=[];shots=[];hazards=[];particles=[];drops=[];
- d.g.forEach(a=>ground(...a));d.p.forEach(a=>platform(...a));gates=d.gate.map((x,i)=>({x,open:false,id:i+1}));chests=d.chest.map(([x,y])=>({x,y,used:false}));shields=d.shield.map(x=>({x,y:FLOOR-22,w:14,h:18,on:true}));d.e.forEach(a=>spawn(...a));
- for(let p of platforms)for(let j=0;j<3;j++)coins.push({x:p.x+15+j*19,y:p.y-14,w:8,h:10,on:true});
- let hp=cfg.boss+d.bonus;boss={name:d.boss,x:d.bx,y:FLOOR-d.bh,w:d.bw,h:d.bh,hp,max:hp,dir:-1,cd:90,shield:true,phase:0,alive:true,hitFlash:0,trigger:d.trigger,min:d.trigger+75,maxX:END-d.bw-25,kind:chapter};bossActive=false;
+ d.g.forEach(a=>ground(...a));d.p.forEach(a=>platform(...a));gates=d.gate.map((x,i)=>({x,open:false,id:i+1}));chests=d.chest.map(([x,y])=>({x,y,used:false}));shields=d.shield.map(x=>({x,y:FLOOR-22,w:14,h:18,on:true}));d.e.forEach(a=>spawn(...a));configureStage();
+ for(let p of platforms.filter(p=>!p.kind))for(let j=0;j<3;j++)coins.push({x:p.x+15+j*19,y:p.y-14,w:8,h:10,on:true});
+ let hp=cfg.boss+d.bonus;boss={name:d.boss,x:d.bx,y:FLOOR-d.bh,w:d.bw,h:d.bh,hp,max:hp,dir:-1,cd:90,shield:true,phase:0,alive:true,hitFlash:0,trigger:d.trigger,min:d.trigger+75,maxX:END-d.bw-25,kind:chapter};bossActive=false;placeRelic();
 }
-function beginLevel(n,checkpoint=true){chapter=n;let life=P.life,maxLife=P.maxLife,shield=P.shield;P={x:35,y:FLOOR-40,w:21,h:40,vx:0,vy:0,face:1,grounded:true,life,maxLife,shield,shieldMax:1+upgrades.shield,inv:0,cd:0,checkpoint:35,walk:0,airJumpUsed:false};camera=0;progressMax=0;shake=0;lookFrames=0;temptSeen=-1;completed=false;level();$('progress').style.width='0%';if(checkpoint){entrySave=snapshot('level');persist(entrySave)}else entrySave=snapshot('level');mode='play';show(null);notice('CAP. '+(chapter+1)+' · '+CHAPTERS[chapter].name.toUpperCase(),180);syncMusic();}
+function beginLevel(n,checkpoint=true){chapter=n;resetRPGStage();let life=P.life,maxLife=P.maxLife,shield=P.shield;P={x:35,y:FLOOR-40,w:21,h:40,vx:0,vy:0,face:1,grounded:true,life,maxLife,shield,shieldMax:shieldCap(),inv:0,cd:0,checkpoint:35,walk:0,airJumpUsed:false,support:null};camera=0;progressMax=0;shake=0;lookFrames=0;temptSeen=-1;completed=false;level();$('progress').style.width='0%';if(checkpoint){entrySave=snapshot('level');persist(entrySave)}else entrySave=snapshot('level');mode='play';show(null);notice('CAP. '+(chapter+1)+' · '+CHAPTERS[chapter].name.toUpperCase(),180);syncMusic();}
 function story(queue,after){storyQueue=queue;storyPos=0;storyAfter=after;mode='story';show('story');renderStory();}
 function renderStory(){let f=storyQueue[storyPos];$('storyChapter').textContent=f.chapter||'MUSICA ARCANUM · ORFEO';$('storyTitle').textContent=f.title;$('storyText').textContent=f.text;$('storyIndex').textContent=(storyPos+1)+' / '+storyQueue.length;$('storyNext').textContent=storyPos===storyQueue.length-1?'CONTINUAR →':'SIGUIENTE →';drawStory(f.art??chapter);}
 $('storyNext').onclick=()=>{if(mode!=='story')return;if(++storyPos<storyQueue.length)renderStory();else{let cb=storyAfter;storyAfter=null;cb?.();}};
-function chapterStory(n){let d=CHAPTERS[n];story(d.intro.map(text=>({title:d.name,text,chapter:'CAPÍTULO '+(n+1)+' / 6',art:n})),()=>beginLevel(n));}
-function start(){initAudio();gradeChoice=$('grade').value;diffChoice=$('difficulty').value;selectedGrade=gradeChoice;cfg=DIFF[diffChoice];chapter=0;pages=0;upgrades={shield:0,double:0,rapid:0,power:0,heart:0};lostEurydice=false;P={life:cfg.lives,maxLife:cfg.lives,shield:0};elapsed=0;camera=0;score=0;correct=0;attempts=0;wrongLog=[];used=new Set;progressMax=0;shake=0;currentQ=null;quizContext=null;completed=false;entrySave=null;music.currentTime=0;try{localStorage.removeItem(SAVE)}catch{}
- story([{title:'El canto de Orfeo',text:'Hijo de Calíope y, según una tradición, de Apolo, Orfeo posee una lira capaz de conmover a las piedras, los animales y los dioses.',art:-1},{title:'La pérdida de Eurídice',text:'Una serpiente hiere mortalmente a su amada Eurídice. Orfeo decide descender vivo al reino de los muertos para pedir que le sea devuelta.',art:-2},{title:CHAPTERS[0].name,text:CHAPTERS[0].intro[0],chapter:'CAPÍTULO 1 / 6',art:0}],()=>beginLevel(0));}
+function chapterStory(n){let d=CHAPTERS[n];story([...d.intro,STAGE_DESIGNS[n].hint].map(text=>({title:d.name,text,chapter:'CAPÍTULO '+(n+1)+' / 6',art:n})),()=>beginLevel(n));}
+function start(){initAudio();gradeChoice=$('grade').value;diffChoice=$('difficulty').value;selectedGrade=gradeChoice;cfg=DIFF[diffChoice];chapter=0;pages=0;upgrades={...SKILL_DEFAULT};freshRPG();lostEurydice=false;P={life:cfg.lives,maxLife:cfg.lives,shield:0};elapsed=0;camera=0;score=0;correct=0;attempts=0;wrongLog=[];used=new Set;progressMax=0;shake=0;currentQ=null;quizContext=null;completed=false;entrySave=null;music.currentTime=0;try{localStorage.removeItem(SAVE)}catch{}
+ story([{title:'El canto de Orfeo',text:'Hijo de Calíope y, según una tradición, de Apolo, Orfeo posee una lira capaz de conmover a las piedras, los animales y los dioses.',art:-1},{title:'La pérdida de Eurídice',text:'Una serpiente hiere mortalmente a su amada Eurídice. Orfeo decide descender vivo al reino de los muertos para pedir que le sea devuelta.',art:-2},{title:CHAPTERS[0].name,text:CHAPTERS[0].intro[0]+' '+STAGE_DESIGNS[0].hint,chapter:'CAPÍTULO 1 / 6',art:0}],()=>beginLevel(0));}
 function dropPages(e){for(let i=0;i<e.pages;i++)drops.push({x:e.x+5+i*11,y:e.y+5,w:10,h:13,vx:i?0.7:-0.55,vy:-2.8,on:true});}
-function updateDrops(){for(let c of drops){if(!c.on)continue;let bottom=c.y+c.h;c.vy+=.19;c.x+=c.vx;c.y+=c.vy;let surfaces=[...grounds,...platforms].filter(r=>c.x+c.w>r.x&&c.x<r.x+r.w&&bottom<=r.y&&c.y+c.h>=r.y&&c.vy>=0).sort((a,b)=>a.y-b.y);if(surfaces.length){c.y=surfaces[0].y-c.h;c.vy=0;c.vx=0;}if(c.y>H+30){c.on=false;continue}if(hit(P,c)||Math.hypot(P.x+P.w/2-c.x-5,P.y+P.h/2-c.y-6)<23){c.on=false;pages++;fx('coin');burst(c.x,c.y,'#ffe6ad',6);}}}
+function updateDrops(){for(let c of drops){if(!c.on)continue;let bottom=c.y+c.h;c.vy+=.19;c.x+=c.vx;c.y+=c.vy;let surfaces=[...grounds,...platforms.filter(standable)].filter(r=>c.x+c.w>r.x&&c.x<r.x+r.w&&bottom<=r.y&&c.y+c.h>=r.y&&c.vy>=0).sort((a,b)=>a.y-b.y);if(surfaces.length){c.y=surfaces[0].y-c.h;c.vy=0;c.vx=0;}if(c.y>H+30){c.on=false;continue}if(hit(P,c)||Math.hypot(P.x+P.w/2-c.x-5,P.y+P.h/2-c.y-6)<23){c.on=false;pages++;addResonance(5);fx('coin');burst(c.x,c.y,'#ffe6ad',6);}}}
 const SHOP=[
- {id:'shield',title:'Égida de Atenea',desc:()=> 'Escudo máximo: '+(1+upgrades.shield)+' → '+(2+upgrades.shield)+' impactos. Lo recarga.',cost:4,max:2},
- {id:'double',title:'Salto de Hermes',desc:()=> 'Un segundo salto en el aire. Pulsa salto otra vez.',cost:6,max:1},
- {id:'rapid',title:'Lira de Apolo',desc:()=> 'Dispara notas con mayor frecuencia.',cost:5,max:1},
- {id:'power',title:'Cuerdas de oro',desc:()=> 'Cada nota inflige 2 de daño.',cost:8,max:1},
- {id:'heart',title:'Favor de Calíope',desc:()=> 'Aumenta en 1 la vida máxima y recupera una vida.',cost:5,max:2},
- {id:'heal',title:'Ambrosía',desc:()=> 'Recupera una vida perdida.',cost:2,max:99},
- {id:'recharge',title:'Óbolo protector',desc:()=> 'Restaura todas las cargas del escudo actual.',cost:2,max:99}
+ {id:'rapid',branch:'apolo',title:'Lira de Apolo',desc:()=> 'Dispara notas con mayor frecuencia.',cost:5,max:1},
+ {id:'power',branch:'apolo',title:'Cuerdas de oro',desc:()=> '+1 de daño por nota.',cost:8,max:1},
+ {id:'twin',branch:'apolo',title:'Doble cuerda',desc:()=> 'Dispara dos notas a distinta altura.',cost:7,max:1,req:['rapid',1]},
+ {id:'pierce',branch:'apolo',title:'Nota perforante',desc:()=> 'Atraviesa un enemigo adicional.',cost:7,max:1,req:['power',1]},
+ {id:'crescendo',branch:'apolo',title:'Crescendo',desc:()=>POWER_LIST.find(p=>p.id==='crescendo').desc,cost:5,max:1,req:['power',1]},
+ {id:'ostinato',branch:'apolo',title:'Ostinato',desc:()=>POWER_LIST.find(p=>p.id==='ostinato').desc,cost:5,max:1,req:['rapid',1]},
+ {id:'shield',branch:'atenea',title:'Égida de Atenea',desc:()=> 'Escudo máximo: '+shieldCap()+' → '+(shieldCap()+1)+' impactos. Lo recarga.',cost:4,max:2},
+ {id:'heart',branch:'atenea',title:'Favor de Calíope',desc:()=> '+1 vida máxima y recupera una vida.',cost:5,max:2},
+ {id:'regen',branch:'atenea',title:'Restauración',desc:()=> 'Un faro restaura una vida perdida, una vez por capítulo.',cost:6,max:1,req:['heart',1]},
+ {id:'reflect',branch:'atenea',title:'Eco protector',desc:()=> 'Al bloquear un proyectil con el escudo, lo devuelve en forma de nota.',cost:7,max:1,req:['shield',2]},
+ {id:'pianissimo',branch:'atenea',title:'Pianissimo',desc:()=>POWER_LIST.find(p=>p.id==='pianissimo').desc,cost:5,max:1,req:['shield',1]},
+ {id:'ritardando',branch:'atenea',title:'Ritardando',desc:()=>POWER_LIST.find(p=>p.id==='ritardando').desc,cost:6,max:1,req:['heart',1]},
+ {id:'double',branch:'hermes',title:'Salto de Hermes',desc:()=> 'Un segundo salto en el aire. Pulsa salto otra vez.',cost:6,max:1},
+ {id:'accelerando',branch:'hermes',title:'Accelerando',desc:()=>POWER_LIST.find(p=>p.id==='accelerando').desc,cost:4,max:1},
+ {id:'glissando',branch:'hermes',title:'Glissando',desc:()=>POWER_LIST.find(p=>p.id==='glissando').desc,cost:5,max:1,req:['double',1]},
+ {id:'feather',branch:'hermes',title:'Pluma alada',desc:()=> 'Mantén SALTO durante la caída para descender despacio.',cost:6,max:1,req:['double',1]},
+ {id:'fermata',branch:'hermes',title:'Fermata',desc:()=>POWER_LIST.find(p=>p.id==='fermata').desc,cost:6,max:1,req:['accelerando',1]},
+ {id:'heal',branch:'provision',title:'Ambrosía',desc:()=> 'Recupera una vida perdida.',cost:2,max:99},
+ {id:'recharge',branch:'provision',title:'Óbolo protector',desc:()=> 'Restaura todas las cargas del escudo actual.',cost:2,max:99}
 ];
-function maxed(item){return item.id==='heal'?P.life>=P.maxLife:item.id==='recharge'?P.shield>=1+upgrades.shield:upgrades[item.id]>=item.max;}
-function buy(id){if(mode!=='market')return false;let item=SHOP.find(x=>x.id===id);if(!item||pages<item.cost||maxed(item))return false;pages-=item.cost;if(id==='heal')P.life++;else if(id==='recharge')P.shield=1+upgrades.shield;else{upgrades[id]++;if(id==='shield')P.shield=1+upgrades.shield;if(id==='heart'){P.maxLife++;P.life++;}}shopMessage='Adquirido: '+item.title;fx('coin');persist(snapshot('market'));renderMarket();return true;}
-function renderMarket(){$('marketChapter').textContent='CAPÍTULO '+(chapter+1)+' SUPERADO · MERCADO';$('balance').textContent='PÁGINAS DE PARTITURA: '+pages;$('shopLives').textContent='VIDA '+P.life+'/'+P.maxLife+' · ESCUDO '+P.shield+'/'+(1+upgrades.shield);$('shopStatus').textContent=shopMessage;$('shopItems').replaceChildren();for(let item of SHOP){let card=document.createElement('div');card.className='shopitem';let label=document.createElement('strong');label.textContent=item.title;let desc=document.createElement('small');desc.textContent=maxed(item)?(item.id==='heal'||item.id==='recharge'?'Ya está completo.':'Mejora al máximo.'):item.desc();let btn=document.createElement('button');btn.textContent=maxed(item)?'COMPLETO':'COMPRAR · '+item.cost+' ♫';btn.disabled=maxed(item)||pages<item.cost;btn.onclick=()=>buy(item.id);card.append(label,desc,btn);$('shopItems').appendChild(card);}}
+function maxed(item){return item.id==='heal'?P.life>=P.maxLife:item.id==='recharge'?P.shield>=shieldCap():(upgrades[item.id]||0)>=item.max;}
+function skillLocked(item){return !!item.req&&(upgrades[item.req[0]]||0)<item.req[1];}
+function buy(id){
+ if(mode!=='market')return false;let item=SHOP.find(x=>x.id===id);
+ if(!item||pages<item.cost||maxed(item)||skillLocked(item))return false;
+ pages-=item.cost;if(id==='heal')P.life++;else if(id==='recharge')P.shield=shieldCap();
+ else{upgrades[id]=(upgrades[id]||0)+1;if(id==='shield'){P.shieldMax=shieldCap();P.shield=P.shieldMax;}if(id==='heart'){P.maxLife++;P.life++;}}
+ shopMessage='Adquirido: '+item.title;fx('coin');persist(snapshot('market'));renderMarket();return true;
+}
+function renderMarket(){
+ $('marketChapter').textContent='CAPÍTULO '+(chapter+1)+' SUPERADO · MERCADO';
+ $('balance').textContent='PÁGINAS DE PARTITURA: '+pages;
+ $('shopLives').textContent='VIDA '+P.life+'/'+P.maxLife+' · ESCUDO '+P.shield+'/'+shieldCap();
+ $('shopStatus').textContent=shopMessage;$('shopItems').replaceChildren();$('marketTabs').replaceChildren();
+ for(let [id,label] of [['apolo','APOLO'],['atenea','ATENEA'],['hermes','HERMES'],['provision','AVITUALLAR']]){
+   let btn=document.createElement('button');btn.textContent=label;btn.className=marketTab===id?'selected':'';btn.onclick=()=>{marketTab=id;renderMarket()};$('marketTabs').appendChild(btn);
+ }
+ for(let item of SHOP.filter(x=>x.branch===marketTab)){
+   let card=document.createElement('div');card.className='shopitem';
+   let label=document.createElement('strong');label.textContent=item.title;
+   let desc=document.createElement('small');let req=item.req&&SHOP.find(x=>x.id===item.req[0]);
+   desc.textContent=maxed(item)?'Mejora al máximo.':skillLocked(item)?item.desc()+' Requiere '+req.title+(item.req[1]>1?' nivel '+item.req[1]:'')+'.':item.desc();
+   let btn=document.createElement('button');btn.textContent=maxed(item)?'COMPLETO':skillLocked(item)?'BLOQUEADO':'COMPRAR · '+item.cost+' ♫';btn.disabled=maxed(item)||skillLocked(item)||pages<item.cost;btn.onclick=()=>buy(item.id);card.append(label,desc,btn);$('shopItems').appendChild(card);
+ }
+}
+$('marketInventory').onclick=openInventory;$('pauseInventory').onclick=openInventory;$('inventoryBack').onclick=closeInventory;
 function openMarket(){mode='market';shopMessage='';show('market');persist(snapshot('market'));renderMarket();}
 $('depart').onclick=()=>{if(mode!=='market'||chapter>=5)return;chapterStory(chapter+1);};
 function completeLevel(){if(completed||mode!=='play')return;completed=true;score+=1000;pages+=4+Math.floor(chapter/2);if(chapter===5){story([{title:'La última canción',text:lostEurydice?'El Diablo del Abismo se disuelve. La lira de Orfeo alcanza el alma de Eurídice y la llama de nuevo hacia la luz.':'El Diablo del Abismo se desvanece. Hades mantiene su palabra: ya nada puede separar a Orfeo de Eurídice.',art:5},{title:'El mundo de los vivos',text:'Cuando los dos alcanzan la luz del día, Orfeo por fin puede mirar a Eurídice. Su música ha cambiado el destino. Este es el final alternativo de Musica Arcanum.',art:-1}],()=>finish(true));return;}let d=CHAPTERS[chapter];persist(snapshot('market'));let frames=d.out.map(text=>({title:d.boss+' · prueba superada',text,chapter:'CAPÍTULO '+(chapter+1)+' COMPLETADO',art:chapter}));story(frames,openMarket);}
@@ -309,11 +621,11 @@ async function toggleFullscreen(){
  }catch{}finally{fullPending=false;} // denied: keep the expanded viewport
 }
 $('full').onclick=toggleFullscreen;
-const KEY={ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowUp:'jump',Space:'jump',KeyW:'jump',KeyX:'shoot',KeyJ:'shoot',KeyE:'action',KeyK:'action'};
+const KEY={ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',ArrowUp:'jump',Space:'jump',KeyW:'jump',KeyX:'shoot',KeyJ:'shoot',KeyE:'action',KeyK:'action',KeyC:'power'};
 window.addEventListener('keydown',e=>{
  if(e.code==='KeyF'&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!['INPUT','TEXTAREA','SELECT'].includes(e.target?.tagName)&&!e.target?.isContentEditable){e.preventDefault();if(!e.repeat)toggleFullscreen();return}
  if(e.code==='Escape'&&expanded){if(!nativeFullscreen()){e.preventDefault();if(!e.repeat)toggleFullscreen()}return}
- if(e.code==='Escape'&&mode!=='menu'&&mode!=='quiz'){e.preventDefault();if(!e.repeat)pause();return}if(mode==='quiz'&&['Digit1','Digit2','Digit3'].includes(e.code)){let b=$('answers').children[Number(e.code.slice(-1))-1];if(b&&!b.disabled)b.click();return}if(KEY[e.code]&&mode==='play'){e.preventDefault();keyboardHeld.add(e.code);refreshInput();}});
+ if(e.code==='Escape'&&mode!=='menu'&&mode!=='quiz'){e.preventDefault();if(!e.repeat){if(mode==='inventory')closeInventory();else pause();}return}if(mode==='quiz'&&['Digit1','Digit2','Digit3'].includes(e.code)){let b=$('answers').children[Number(e.code.slice(-1))-1];if(b&&!b.disabled)b.click();return}if(KEY[e.code]&&mode==='play'){e.preventDefault();keyboardHeld.add(e.code);refreshInput();}});
 window.addEventListener('keyup',e=>{if(keyboardHeld.delete(e.code))refreshInput();});
 const activeGesture={capture:true,passive:false};
 const cancelNative=e=>{if(e.cancelable)e.preventDefault();};
@@ -366,41 +678,42 @@ window.addEventListener('pagehide',clearInput);
 window.addEventListener('blur',()=>{clearInput();if(mode==='play')pause()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&mode==='play')pause()});
 function question(context){if(mode!=='play')return;quizContext=context;let pool=QS.map((q,i)=>({q,i})).filter(o=>selectedGrade==='mix'||String(o.q[0])===selectedGrade);let free=pool.filter(o=>!used.has(o.i));if(!free.length){pool.forEach(o=>used.delete(o.i));free=pool;}let o=free[Math.floor(Math.random()*free.length)];used.add(o.i);currentQ=o.q;let q=o.q;mode='quiz';show('quiz');$('quizType').textContent=context.type==='gate'?'PUERTA DEL CONOCIMIENTO '+context.target.id+'/2':context.type==='chest'?'COFRE DE RESONANCIA':boss.name;$('quizTitle').textContent=context.type==='gate'?'Rompe el sello musical':context.type==='chest'?'Gana una vida y 150 puntos':chapter===2?'Convence al soberano con tu música':'Rompe su protección musical';$('question').textContent=q[1];$('listen').hidden=!q[5];$('listen').onclick=()=>playExample(q);$('feedback').textContent='';$('feedback').className='feedback';$('quizHint').textContent='Elige una respuesta.';$('nextQ').hidden=true;$('answers').replaceChildren();let order=[0,1,2];for(let i=order.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}order.forEach((n,j)=>{let b=document.createElement('button');b.textContent=(j+1)+'. '+q[2][n];b.onclick=()=>answer(n,b,order);$('answers').appendChild(b);});}
-function answer(n,b,order){if(mode!=='quiz'||!$('nextQ').hidden)return;let q=currentQ,ok=n===q[3];attempts++;if(ok){correct++;score+=100;fx('ok')}else{wrongLog.push({q:q[1],a:q[2][q[3]]});fx('bad');score=Math.max(0,score-30);}$('answers').querySelectorAll('button').forEach((el,j)=>{el.disabled=true;if(order[j]===q[3])el.classList.add('good')});if(!ok)b.classList.add('bad');$('feedback').textContent=(ok?'¡Correcto! ':'No es correcto. ')+q[4];$('feedback').className='feedback '+(ok?'ok':'no');$('quizHint').textContent=ok?'+100 puntos de conocimiento':quizContext.type==='chest'?'Cofre sin recompensa.':'Puedes intentarlo de nuevo con otra pregunta.';$('nextQ').textContent=!ok&&quizContext.type!=='chest'?'OTRA PREGUNTA':'CONTINUAR';$('nextQ').hidden=false;$('nextQ').onclick=()=>{let c=quizContext;mode='play';show(null);if(!ok&&c.type!=='chest'){question(c);return}if(c.type==='gate'){c.target.open=true;P.checkpoint=c.target.x+34;notice('¡SELLO ROTO! PUNTO DE CONTROL');score+=100;burst(c.target.x+12,180,'#f3d37e',22)}if(c.type==='chest'){c.target.used=true;if(ok){P.life=Math.min(P.maxLife,P.life+1);score+=150;notice('COFRE ABIERTO · +150 PTS');}else notice('EL COFRE SE HA CERRADO')}if(c.type==='boss'){boss.shield=false;boss.cd=95;notice('¡PROTECCIÓN ROTA! TOCA TU LIRA');}syncMusic();};}
+function answer(n,b,order){if(mode!=='quiz'||!$('nextQ').hidden)return;let q=currentQ,ok=n===q[3];attempts++;if(ok){correct++;score+=100;addResonance(22);if(relicOn('crown'))pages++;fx('ok')}else{wrongLog.push({q:q[1],a:q[2][q[3]]});fx('bad');score=Math.max(0,score-30);}$('answers').querySelectorAll('button').forEach((el,j)=>{el.disabled=true;if(order[j]===q[3])el.classList.add('good')});if(!ok)b.classList.add('bad');$('feedback').textContent=(ok?'¡Correcto! ':'No es correcto. ')+q[4];$('feedback').className='feedback '+(ok?'ok':'no');$('quizHint').textContent=ok?'+100 puntos de conocimiento':quizContext.type==='chest'?'Cofre sin recompensa.':'Puedes intentarlo de nuevo con otra pregunta.';$('nextQ').textContent=!ok&&quizContext.type!=='chest'?'OTRA PREGUNTA':'CONTINUAR';$('nextQ').hidden=false;$('nextQ').onclick=()=>{let c=quizContext;mode='play';show(null);if(!ok&&c.type!=='chest'){question(c);return}if(c.type==='gate'){c.target.open=true;P.checkpoint=c.target.x+34;notice('¡SELLO ROTO! PUNTO DE CONTROL');score+=100;burst(c.target.x+12,180,'#f3d37e',22)}if(c.type==='chest'){c.target.used=true;if(ok){P.life=Math.min(P.maxLife,P.life+1);score+=150;notice('COFRE ABIERTO · +150 PTS');}else notice('EL COFRE SE HA CERRADO')}if(c.type==='boss'){boss.shield=false;boss.cd=95;notice('¡PROTECCIÓN ROTA! TOCA TU LIRA');}syncMusic();};}
 function burst(x,y,c,n=8){for(let i=0;i<n;i++)particles.push({x,y,vx:rnd(-2,2),vy:rnd(-2.2,-.4),life:rnd(16,35),c});}
 function damage(fall=false){if(mode!=='play'||(!fall&&P.inv>0))return;
  if(!fall&&P.shield){P.shield--;P.inv=cfg.damageInv;P.vy=-3;P.x=clamp(P.x-P.face*9,0,END-P.w);fx('shieldBreak');burst(P.x+10,P.y+16,'#7ae9df',24);notice('IMPACTO BLOQUEADO · ESCUDO '+P.shield+'/'+P.shieldMax,130);return;}
- P.life--;fx('hit');shake=10;burst(P.x+10,P.y+16,'#f5a1bb',14);if(P.life<=0){finish(false);return}if(fall){P.x=P.checkpoint;P.y=FLOOR-P.h;P.vy=0;P.vx=0;P.airJumpUsed=false;camera=clamp(P.x-130,0,END-W);hazards=[];notice('PUNTO DE CONTROL');}else{P.vy=-4;P.x=clamp(P.x-P.face*12,0,END-P.w);}P.inv=cfg.damageInv;}
+ if(P.life===1&&relicOn('obol')&&!obolUsed){obolUsed=true;P.life++;notice('ÓBOLO DE CARONTE · UNA SEGUNDA OPORTUNIDAD',160);}P.life--;fx('hit');shake=10;burst(P.x+10,P.y+16,'#f5a1bb',14);if(P.life<=0){finish(false);return}if(fall){P.x=P.checkpoint;P.y=FLOOR-P.h;P.vy=0;P.vx=0;P.airJumpUsed=false;P.support=null;camera=clamp(P.x-130,0,END-W);hazards=[];notice('PUNTO DE CONTROL');}else{P.vy=-4;P.x=clamp(P.x-P.face*12,0,END-P.w);}P.inv=cfg.damageInv;}
 function finish(win){if(mode==='end')return;mode='end';show('endMenu');let pct=attempts?Math.round(correct/attempts*100):0;let time=Math.floor(elapsed/60);$('endLabel').textContent=win?'MISIÓN COMPLETADA':'GAME OVER';$('endTitle').textContent=win?(lostEurydice?'¡Eurídice renace!':'¡Juntos bajo el sol!'):'La lira guarda silencio';$('endText').textContent=win?(lostEurydice?'La duda rompió el pacto, pero Orfeo venció al Diablo del Abismo y recuperó a Eurídice. Un final alternativo al mito.':'Orfeo mantuvo su promesa, venció al Diablo del Abismo y salió del Hades junto a Eurídice. Un final alternativo al mito.'):chapter===5?'El Diablo del Abismo ha vencido. Eurídice queda en el reino de los muertos. Puedes reintentar el último capítulo y cambiar el desenlace.':'Capítulo '+(chapter+1)+' · Puedes reintentarlo desde su inicio conservando las compras anteriores.';$('retryLevel').hidden=win||!entrySave;if(win){try{localStorage.removeItem(SAVE)}catch{}}$('stats').innerHTML='<div class="stat">CAPÍTULOS<strong>'+(win?6:chapter)+'/6</strong></div><div class="stat">PÁGINAS RESTANTES<strong>'+pages+'</strong></div><div class="stat">PUNTOS ARCADE<strong>'+score+'</strong></div><div class="stat">ACIERTOS MUSICALES<strong>'+correct+'/'+attempts+'</strong></div><div class="stat">PRECISIÓN MUSICAL<strong>'+pct+'%</strong></div><div class="stat">TIEMPO<strong>'+Math.floor(time/60)+':'+String(time%60).padStart(2,'0')+'</strong></div>';$('review').replaceChildren();if(wrongLog.length){let label=document.createElement('div');label.className='hudnote';label.textContent='REPASA ESTAS RESPUESTAS';let list=document.createElement('ul');list.className='review';wrongLog.slice(-10).forEach(x=>{let li=document.createElement('li');li.textContent=x.q+' → '+x.a;list.appendChild(li)});$('review').append(label,list);}try{let old=Number(localStorage.getItem('ma-record')||0);if(score>old)localStorage.setItem('ma-record',String(score));}catch{}}
 function step(){
- if(mode!=='play')return;elapsed++;if(messageTimer>0)messageTimer--;if(shake>0)shake--;if(P.inv>0)P.inv--;if(P.cd>0)P.cd--;
- let dir=(input.right?1:0)-(input.left?1:0);P.vx=dir*2.85;if(dir){P.face=dir;P.walk++}else P.walk=0;
- if(chapter===4&&!lostEurydice){let zone=CHAPTERS[4].tempt.findIndex(([a,b])=>P.x>=a&&P.x<=b);if(zone!==temptSeen&&zone>=0){temptSeen=zone;notice(['ORFEO… ¿NO QUIERES VERME?','¡ESPERA, ORFEO!','MÍRAME UNA ÚLTIMA VEZ…'][zone],160);}if(zone>=0&&dir<0){if(++lookFrames>=24){lostEurydice=true;lookFrames=0;burst(P.x-25,P.y+15,'#c3bee8',28);notice('¡EURÍDICE SE DESVANECE! AÚN HAY ESPERANZA…',240);}}else lookFrames=0;}
+ if(mode!=='play')return;elapsed++;if(messageTimer>0)messageTimer--;if(shake>0)shake--;if(P.inv>0)P.inv--;if(P.cd>0)P.cd--;tickRPG();advanceStage();carryPlatform();
+ let dir=(input.right?1:0)-(input.left?1:0);P.vx=dir*(2.85+(relicOn('sandals')?.32:0)+(powerOn('accelerando')?.95:0));if(P.grounded&&stageTraps.some(r=>r.kind==='current'&&P.x+P.w>r.x&&P.x<r.x+r.w))P.vx-=.65;if(dir){P.face=dir;P.walk++}else P.walk=0;
+ if(chapter===4&&!lostEurydice){let zone=CHAPTERS[4].tempt.findIndex(([a,b])=>P.x>=a&&P.x<=b);if(zone!==temptSeen&&zone>=0){temptSeen=zone;notice(['ORFEO… ¿NO QUIERES VERME?','¡ESPERA, ORFEO!','MÍRAME UNA ÚLTIMA VEZ…'][zone],160);}if(zone>=0&&dir<0){if(++lookFrames>=temptationLimit()){lostEurydice=true;lookFrames=0;burst(P.x-25,P.y+15,'#c3bee8',28);notice('¡EURÍDICE SE DESVANECE! AÚN HAY ESPERANZA…',240);}}else lookFrames=0;}
  if(input.jump&&!prevJump){if(P.grounded){P.vy=-8.65;P.grounded=false;P.airJumpUsed=false;fx('jump')}else if(upgrades.double&&!P.airJumpUsed){P.vy=-7.65;P.airJumpUsed=true;burst(P.x+10,P.y+37,'#a6e8df',10);fx('jump')}}prevJump=input.jump;
- if(input.shoot&&P.cd===0){shots.push({x:P.x+P.w/2+P.face*13,y:P.y+17,w:11,h:11,vx:P.face*5.7,life:80});P.cd=upgrades.rapid?11:17;fx('shoot');}
- P.x=clamp(P.x+P.vx,0,END-P.w);let oldBottom=P.y+P.h;P.vy+=.41;P.y+=P.vy;P.grounded=false;
- if(P.vy>=0){let candidates=[...grounds,...platforms].filter(r=>P.x+P.w-3>r.x&&P.x+3<r.x+r.w&&oldBottom<=r.y+.2&&P.y+P.h>=r.y).sort((a,b)=>a.y-b.y);if(candidates.length){P.y=candidates[0].y-P.h;P.vy=0;P.grounded=true;P.airJumpUsed=false;}}
+ if(input.shoot&&P.cd===0){createNote();if(upgrades.twin)createNote(0,-12);P.cd=upgrades.rapid?11:17;fx('shoot');}if(powerOn('glissando')){P.vx=(P.dashDir||P.face)*5.7;P.vy=-.41;}
+ P.x=clamp(P.x+P.vx,0,END-P.w);let oldBottom=P.y+P.h;P.vy+=.41;if(upgrades.feather&&input.jump&&P.vy>2.2)P.vy=2.2;P.y+=P.vy;P.grounded=false;P.support=null;
+ if(P.vy>=0){let candidates=[...grounds,...platforms.filter(standable)].filter(r=>P.x+P.w-3>r.x&&P.x+3<r.x+r.w&&oldBottom<=r.y+.2&&P.y+P.h>=r.y).sort((a,b)=>a.y-b.y);if(candidates.length){P.y=candidates[0].y-P.h;P.vy=0;P.grounded=true;P.airJumpUsed=false;landStage(candidates[0]);}}
  if(P.y>H+55){damage(true);if(mode!=='play')return;}
+ updateStageHazards();if(mode!=='play')return;
  for(let g of gates)if(!g.open&&P.x+P.w>=g.x-10&&P.x<g.x+25){P.x=g.x-P.w-10;question({type:'gate',target:g});return}
  if(input.action&&!prevAction){let c=chests.find(c=>!c.used&&Math.abs(P.x+P.w/2-c.x-10)<40&&Math.abs(P.y+P.h-c.y-20)<38);if(c){question({type:'chest',target:c});return}else notice('ACÉRCATE A UN COFRE PARA ABRIRLO',90);}
  prevAction=input.action;
- for(let c of coins)if(c.on&&hit(P,c)){c.on=false;score+=20;fx('coin');burst(c.x,c.y,'#ffde87',5);}
- for(let s of shields)if(s.on&&P.shield<P.shieldMax&&hit(P,s)){P.shield=P.shieldMax;s.on=false;fx('shield');burst(s.x+7,s.y+8,'#75eedf',18);notice('ESCUDO RESTAURADO · '+P.shield+' IMPACTO(S)',145);}updateDrops();
+ for(let c of coins)if(c.on&&hit(P,c)){c.on=false;score+=20;addResonance(1.5);fx('coin');burst(c.x,c.y,'#ffde87',5);}
+ for(let s of shields)if(s.on&&P.shield<P.shieldMax&&hit(P,s)){P.shield=P.shieldMax;s.on=false;fx('shield');burst(s.x+7,s.y+8,'#75eedf',18);notice('ESCUDO RESTAURADO · '+P.shield+' IMPACTO(S)',145);}updateDrops();collectRelics();
  for(let e of enemies){if(!e.alive)continue;let active=Math.abs(P.x-e.x)<560;if(!active)continue;
- e.x+=e.dir*(e.type==='bat'?1.25:e.type==='caster'?.52:.83)*cfg.enemy;if(e.x>e.base+e.range||e.x<e.base-e.range){e.x=clamp(e.x,e.base-e.range,e.base+e.range);e.dir*=-1}
- if(e.type==='bat'){e.phase+=.045*cfg.enemy;e.y=158+Math.sin(e.phase)*37;}
+ e.x+=e.dir*(e.type==='bat'?1.25:e.type==='caster'?.52:.83)*cfg.enemy*slowFactor();if(e.x>e.base+e.range||e.x<e.base-e.range){e.x=clamp(e.x,e.base-e.range,e.base+e.range);e.dir*=-1}
+ if(e.type==='bat'){e.phase+=.045*cfg.enemy*slowFactor();e.y=158+Math.sin(e.phase)*37;}
  if(e.hitFlash>0)e.hitFlash--;
  let distance=Math.abs(P.x+P.w/2-e.x-e.w/2);
- let canShoot=cfg.shooters.includes(e.type)&&distance<245&&distance>42&&!gateBetween(P.x+P.w/2,e.x+e.w/2);
+ let canShoot=!powerOn('pianissimo')&&cfg.shooters.includes(e.type)&&distance<245&&distance>42&&!gateBetween(P.x+P.w/2,e.x+e.w/2);
  if(canShoot){
    if(e.charge>0){if(--e.charge===0){fireEnemy(e);e.cd=cfg.shotDelay+(e.type==='bat'?30:0)+Math.floor(Math.random()*28);}}
    else if(--e.cd<=0)e.charge=18;
  }else if(e.charge){e.charge=0;e.cd=25;}
- if(hit(P,e)){damage();if(mode!=='play')return;}
+ if(!powerOn('pianissimo')&&hit(P,e)){damage();if(mode!=='play')return;}
  }
  if(!bossActive&&P.x>boss.trigger){bossActive=true;P.checkpoint=boss.trigger+2;notice(boss.name,150);question({type:'boss',target:boss});return;}
  if(bossActive&&boss.alive){
- if(boss.hitFlash>0)boss.hitFlash--;boss.x+=boss.dir*(boss.phase?1.7:1.04)*cfg.enemy;
+ if(boss.hitFlash>0)boss.hitFlash--;boss.x+=boss.dir*(boss.phase?1.7:1.04)*cfg.enemy*slowFactor();
  if(boss.x<boss.min||boss.x>boss.maxX){boss.x=clamp(boss.x,boss.min,boss.maxX);boss.dir*=-1}
 
  if(!boss.shield&&--boss.cd<=0){boss.cd=Math.round((boss.phase?64:92)/cfg.enemy)-Math.min(chapter*3,15);bossVolley(boss);}
@@ -408,11 +721,11 @@ function step(){
  if(hit(P,boss)){damage();if(mode!=='play')return;}
  }
  for(let s of shots){s.x+=s.vx;s.life--;if(gates.some(g=>!g.open&&s.x+10>g.x&&s.x<g.x+20))s.life=0;if(s.life<=0)continue;
- for(let e of enemies){if(e.alive&&hit(s,e)){s.life=0;e.hp-=1+upgrades.power;e.hitFlash=8;fx('enemyHit');burst(e.x+12,e.y+12,'#ca99ed',8);if(e.hp<=0){e.alive=false;score+=e.type==='caster'?150:90;dropPages(e);}break;}}
- if(s.life>0&&bossActive&&boss.alive&&hit(s,boss)){s.life=0;burst(s.x,s.y,boss.shield?'#a1f2c8':'#ffb6a2',7);if(!boss.shield){boss.hp-=1+upgrades.power;boss.hitFlash=8;score+=35;fx('coin');if(boss.hp<=0){boss.alive=false;burst(boss.x+20,boss.y+30,'#ffdf95',48);completeLevel();return;}if(!boss.phase&&boss.hp<=Math.ceil(boss.max/2)){boss.phase=1;boss.shield=true;hazards=[];question({type:'boss',target:boss});return;}}}
+ for(let e of enemies){if(e.alive&&hit(s,e)&&!s.hitEnemies?.has(e)){if(s.pierce>0){s.pierce--;s.hitEnemies??=new Set();s.hitEnemies.add(e);}else s.life=0;e.hp-=(s.dmg??(1+upgrades.power));e.hitFlash=8;fx('enemyHit');burst(e.x+12,e.y+12,'#ca99ed',8);if(e.hp<=0){e.alive=false;score+=e.type==='caster'?150:90;dropPages(e);}break;}}
+ if(s.life>0&&bossActive&&boss.alive&&hit(s,boss)){s.life=0;burst(s.x,s.y,boss.shield?'#a1f2c8':'#ffb6a2',7);if(!boss.shield){boss.hp-=(s.dmg??(1+upgrades.power));boss.hitFlash=8;score+=35;fx('coin');if(boss.hp<=0){boss.alive=false;burst(boss.x+20,boss.y+30,'#ffdf95',48);completeLevel();return;}if(!boss.phase&&boss.hp<=Math.ceil(boss.max/2)){boss.phase=1;boss.shield=true;hazards=[];question({type:'boss',target:boss});return;}}}
  }
  shots=shots.filter(s=>s.life>0&&s.x>=0&&s.x<=END+30);
- hazards=hazards.filter(h=>{let ox=h.x+h.w/2;h.x+=h.vx;h.y+=h.vy;h.life--;if(h.life<=0||h.y<33||h.y>H||gateBetween(ox,h.x+h.w/2)||gates.some(g=>!g.open&&h.x<g.x+20&&h.x+h.w>g.x))return false;if(hit(P,h)){if(mode==='play')damage();return false}return true});
+ hazards=hazards.filter(h=>{let ox=h.x+h.w/2;h.x+=h.vx*slowFactor();h.y+=h.vy*slowFactor();h.life--;if(h.life<=0||h.y<33||h.y>H||gateBetween(ox,h.x+h.w/2)||gates.some(g=>!g.open&&h.x<g.x+20&&h.x+h.w>g.x))return false;if(hit(P,h)){if(mode==='play'){if(upgrades.reflect&&P.shield>0&&P.inv<=0){let face=P.face;P.face=h.vx>0?-1:h.vx<0?1:face;createNote(1,0,false,false);P.face=face;}damage();}return false}return true});
  particles=particles.filter(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.08;return --p.life>0});
  camera=clamp(camera+(clamp(P.x-145,0,END-W)-camera)*.16,0,END-W);
  progressMax=Math.max(progressMax,P.x);$('progress').style.width=(progressMax/(END-P.w)*100)+'%';
@@ -725,7 +1038,7 @@ function draw(){
  background16(cam);ctx.save();if(shake&&mode==='play')ctx.translate(Math.round(rnd(-2,2)),0);
  if(!grounds.length){grounds=[{x:0,y:FLOOR,w:395,h:41},{x:459,y:FLOOR,w:336,h:41}];platforms=[{x:170,y:180,w:83,h:10},{x:344,y:193,w:111,h:10}];}
  for(let g of grounds){stone16(g.x-cam,g.y,g.w,g.h);decorateGround(g,cam);}
- for(let p of platforms)stone16(p.x-cam,p.y,p.w,p.h);
+ for(let p of platforms)drawStagePlatform(p,cam);drawStageHazards(cam);drawRelics(cam);
  for(let g of gates)drawGate16(g);for(let c of chests)drawChest16(c);
  for(let c of coins){if(c.on){let yy=c.y+Math.round(Math.sin(ticks*.07+c.x)*2);note16(c.x-cam,yy,'#ecc875');}}
  for(let s of shields)if(s.on){let x=s.x-cam,y=s.y+Math.round(Math.sin(ticks*.065)*2);shield16(x,y,true);rect(x-3,y+6,2,2,'#9bfff2');rect(x+15,y+3,2,2,'#9bfff2');}
@@ -735,7 +1048,7 @@ function draw(){
    if(e.maxHp>1){let start=x+12-(e.maxHp*5-1)/2;for(let i=0;i<e.maxHp;i++){rect(start+i*5,y-7,4,3,'#211a2d');rect(start+i*5,y-7,4,2,i<e.hp?'#f3a5b2':'#60455f');}}
    if(e.charge>0){let col=ticks%5<3?'#ffeead':'#f18ab0';rect(x+10,y-13,4,5,col);rect(x+11,y-6,2,1,col);}
  }
- for(let s of shots){note16(s.x-cam,s.y,'#f6df92');rect(s.x-cam-s.vx*.6,s.y+8,3,1,'#e5b27c');rect(s.x-cam-s.vx*1.1,s.y+8,2,1,'#b67b50');}
+ for(let s of shots){note16(s.x-cam,s.y,s.big?'#fff5a8':'#f6df92',s.big?1.5:1);rect(s.x-cam-s.vx*.6,s.y+8,3,1,'#e5b27c');rect(s.x-cam-s.vx*1.1,s.y+8,2,1,'#b67b50');}
  for(let h of hazards){let x=h.x-cam,y=h.y;poly([[x+h.w/2,y],[x+h.w,y+h.h/2],[x+h.w/2,y+h.h],[x,y+h.h/2]],'#96394f');rect(x+2,y+2,Math.max(1,h.w-4),Math.max(1,h.h-4),'#e99c76');rect(x+h.w/2-1,y+h.h/2-1,2,2,'#fff0c1');}
  if(bossActive)boss16();
   for(let c of drops)if(c.on)page16(c.x-cam,c.y);
@@ -744,7 +1057,7 @@ function draw(){
  let x=P.x-cam,y=P.y;const col=ticks%24<12?'#73eadc':'#4599a6';
  ctx.strokeStyle=col;ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(x-3,y+5);ctx.lineTo(x+10,y-5);ctx.lineTo(x+25,y+5);ctx.lineTo(x+25,y+30);ctx.lineTo(x+10,y+44);ctx.lineTo(x-3,y+30);ctx.closePath();ctx.stroke();
  }
- if(P&&Number.isFinite(P.x)&&mode!=='menu'&&(!(P.inv>0)||Math.floor(ticks/5)%2===0)){let pose=P.walk&&P.grounded?Math.floor(P.walk/6)%2:0;hero16(P.x-cam,P.y,P.face<0,pose,P.cd>9);}
+ if(P&&Number.isFinite(P.x)&&mode!=='menu'&&(!(P.inv>0)||Math.floor(ticks/5)%2===0)){let pose=P.walk&&P.grounded?Math.floor(P.walk/6)%2:0;ctx.save();if(powerOn('pianissimo'))ctx.globalAlpha=.48;hero16(P.x-cam,P.y,P.face<0,pose,P.cd>9);ctx.restore();}
  if(mode==='menu')hero16(53,188,false,0);
  for(let p of particles)rect(p.x-cam,p.y,2,2,p.c);
  ctx.restore();camera=oldCam;
@@ -752,11 +1065,11 @@ function draw(){
  rect(0,0,W,30,'#111522');rect(0,0,W,1,'#9b7955');rect(0,1,W,2,'#443347');rect(0,27,W,2,'#32273b');rect(0,29,W,1,'#bf9865');for(let x of [88,137,231,275,389]){rect(x,4,1,21,'#544156');rect(x+1,4,1,21,'#1b2430');}
  text('ORFEO',9,11,'#e9b77d',9);text(String(score).padStart(6,'0')+' PTS',9,24,'#fff0c4',9);page16(99,13,.75);text(String(pages).padStart(2,'0'),111,23,'#ffe6af',11);text('PÁGS.',98,10,'#b6a5ca',8);
  text('VIDAS',145,10,'#b6a5ca',8);let life=P?.life??4;for(let i=0;i<life;i++){let x=145+i*11;rect(x+1,15,4,3,'#bc4e64');rect(x+6,15,4,3,'#bc4e64');rect(x,18,10,3,'#e67c8b');rect(x+2,21,7,2,'#cb546e');rect(x+4,23,3,2,'#963851');rect(x+2,15,2,1,'#ffd3c6');rect(x+7,15,2,1,'#ffd3c6');rect(x+1,18,2,1,'#ffd3c6');}
- text('ESC.',240,10,'#b6a5ca',8);shield16(240,13,!!P?.shield,.65);text((P?.shield||0)+'/'+(1+upgrades.shield),251,23,'#a2f5df',9);
+ text('ESC.',240,10,'#b6a5ca',8);shield16(240,13,!!P?.shield,.65);text((P?.shield||0)+'/'+shieldCap(),251,23,'#a2f5df',9);
  text('MÚSICA '+correct+'/'+attempts,284,11,'#a8e7c8',10);text('TIEMPO '+String(Math.floor(elapsed/60)).padStart(3,'0'),284,24,'#e1cfb5',9);
  let ng=gates.filter(g=>g.open).length;text('SELLOS '+ng+'/2',471,11,'#f2cd84',9,'right');text('CAP. '+(chapter+1)+'/6',471,24,'#b9a7cd',9,'right');
- if(bossActive&&boss.alive){rect(115,33,250,16,'#120f1c');rect(116,34,248,1,'#d7ad73');rect(116,47,248,1,'#8e624c');rect(119,37,242,8,'#51364f');rect(119,37,242*boss.hp/boss.max,8,boss.shield?'#73b5ac':'#b9596c');rect(119,37,242*boss.hp/boss.max,1,boss.shield?'#c5f7df':'#fdb5a8');text(boss.shield?'PROTECCIÓN MUSICAL':boss.name,240,44,'#fff0ca',8,'center');}
- if(chapter===4&&!lostEurydice&&lookFrames>0){rect(166,79,148,13,'#24192f');rect(168,81,144*lookFrames/24,9,'#ee879d');text('NO MIRES ATRÁS',240,90,'#fff3c9',9,'center');}
+ drawPowerHUD();if(bossActive&&boss.alive){rect(115,33,250,16,'#120f1c');rect(116,34,248,1,'#d7ad73');rect(116,47,248,1,'#8e624c');rect(119,37,242,8,'#51364f');rect(119,37,242*boss.hp/boss.max,8,boss.shield?'#73b5ac':'#b9596c');rect(119,37,242*boss.hp/boss.max,1,boss.shield?'#c5f7df':'#fdb5a8');text(boss.shield?'PROTECCIÓN MUSICAL':boss.name,240,44,'#fff0ca',8,'center');}
+ if(chapter===4&&!lostEurydice&&lookFrames>0){rect(166,79,148,13,'#24192f');rect(168,81,144*lookFrames/temptationLimit(),9,'#ee879d');text('NO MIRES ATRÁS',240,90,'#fff3c9',9,'center');}
   if(messageTimer>0&&mode==='play'){let ww=Math.min(W-20,ctx.measureText(message).width+18);rect(W/2-ww/2,58,ww,17,'#1c1730');text(message,W/2,70,'#ffe19f',9,'center');}
 }
 function loop(t){let dt=Math.min(100,t-last);last=t;accum+=dt;while(accum>=1000/60){step();accum-=1000/60;}draw();requestAnimationFrame(loop)}
