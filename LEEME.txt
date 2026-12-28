@@ -1,4 +1,4 @@
-MUSICA ARCANUM — V0.7.0
+MUSICA ARCANUM — V0.7.1
 ORFEO · EL DESCENSO A LOS INFIERNOS
 ============================================================
 
@@ -10,10 +10,22 @@ ACTUALIZACIÓN EN GITHUB PAGES
    para reemplazar el anterior. LEEME.txt es opcional.
 4. Commit changes en la misma rama que sirve GitHub Pages.
 5. Espera a que termine el despliegue (Actions / Pages).
-6. Abre tu URL habitual. Debe mostrar V0.7.0. Si ves una versión anterior,
+6. Abre tu URL habitual. Debe mostrar V0.7.1. Si ves una versión anterior,
    recarga o abre una pestaña privada.
 No hace falta cambiar Pages ni crear un repositorio nuevo.
 El juego es autocontenido, sin dependencias externas para jugar.
+
+V0.7.1 · BANCO DE PREGUNTAS AMPLIADO
+492 preguntas de teoría y aplicación: 248 de 1.º ESO y 244 de 2.º ESO.
+El modo mixto dispone de las 492. Los seis capítulos comparten el banco
+del curso elegido. Cada pregunta conserva tres opciones aleatorizadas
+y una explicación tras responder. Se mantienen los retos prácticos.
+No se repiten identificadores dentro de una campaña hasta agotarlos.
+El historial del navegador prioriza preguntas nunca vistas en partidas
+anteriores; después rota las menos recientes. Solo se conserva en ese
+navegador/dispositivo, si admite almacenamiento local.
+Compatible con guardados de V0.7.0: se mantienen los índices originales.
+No cambia la pausa, los controles, el arte, los capítulos ni los jefes.
 
 V0.7 · LA ODISEA DE EURÍDICE
 Los seis jefes cuentan con dos patrones de ataque diferenciados,
