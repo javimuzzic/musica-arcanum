@@ -1,4 +1,4 @@
-MUSICA ARCANUM — V0.4.0
+MUSICA ARCANUM — V0.5.0
 ORFEO · EL DESCENSO A LOS INFIERNOS
 ============================================================
 
@@ -10,10 +10,42 @@ ACTUALIZACIÓN EN GITHUB PAGES
    para reemplazar el anterior. LEEME.txt es opcional.
 4. Commit changes en la misma rama que sirve GitHub Pages.
 5. Espera a que termine el despliegue (Actions / Pages).
-6. Abre tu URL habitual. Debe mostrar V0.4.0. Si ves una versión anterior,
+6. Abre tu URL habitual. Debe mostrar V0.5.0. Si ves una versión anterior,
    recarga o abre una pestaña privada.
 No hace falta cambiar Pages ni crear un repositorio nuevo.
 El juego es autocontenido, sin dependencias externas para jugar.
+
+V0.5 · LOS SECRETOS DEL INFRAMUNDO
+Seis rutas elevadas opcionales, señaladas por cornisas doradas
+y páginas de partitura. Las de los capítulos IV y VI están
+diseñadas para aprovechar el salto de Hermes.
+Seis muros agrietados: dispara varias veces hasta abrir el
+pasaje. Acércate y pulsa E (ACCIÓN en táctil). Cada cámara
+tiene sus propios saltos, trampas, enemigo de élite y altar.
+Derrota al guardián y recoge el fragmento: +4 páginas y +550
+puntos. Sal por el portal situado a la izquierda (E).
+Las recompensas se cobran solo una vez por capítulo y partida.
+Completa los seis fragmentos de la Partitura de Eurídice para
+sumar 2.000 puntos adicionales. La exploración no es obligatoria.
+En PAUSA o en el mercado, MAPA Y SECRETOS permite comprobar
+el progreso, las rutas, las cámaras, las reliquias y los fragmentos.
+El mapa aparece también antes de entrar al siguiente capítulo.
+Los guardados anteriores se conservan; los hallazgos de niveles
+ya finalizados no se conceden automáticamente. Para buscar
+todos los secretos, inicia una nueva campaña desde el capítulo I.
+
+PANTALLA COMPLETA EN IPHONE Y OTROS MÓVILES
+Pulsa ⛶ y gira el móvil en horizontal. El escenario crece hasta
+el máximo espacio útil de la pantalla en relación 16:9.
+Los controles quedan superpuestos, semitransparentes en la
+parte inferior. Los botones de sonido, pausa y salida quedan
+en el centro inferior; se respeta el área segura del iPhone.
+El tamaño se adapta al girar y a cambios del área visible.
+Safari conserva el control sobre la aparición de sus barras:
+si el navegador no admite fullscreen nativo, el juego usa
+el modo ampliado de ventana. En vertical la imagen se centra
+a su anchura máxima, con los controles por debajo.
+Los menús siguen permitiendo desplazamiento y lectura.
 
 EDICIÓN 16 BITS · EL DESAFÍO DEL HADES
 18 nuevos tramos de salto, 3 por capítulo, con losas móviles,
@@ -89,7 +121,7 @@ Esta mecánica es una adaptación, no un hecho del mito.
 
 CONTROLES
 Teclado: flechas/AD, salto arriba/espacio/W, disparar X/J,
-abrir cofre E/K. Táctil: botones independientes; se mantienen
+interactuar con cofres y pasajes E/K. Táctil: botones independientes; se mantienen
 las correcciones de V0.1.2 contra desplazamiento y zoom durante
 el juego. Recomendado jugar en horizontal en móvil.
 PC: botón PANTALLA COMPLETA, o tecla F para entrar o salir.
