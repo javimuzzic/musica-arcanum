@@ -1,4 +1,4 @@
-MUSICA ARCANUM — V0.7.1
+MUSICA ARCANUM — V0.7.2
 ORFEO · EL DESCENSO A LOS INFIERNOS
 ============================================================
 
@@ -14,6 +14,17 @@ ACTUALIZACIÓN EN GITHUB PAGES
    recarga o abre una pestaña privada.
 No hace falta cambiar Pages ni crear un repositorio nuevo.
 El juego es autocontenido, sin dependencias externas para jugar.
+
+V0.7.2 · NAVEGACIÓN Y DESPLAZAMIENTO
+En el mapa y secretos, el inventario y el cuaderno del mito, VOLVER
+se sitúa al lado del título, sin banda inferior ni contenido oculto.
+Mapa e inventario tienen una región de desplazamiento vertical propia.
+En el mapa se puede deslizar el dedo sobre las miniaturas y los textos.
+El desplazamiento no afecta al modo de juego, la pausa ni los controles.
+Al abrir cada panel, regresa al inicio de su contenido.
+En la transición de mercado a capítulo, se conservan los botones de
+regreso al mercado y de entrada al siguiente capítulo.
+Los guardados, las 492 preguntas, el arte y la música siguen iguales.
 
 V0.7.1 · BANCO DE PREGUNTAS AMPLIADO
 492 preguntas de teoría y aplicación: 248 de 1.º ESO y 244 de 2.º ESO.
