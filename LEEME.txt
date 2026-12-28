@@ -1,4 +1,4 @@
-MUSICA ARCANUM — V0.5.0
+MUSICA ARCANUM — V0.7.0
 ORFEO · EL DESCENSO A LOS INFIERNOS
 ============================================================
 
@@ -10,10 +10,58 @@ ACTUALIZACIÓN EN GITHUB PAGES
    para reemplazar el anterior. LEEME.txt es opcional.
 4. Commit changes en la misma rama que sirve GitHub Pages.
 5. Espera a que termine el despliegue (Actions / Pages).
-6. Abre tu URL habitual. Debe mostrar V0.5.0. Si ves una versión anterior,
+6. Abre tu URL habitual. Debe mostrar V0.7.0. Si ves una versión anterior,
    recarga o abre una pestaña privada.
 No hace falta cambiar Pages ni crear un repositorio nuevo.
 El juego es autocontenido, sin dependencias externas para jugar.
+
+V0.7 · LA ODISEA DE EURÍDICE
+Los seis jefes cuentan con dos patrones de ataque diferenciados,
+indicadores previos y una segunda fase musical obligatoria. Caronte usa
+mareas y óbolos; Cerbero, tres fauces y abanicos; Hades, cetro y columnas;
+Erinia, embestidas y alas; Coro, ecos y sombras; Diablo, fuego y meteoros.
+Observa los avisos antes de esquivar. El último tercio es más rápido.
+Desde el capítulo V Eurídice acompaña a Orfeo con tres marcas de luz.
+Los enemigos y proyectiles pueden dañarla. Pulsa E (ACCIÓN) lejos de
+cofres y portales para un acorde protector: consume 30% de resonancia,
+bloquea un impacto y dura hasta 3,5 segundos. Cada acierto musical
+restaura una marca de luz. Las cámaras ocultas suspenden la escolta.
+La mecánica de no mirar atrás sigue vigente en las zonas de tentación.
+Perder su luz o incumplir el pacto no termina la campaña: vence al Diablo
+para acceder al ritual de rescate y superar dos pruebas musicales en
+tres intentos. La partitura completa otorga un cuarto intento.
+Hay cuatro desenlaces de campaña y el GAME OVER por perder las vidas.
+El estado de Eurídice y las estadísticas se conservan en los guardados
+del capítulo y del mercado. Como antes, no se guarda en mitad de nivel.
+Una nueva aventura permite descubrir todos los desenlaces y secretos.
+Las versiones son acumulativas y se puede actualizar directamente a V0.7.
+Los resultados y el rescate son licencias originales inspiradas en el mito.
+
+V0.6 · LA MAGIA DE LA MÚSICA
+En los seis capítulos, el primer sello y la primera protección del jefe
+conservan las preguntas de teoría. El segundo sello y la segunda fase del
+jefe incluyen 12 pruebas prácticas repartidas entre cuatro disciplinas:
+- Ritmo: cuatro pulsos divididos en corcheas. Marca los ataques en las
+  casillas doradas cuando se iluminan, tras dos pulsos de preparación.
+  Usa el botón MARCAR ATAQUE o espacio. SIN CRONÓMETRO permite resolver
+  la misma secuencia leyendo figuras y señalando sus ataques.
+- Oído: compara alturas o duraciones y, en 2.º ESO, también intervalos
+  (tercera mayor, quinta justa y octava). Pulsa ESCUCHAR.
+- Melodía: escucha y reproduce una secuencia breve de notas con los botones
+  Do, Re, Mi, Sol, La (según dificultad). Puedes escuchar de nuevo y borrar.
+- Lectura: identifica la nota real en un pentagrama en clave de sol.
+Las pruebas son generadas y tienen dificultad adaptada. Si el sonido no
+está disponible, puedes escoger RETO SIN AUDIO (lectura). Un error permite
+volver a intentarlo sin perder vidas. Los aciertos prácticos dan 150
+puntos y recuperan resonancia; el resumen final desglosa las 4 disciplinas.
+El juego se detiene durante las pruebas. No se pierde tiempo de arcade.
+
+PAUSA Y CONTROLES
+En pantalla completa táctil, PAUSA tiene una zona de toque mayor. La
+pulsación se atiende directamente incluso si el otro dedo permanece
+sobre movimiento/salto/disparo, sin esperar al clic del navegador.
+Se evita activar dos veces la misma pulsación; la tecla P también pausa.
+Se mantiene el layout 16:9 optimizado de la V0.5.
 
 V0.5 · LOS SECRETOS DEL INFRAMUNDO
 Seis rutas elevadas opcionales, señaladas por cornisas doradas
