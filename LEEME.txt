@@ -1,3 +1,38 @@
+MUSICA ARCANUM — V0.9.0 — EL AULA DE LAS MUSAS
+Actualización acumulativa. Descomprime el ZIP y sustituye index.html en tu repositorio GitHub Pages. No necesitas subir archivos de audio aparte.
+
+MODO PROFESOR Y ALUMNO
+1. Menú principal > AULA MUSICAL · PROFESOR Y ALUMNO > CREAR MISIÓN.
+2. Escribe el título, escoge 1.º ESO, 2.º ESO o mixto, y la dificultad arcade.
+3. Selecciona los bloques teóricos (el contador muestra cuántas de las 492 preguntas entran). Selecciona al menos un bloque y un reto práctico. Los retos principales no seleccionados se sustituyen por otros permitidos; las alternativas accesibles siguen disponibles y quedan registradas.
+4. Escoge un objetivo de aciertos y precisión; GENERAR CÓDIGO. Copia el código MA9. completo y envíalo a los alumnos por el canal habitual del centro.
+5. Cada alumno abre Aula musical > Entrar con código, pega el código, pulsa CARGAR MISIÓN, verifica la configuración y escribe un alias no identificativo. COMENZAR MISIÓN.
+6. La misión de aula tiene un guardado independiente del modo libre. El guardado de campaña conserva el punto de entrada al capítulo o el mercado, como en la versión anterior; el informe conserva todos los intentos, incluidos los de reintentos y partidas perdidas.
+7. Desde la pausa o la pantalla final, MI INFORME MUSICAL permite consultar precisión, aciertos por bloque y capítulo, logros, errores y el objetivo. DESCARGAR INFORME JSON para entregárselo al profesor, o DETALLE CSV para abrirlo en una hoja de cálculo.
+8. Profesor: Aula musical > INFORMES > Importar informes .json. Se pueden seleccionar varios, filtrar por ID de misión, consultar resultados acumulados e individuales, exportar el resumen CSV o los informes JSON. Los informes del mismo ID se deduplican; uno más reciente y con al menos tantos intentos actualiza el anterior.
+
+SEGURIDAD Y LÍMITES
+- Sin cuentas ni servidor de datos; código de misión y resultados son archivos locales y transferibles. No existe sincronización automática ni control anti-manipulación: es una herramienta formativa, no una calificación oficial ni un examen supervisado.
+- No uses nombres completos. Los informes contienen alias, misión y respuestas. Se recomienda que cada alumno exporte y entregue su JSON; el navegador puede borrar el almacenamiento local o agotarlo.
+- Si se alcanza el límite de 3000 intentos por informe, se marca como parcial. Si el almacenamiento no está disponible, exporta antes de cerrar.
+- Los logros y el objetivo son formativos, no bloquean la aventura. La precisión contabiliza todos los intentos, no solo el último acierto.
+- Se preservan las 492 preguntas (248 de 1.º, 244 de 2.º), toda la historia, mecánicas, seis capítulos, cuatro desenlaces, sonido y efectos anteriores.
+
+
+----- HISTORIAL Y DOCUMENTACIÓN ANTERIOR -----
+MUSICA ARCANUM — V0.8.0 — LA SINFONÍA DEL HADES
+Actualización acumulativa. Para instalar, descomprime el ZIP y sustituye index.html en tu repositorio GitHub Pages. No necesitas subir archivos de audio aparte.
+
+NOVEDADES
+- Seis temas originales instrumentales integrados (tema original y cinco piezas nuevas): descenso, interior del Hades, regreso, guardianes, batalla final y refugio/relato/mercado.
+- Selección automática por situación, transiciones de volumen cuando el navegador lo permite y silencio inmediato en preguntas, pruebas prácticas, pausa, inventario, mapa y códice.
+- Ajustes independientes de música de fondo y efectos visuales en menú principal y pausa. Se conservan en el navegador; el botón SONIDO controla todo.
+- Partículas ambientales, destellos de las notas, anillos de impacto, polvo al aterrizar y auras de escudos, poderes, guardianes y Eurídice. Los efectos no modifican las reglas ni la física.
+- Respeta preferencia de movimiento reducido. La reproducción inicial puede necesitar una interacción en Safari.
+- Conserva las seis etapas, los cuatro desenlaces, la progresión, las 492 preguntas, las pruebas prácticas, los guardados y las correcciones táctiles anteriores.
+
+
+----- HISTORIAL Y DOCUMENTACIÓN ANTERIOR -----
 MUSICA ARCANUM — V0.7.2
 ORFEO · EL DESCENSO A LOS INFIERNOS
 ============================================================
