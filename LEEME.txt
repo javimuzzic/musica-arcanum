@@ -1,3 +1,33 @@
+MUSICA ARCANUM — V1.0.0 — LA ODISEA COMPLETA
+Versión estable · 29 de diciembre de 2026
+
+INSTALACIÓN EN GITHUB PAGES
+1. Descarga y descomprime el ZIP.
+2. En tu repositorio existente, reemplaza index.html por el que encontrarás dentro.
+3. Confirma los cambios (Commit changes) en la rama publicada.
+4. Espera al despliegue y abre tu dirección habitual. Debe mostrar V1.0.0.
+No necesitas un nuevo repositorio ni subir más archivos para jugar. LEEME.txt y AUDITORIA.txt son documentación opcional.
+
+NOVEDADES Y PULIDO FINAL
+- Guía de juego desde el menú principal: controles, dificultades, RPG, pruebas, Eurídice y aula.
+- Salto con pequeño margen al abandonar un borde y registro de pulsación previa al aterrizaje. No altera la altura original ni elimina la necesidad de calcular los saltos.
+- Aprendiz: recibe como mínimo una carga de escudo en cada capítulo. Avisos de ataque de los jefes ajustados en Aprendiz y Arcade. Recreativa conserva el mayor desafío.
+- Optimización de dibujo a la frecuencia de simulación, descarte de objetos fuera de cámara, reducción de renderizado en menús y pantallas estáticas, pausa al ocultar la página. Menor animación al desactivar efectos.
+- 492 preguntas preservadas, con 34 precisiones de enunciado o explicación; mismas respuestas correctas, orden e identificadores. Se han comprobado 60 cálculos y 9 preguntas de escucha.
+- Evita solapar los ejemplos auditivos al repetirlos. Se cancelan las notas pendientes al abandonar la actividad.
+- Copias de seguridad locales desde el menú: descarga JSON de ambas campañas, informes, historial, récord y preferencias; restaura previa confirmación. No se envían a ningún servidor.
+- Las partidas antiguas siguen utilizando sus claves de guardado y códigos MA9. El juego recupera valores válidos y avisa si el navegador no puede escribir los guardados.
+- Conserva seis capítulos, cuatro desenlaces, doce desafíos musicales, doce patrones de jefes, tienda, escudos, mejoras, reliquias, secretos, mapa, códice, música y aula.
+
+COPIAS DE SEGURIDAD
+Antes de cambiar de dispositivo, borrar datos del navegador o actualizar: Menú > COPIAS DE SEGURIDAD > DESCARGAR COPIA.
+Para restaurar: selecciona el archivo JSON, revisa el resumen y pulsa RESTAURAR ESTA COPIA. Se sustituyen los puntos de guardado presentes; los ausentes no se borran. Los informes se fusionan por identificador y se conserva el récord más alto.
+Si el navegador no admite guardado persistente, el estado de campaña puede quedar en memoria hasta cerrar/recargar. Exporta antes. El archivo JSON tiene un límite de importación de 8 MB y 250 informes. Conserva los archivos de aula en un lugar privado; usa alias no identificativos.
+El sistema de aula es formativo, no un mecanismo de calificación oficial ni a prueba de manipulación.
+
+CONSULTA AUDITORIA.txt para el alcance de las pruebas. Se recomienda una última partida de validación en iPhone/Safari y PC.
+
+----- HISTORIAL Y DOCUMENTACIÓN ANTERIOR -----
 MUSICA ARCANUM — V0.9.0 — EL AULA DE LAS MUSAS
 Actualización acumulativa. Descomprime el ZIP y sustituye index.html en tu repositorio GitHub Pages. No necesitas subir archivos de audio aparte.
 
