@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#141226"><title>Musica Arcanum · V1.0.1</title>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#141226"><title>Musica Arcanum · V1.0.2</title>
 <style>
 :root{color-scheme:dark;--ink:#13101f;--panel:#201b32;--line:#5a456e;--gold:#ffcf77;--mint:#83dfbe;--muted:#bcb2d0;--pink:#fa8daa}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#100f1c;color:#fff4d7;font-family:ui-monospace,SFMono-Regular,Consolas,"Courier New",monospace}body{background:radial-gradient(ellipse at 50% 0,#27213e 0,#100f1c 60%);padding:14px max(10px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));overscroll-behavior:none}button,select{font:inherit}button{cursor:pointer;touch-action:manipulation;color:#fff4d7;background:#302742;border:2px solid #6c5584;padding:9px 13px;border-radius:3px;box-shadow:0 3px #100d18;font-weight:bold}button:hover,button:focus-visible{border-color:var(--gold);outline:0;background:#433453}button:active{transform:translateY(2px);box-shadow:none}button:disabled{opacity:.55;cursor:default}select{background:#211c34;color:#fff4d7;padding:8px;border:1px solid #7b6393;border-radius:2px;max-width:100%}.wrap{max-width:1120px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.brand{font-weight:900;color:var(--gold);letter-spacing:1px;font-size:clamp(12px,2.1vw,19px)}.tools{display:flex;gap:6px;align-items:center}.tools button{padding:7px 9px;font-size:12px}.frame{position:relative;background:#090914;border:3px solid #66517b;box-shadow:0 0 0 4px #1e1830,0 10px 40px #0009;overflow:hidden}.frame canvas{width:100%;display:block;aspect-ratio:16/9;image-rendering:pixelated;background:#17162e;touch-action:none}.scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#08071926 0px,#08071926 1px,transparent 1px,transparent 4px);opacity:.28}.overlay{position:absolute;inset:0;background:#0d0b1bd6;display:flex;align-items:center;justify-content:center;padding:12px;z-index:5;overflow:auto}.overlay[hidden]{display:none!important}.panel{width:min(650px,95%);max-height:100%;overflow:auto;background:linear-gradient(150deg,#292139,#1d192c);border:2px solid #a48ac0;box-shadow:5px 5px #090812,inset 0 0 0 3px #34283f;padding:clamp(12px,2.3vw,26px)}.startpanel{text-align:center;background:#16132cea;border:2px solid #c69b6b}.eyebrow{font-size:12px;color:var(--mint);letter-spacing:2px;font-weight:bold;text-transform:uppercase}.game-title{font-size:clamp(32px,6.8vw,82px);font-weight:1000;line-height:.9;letter-spacing:-.07em;margin:12px 0;color:var(--gold);text-shadow:3px 3px #a95f64,6px 6px #40293e,-1px -1px #fff4bc}.game-title span{display:block;color:#ffaf95;font-size:.69em;letter-spacing:.08em;text-shadow:3px 3px #814159,5px 5px #40293e}.subtitle{font-size:clamp(12px,1.8vw,16px);color:#e2c7af;margin:10px 0 16px}.config{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;text-align:left;margin:12px 0}.config label{font-size:12px;display:grid;gap:4px;color:#ded0e8}.primary{background:#a96842;border-color:#ffc986;color:#fff9e6;box-shadow:0 4px #502d2b;padding:12px 22px}.primary:hover{background:#c0804d}.startpanel .help{margin:12px 0 0;font-size:11px;color:#c6bbd1;line-height:1.55}.panel h2{color:var(--gold);font-size:clamp(18px,3vw,29px);margin:7px 0 10px;line-height:1.2}.question{font-size:clamp(14px,2.1vw,19px);font-weight:bold;line-height:1.4;margin:12px 0}.answers{display:grid;gap:7px}.answers button{text-align:left;font-size:clamp(12px,1.6vw,16px);padding:10px;line-height:1.25}.answers button.good{border-color:#82ebbc;background:#205443}.answers button.bad{border-color:#fa8daa;background:#6c3044}.feedback{margin:10px 0;font-size:13px;line-height:1.4;color:#e3def3}.feedback.ok{color:#a5f2c7}.feedback.no{color:#ffb5c5}.foot{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.hudnote{font-size:11px;color:var(--muted);line-height:1.5}.touch{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;touch-action:none;user-select:none;-webkit-user-select:none}.cluster{display:flex;gap:7px}.key{min-width:60px;height:53px;padding:4px 12px;font-size:22px;border-color:#766089;touch-action:none;user-select:none;-webkit-user-select:none}.key small{display:block;font-size:9px;color:#c7bad6;letter-spacing:.7px}.key.pressed{background:#80546c;transform:translateY(2px);box-shadow:none;border-color:#ffc986}.key[data-control=jump]{border-color:#deac67;color:#ffcf77}.key[data-control=shoot]{border-color:#7bb49a;color:#a1e5c7}.key[data-control=action]{font-size:15px;min-width:57px}.bottomline{display:flex;justify-content:space-between;gap:12px;margin:12px 0;color:#a99cb9;font-size:11px;line-height:1.4}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}.stat{border:1px solid #594769;background:#171427;padding:10px;color:#cbbcd9;font-size:12px}.stat strong{display:block;font-size:23px;margin-top:3px;color:var(--mint)}.review{font-size:12px;max-height:100px;overflow:auto;line-height:1.45;color:#d0c3e1}.review li{margin-bottom:4px}.progress{height:7px;background:#302742;margin-top:8px}.progress i{display:block;height:100%;background:#f4c679;width:0%}.soundbtn{padding:6px 10px;font-size:12px;margin:0 0 8px}.pauseactions{display:flex;gap:10px;flex-wrap:wrap}.alert{color:#ffb3cb}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
@@ -276,7 +276,7 @@ html:not(.effects-off) #story:not([hidden]) .panel,html:not(.effects-off) #marke
 .pad-confirm{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:14px;background:#090e18ed}
 .pad-confirm .panel{max-width:460px;width:100%;text-align:center;max-height:90vh;overflow:auto}
 </style></head>
-<body><main class="wrap"><header class="top"><div class="brand">MUSICA ARCANUM <span style="color:#a99cb9;font-size:10px">V1.0.1</span></div><div class="tools"><button id="mute" data-muted="false" aria-label="Activar o desactivar sonido">SONIDO: SÍ</button><button id="pause" type="button" aria-label="Pausa" aria-pressed="false">PAUSA</button><button id="full" type="button" aria-label="Pantalla completa" aria-pressed="false" title="Pantalla completa (F)"><span id="fullIcon" aria-hidden="true">⛶</span><span id="fullLabel" class="full-label">PANTALLA COMPLETA</span></button></div></header>
+<body><main class="wrap"><header class="top"><div class="brand">MUSICA ARCANUM <span style="color:#a99cb9;font-size:10px">V1.0.2</span></div><div class="tools"><button id="mute" data-muted="false" aria-label="Activar o desactivar sonido">SONIDO: SÍ</button><button id="pause" type="button" aria-label="Pausa" aria-pressed="false">PAUSA</button><button id="full" type="button" aria-label="Pantalla completa" aria-pressed="false" title="Pantalla completa (F)"><span id="fullIcon" aria-hidden="true">⛶</span><span id="fullLabel" class="full-label">PANTALLA COMPLETA</span></button></div></header>
 <div class="frame" id="frame"><canvas id="canvas" width="480" height="270" aria-label="Musica Arcanum: Orfeo y el inframundo"></canvas><div class="scan"></div>
 <section class="overlay" id="menu"><div class="panel startpanel"><div class="eyebrow">Música · arcade de 16 bits</div><div class="game-title">MUSICA<span>ARCANUM</span></div><p class="subtitle">ORFEO · EL DESCENSO A LOS INFIERNOS</p><div class="config"><label>CONTENIDO<select id="grade"><option value="1">1.º ESO · Sonido y lenguaje</option><option value="2">2.º ESO · Música e historia</option><option value="mix">Mixto · Todos los contenidos</option></select></label><label>DIFICULTAD<select id="difficulty"><option value="easy">Aprendiz</option><option value="normal" selected>Arcade</option><option value="hard">Recreativa</option></select></label></div><button class="primary" id="start">NUEVA AVENTURA</button> <button id="continueGame" hidden>CONTINUAR CAMPAÑA</button><button id="codexBtn">EL MITO</button><div class="class-entry"><button id="classEntry" type="button">AULA MUSICAL · PROFESOR Y ALUMNO</button><button type="button" id="continueClass" hidden>CONTINUAR MISIÓN DE AULA</button></div><div class="presentation-settings"><button type="button" id="musicMenu" aria-pressed="true">MÚSICA DE FONDO: SÍ</button><button type="button" id="effectsMenu" aria-pressed="true">EFECTOS VISUALES: SÍ</button></div><p class="help">← → mover · ↑ / espacio saltar · X disparar · E interactuar · C poder musical<br>Resuelve retos de ritmo, oído, melodía y pentagrama. Busca cornisas y muros agrietados.<br>En pantalla táctil, mantén pulsadas varias teclas a la vez.</p><div class="release-actions"><button type="button" id="guideBtn100">GUÍA DE JUEGO</button><button type="button" id="backupBtn100">COPIAS DE SEGURIDAD</button></div><div id="saveWarning100" role="status" hidden></div><p id="gamepadStatus" role="status" aria-live="polite">Mando Bluetooth: conéctalo y pulsa un botón.</p><div id="record" class="hudnote"></div></div></section>
 <section class="overlay" id="story" hidden><div class="panel"><div class="eyebrow" id="storyChapter"></div><h2 id="storyTitle"></h2><canvas id="storyArt" class="storyart" width="320" height="100" aria-label="Ilustración de la escena"></canvas><p class="storybody" id="storyText"></p><div class="foot"><span class="storyindex" id="storyIndex"></span><button id="storyNext" class="primary">CONTINUAR</button></div></div></section>
@@ -333,6 +333,7 @@ html:not(.effects-off) #story:not([hidden]) .panel,html:not(.effects-off) #marke
 <h3>Mando Bluetooth · MFi</h3><p>En el iPhone o iPad, enlaza el mando en Ajustes › Bluetooth. Abre el juego en Safari y pulsa un botón del mando para detectarlo. Usa la cruceta o el stick izquierdo para moverte y navegar. A / ✕: salto o aceptar; X / □, R1 o R2: disparar; B / ○: interactuar o volver; Y / △: don; START / Options: pausa o reanudar; SELECT / Share: pantalla completa si el navegador lo permite. En los menús, A cambia la opción del selector, izquierda/derecha ajusta su valor; L1/R1 o stick derecho desplazan los paneles. En los retos rítmicos temporizados pulsa A o X en cada ataque. Si el sonido no se activa, toca una vez la pantalla. Los controles táctiles y el teclado siguen disponibles.</p>
   <h3>Modos de dificultad</h3><div class="class-summary"><p><strong>Aprendiz:</strong> 6 vidas iniciales, una carga de escudo como mínimo al entrar en cada capítulo, ataques más espaciados y más margen para saltar.</p><p><strong>Arcade:</strong> 4 vidas iniciales y dificultad equilibrada.</p><p><strong>Recreativa:</strong> 3 vidas iniciales, enemigos resistentes y ataques más rápidos; margen de salto más breve.</p></div>
   <h3>Música, páginas y reliquias</h3><p>Los sellos y la protección de los jefes se rompen al acertar preguntas o retos de ritmo, oído, pentagrama y melodía. Los errores en sellos permiten otro intento. Vence a enemigos para obtener páginas; canjéalas en el mercado por vida, escudo, mejoras o poderes. Busca rutas elevadas y muros secretos. Usa el mapa y el inventario desde la pausa.</p>
+  <h3>Rutas altas</h3><p>Son desafíos opcionales: asciende por las repisas numeradas en orden hasta la cima. La cámara sube contigo. Las plataformas móviles, frágiles y rítmicas requieren precisión y paciencia; esquiva o vence a los vigías aéreos. Si vuelves al camino principal, comienza de nuevo; si retrocedes una repisa, recupera el recorrido desde ella. Las rutas de los capítulos IV y VI requieren doble salto. La recompensa solo se concede al completar la ascensión; después vuelve al camino principal.</p>
   <h3>Protege a Eurídice</h3><p>Durante el regreso evita girar en las zonas de tentación. El don de protección mediante ACCIÓN consume resonancia; los aciertos musicales recuperan su luz. Si la pierdes, aún queda una última oportunidad en el ritual final.</p>
   <h3>Guardados y aula musical</h3><p>La campaña se guarda al empezar cada capítulo y en el mercado; al retomar una partida vuelves a ese punto. En una misión de aula los informes conservan los intentos incluso tras reintentos. Exporta una copia de seguridad para trasladar tus partidas y datos locales a otro navegador.</p>
  </div></div>
@@ -361,7 +362,7 @@ const hit=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;
 const rect=(x,y,w,h,c)=>{ctx.fillStyle=c;ctx.fillRect(Math.floor(x),Math.floor(y),Math.ceil(w),Math.ceil(h));};
 const text=(s,x,y,color='#fff4d7',size=10,align='left')=>{ctx.font='bold '+size+'px monospace';ctx.textAlign=align;ctx.fillStyle='#100c1e';ctx.fillText(s,x+1,y+1);ctx.fillStyle=color;ctx.fillText(s,x,y);ctx.textAlign='left';};
 let mode='menu', input={left:false,right:false,jump:false,shoot:false,action:false,power:false}, prevJump=false,prevAction=false;
-let P, enemies=[],shots=[],hazards=[],particles=[],gates=[],chests=[],coins=[],shields=[],platforms=[],grounds=[],boss=null, bossActive=false, elapsed=0, camera=0, ticks=0, score=0, correct=0, attempts=0, wrongLog=[], used=new Set, progressMax=0, currentQ=null, quizContext=null, selectedGrade='1', cfg, shake=0, message='',messageTimer=0, last=performance.now(),accum=0,muted=false,audioCtx=null;
+let P, enemies=[],shots=[],hazards=[],particles=[],gates=[],chests=[],coins=[],shields=[],platforms=[],grounds=[],boss=null, bossActive=false, elapsed=0, camera=0, cameraY=0, ticks=0, score=0, correct=0, attempts=0, wrongLog=[], used=new Set, progressMax=0, currentQ=null, quizContext=null, selectedGrade='1', cfg, shake=0, message='',messageTimer=0, last=performance.now(),accum=0,muted=false,audioCtx=null;
 const DIFF={
  easy:{lives:6,enemy:.72,boss:9,damageInv:120,hp:{walker:1,bat:1,caster:2},shooters:['caster'],shotSpeed:1.75,shotDelay:158},
  normal:{lives:4,enemy:1,boss:12,damageInv:95,hp:{walker:2,bat:2,caster:3},shooters:['bat','caster'],shotSpeed:2.35,shotDelay:120},
@@ -959,7 +960,7 @@ function gateBetween(x1,x2){let lo=Math.min(x1,x2),hi=Math.max(x1,x2);return gat
 function fireEnemy(e){
  let x=e.x+e.w/2,y=e.y+e.h/2;e.shotCount=(e.shotCount||0)+1;let aimGhost=escortActive()&&eurydice&&e.type==='caster'&&e.shotCount%3===0&&!gateBetween(x,eurydice.x+12);let target=aimGhost?eurydice:P,dx=target.x+target.w/2-x,dy=e.type==='walker'?0:target.y+target.h/2-y;
  let len=Math.hypot(dx,dy)||1,sp=cfg.shotSpeed*(e.type==='bat'?.94:1);
- hazards.push({x:x-4,y:y-4,w:8,h:8,vx:dx/len*sp,vy:dy/len*sp,life:155,enemy:true,aimGhost:!!aimGhost});
+ hazards.push({x:x-4,y:y-4,w:8,h:8,vx:dx/len*sp,vy:dy/len*sp,life:155,enemy:true,aimGhost:!!aimGhost,upperGuard:!!e.upperGuard});
  if(e.elite&&chapter>=2){let ang=Math.atan2(dy,dx)+(chapter%2?.28:-.28);hazards.push({x:x-4,y:y-4,w:8,h:8,vx:Math.cos(ang)*sp,vy:Math.sin(ang)*sp,life:155,enemy:true});}
 }
 
@@ -1254,7 +1255,7 @@ function chapterStory(n){let d=CHAPTERS[n],extra=[];
  if(n===5)extra.push(lostEurydice?'HADES: Si vences al Diablo, podrás intentar el último ritual musical. El recuerdo de Eurídice todavía te acompaña.':'EURÍDICE: La luz está cerca. Protege mi espíritu una última vez; no dejes que las llamas nos separen.');
  story([...d.intro,...extra,STAGE_DESIGNS[n].hint+' '+BOSS_HINTS[n]].map(text=>({title:d.name,text,chapter:'CAPÍTULO '+(n+1)+' / 6',art:n})),()=>beginLevel(n));}
 function start(mission=null,alias=''){initAudio();if(mission?.schema==='ma-mission-1'){if(!newClassRun09(mission,alias))return;gradeChoice=classRun09.mission.grade;diffChoice=classRun09.mission.diff;}else{classRun09=null;gradeChoice=$('grade').value;diffChoice=$('difficulty').value;}selectedGrade=gradeChoice;cfg=DIFF[diffChoice];chapter=0;pages=0;upgrades={...SKILL_DEFAULT};freshRPG();recoverExplore(null);clearExploreStage();recoverMagic(null);lostEurydice=false;resetOdyssey();P={life:cfg.lives,maxLife:cfg.lives,shield:0};elapsed=0;camera=0;score=0;correct=0;attempts=0;wrongLog=[];used=new Set;progressMax=0;shake=0;currentQ=null;quizContext=null;completed=false;entrySave=null;if(scoreCurrent)try{music.currentTime=0;}catch{}try{removeCheckpoint100(classKey09())}catch{}
- story([{title:'El canto de Orfeo',text:'Hijo de Calíope y, según una tradición, de Apolo, Orfeo posee una lira capaz de conmover a las piedras, los animales y los dioses.',art:-1},{title:'La pérdida de Eurídice',text:'Una serpiente hiere mortalmente a su amada Eurídice. Orfeo decide descender vivo al reino de los muertos para pedir que le sea devuelta.',art:-2},{title:CHAPTERS[0].name,text:CHAPTERS[0].intro[0]+' '+STAGE_DESIGNS[0].hint+' '+BOSS_HINTS[0]+' Busca también cornisas doradas y muros agrietados: dispara para descubrir pasajes secretos.',chapter:'CAPÍTULO 1 / 6',art:0}],()=>beginLevel(0));}
+ story([{title:'El canto de Orfeo',text:'Hijo de Calíope y, según una tradición, de Apolo, Orfeo posee una lira capaz de conmover a las piedras, los animales y los dioses.',art:-1},{title:'La pérdida de Eurídice',text:'Una serpiente hiere mortalmente a su amada Eurídice. Orfeo decide descender vivo al reino de los muertos para pedir que le sea devuelta.',art:-2},{title:CHAPTERS[0].name,text:CHAPTERS[0].intro[0]+' '+STAGE_DESIGNS[0].hint+' '+BOSS_HINTS[0]+' Busca también cornisas doradas: asciende por las repisas numeradas para llegar a su cima. Dispara a los muros agrietados para descubrir pasajes secretos.',chapter:'CAPÍTULO 1 / 6',art:0}],()=>beginLevel(0));}
 function dropPages(e){for(let i=0;i<e.pages;i++)drops.push({x:e.x+5+i*11,y:e.y+5,w:10,h:13,vx:i?0.7:-0.55,vy:-2.8,on:true});}
 function updateDrops(){for(let c of drops){if(!c.on)continue;let bottom=c.y+c.h;c.vy+=.19;c.x+=c.vx;c.y+=c.vy;let surfaces=[...grounds,...platforms.filter(standable)].filter(r=>c.x+c.w>r.x&&c.x<r.x+r.w&&bottom<=r.y&&c.y+c.h>=r.y&&c.vy>=0).sort((a,b)=>a.y-b.y);if(surfaces.length){c.y=surfaces[0].y-c.h;c.vy=0;c.vx=0;}if(c.y>H+30){c.on=false;continue}if(hit(P,c)||Math.hypot(P.x+P.w/2-c.x-5,P.y+P.h/2-c.y-6)<23){c.on=false;pages++;addResonance(5);fx('coin');burst(c.x,c.y,'#ffe6ad',6);}}}
 const SHOP=[
@@ -1464,7 +1465,7 @@ function finishMusicContext(c,ok){mode='play';show(null);if(!ok&&c.type!=='chest
 function burst(x,y,c,n=8){addVisual08(n>=8?'burst':'dust',x,y,c,n>=18?28:18);for(let i=0;i<n;i++)particles.push({x,y,vx:rnd(-2,2),vy:rnd(-2.2,-.4),life:rnd(16,35),c});}
 function damage(fall=false){if(mode!=='play'||(!fall&&P.inv>0))return;
  if(!fall&&P.shield){P.shield--;P.inv=cfg.damageInv;P.vy=-3;P.x=clamp(P.x-P.face*9,0,END-P.w);fx('shieldBreak');burst(P.x+10,P.y+16,'#7ae9df',24);notice('IMPACTO BLOQUEADO · ESCUDO '+P.shield+'/'+P.shieldMax,130);return;}
- if(P.life===1&&relicOn('obol')&&!obolUsed){obolUsed=true;P.life++;notice('ÓBOLO DE CARONTE · UNA SEGUNDA OPORTUNIDAD',160);}P.life--;fx('hit');shake=10;burst(P.x+10,P.y+16,'#f5a1bb',14);if(P.life<=0){finish(false);return}if(fall){P.x=P.checkpoint;P.y=FLOOR-P.h;P.vy=0;P.vx=0;P.airJumpUsed=false;P.jumpBuffer=0;P.coyote=0;P.support=null;camera=clamp(P.x-130,0,END-W);hazards=[];notice('PUNTO DE CONTROL');}else{P.vy=-4;P.x=clamp(P.x-P.face*12,0,END-P.w);}P.inv=cfg.damageInv;}
+ if(P.life===1&&relicOn('obol')&&!obolUsed){obolUsed=true;P.life++;notice('ÓBOLO DE CARONTE · UNA SEGUNDA OPORTUNIDAD',160);}P.life--;fx('hit');shake=10;burst(P.x+10,P.y+16,'#f5a1bb',14);if(P.life<=0){finish(false);return}if(fall){P.x=P.checkpoint;P.y=FLOOR-P.h;P.vy=0;P.vx=0;P.airJumpUsed=false;P.jumpBuffer=0;P.coyote=0;P.support=null;camera=clamp(P.x-130,0,END-W);cameraY=0;resetUpperAttempt();hazards=[];notice('PUNTO DE CONTROL');}else{P.vy=-4;P.x=clamp(P.x-P.face*12,0,END-P.w);}P.inv=cfg.damageInv;}
 function finish(win){if(mode==='end')return;classReportUpdate09(win?'completed':'gameover',win?6:0);mode='end';show('endMenu');let pct=attempts?Math.round(correct/attempts*100):0;let time=Math.floor(elapsed/60);$('endLabel').textContent=win?'MISIÓN COMPLETADA':'GAME OVER';$('endTitle').textContent=win?(lostEurydice?'¡Eurídice renace!':'¡Juntos bajo el sol!'):'La lira guarda silencio';$('endText').textContent=win?(lostEurydice?'La duda rompió el pacto, pero Orfeo venció al Diablo del Abismo y recuperó a Eurídice. Un final alternativo al mito.':'Orfeo mantuvo su promesa, venció al Diablo del Abismo y salió del Hades junto a Eurídice. Un final alternativo al mito.'):chapter===5?'El Diablo del Abismo ha vencido. Eurídice queda en el reino de los muertos. Puedes reintentar el último capítulo y cambiar el desenlace.':'Capítulo '+(chapter+1)+' · Puedes reintentarlo desde su inicio conservando las compras anteriores.';applyEndingText(win);$('retryLevel').hidden=win||!entrySave;if(win){try{removeCheckpoint100(classKey09())}catch{}}$('stats').innerHTML='<div class="stat">CAPÍTULOS<strong>'+(win?6:chapter)+'/6</strong></div><div class="stat">PÁGINAS RESTANTES<strong>'+pages+'</strong></div><div class="stat">PUNTOS ARCADE<strong>'+score+'</strong></div><div class="stat">ACIERTOS MUSICALES<strong>'+correct+'/'+attempts+'</strong></div><div class="stat">PRECISIÓN MUSICAL<strong>'+pct+'%</strong></div><div class="stat">TIEMPO<strong>'+Math.floor(time/60)+':'+String(time%60).padStart(2,'0')+'</strong></div><div class="stat">SECRETOS<strong>'+(explored.vaults.length+explored.routes.length)+'/12</strong></div><div class="stat">PARTITURA<strong>'+explored.fragments.length+'/6</strong></div><div class="stat">EURÍDICE<strong>'+(chapter<4?'—':endingCode==='reborn'?'A SALVO':lostEurydice?'PERDIDA':eurydiceHP+'/3')+'</strong></div>'+magicSummary();$('review').replaceChildren();if(wrongLog.length){let label=document.createElement('div');label.className='hudnote';label.textContent='REPASA ESTAS RESPUESTAS';let list=document.createElement('ul');list.className='review';wrongLog.slice(-10).forEach(x=>{let li=document.createElement('li');li.textContent=x.q+' → '+x.a;list.appendChild(li)});$('review').append(label,list);}try{let old=Number(localStorage.getItem('ma-record')||0);if(!classRun09&&score>old)localStorage.setItem('ma-record',String(score));}catch{}}
 function step(){
  if(mode!=='play')return;elapsed++;if(messageTimer>0)messageTimer--;if(shake>0)shake--;if(P.inv>0)P.inv--;if(P.cd>0)P.cd--;tickRPG();advanceStage();carryPlatform();
@@ -1475,15 +1476,15 @@ function step(){
  P.x=clamp(P.x+P.vx,0,END-P.w);let oldBottom=P.y+P.h;P.vy+=.41;if(upgrades.feather&&input.jump&&P.vy>2.2)P.vy=2.2;P.y+=P.vy;P.grounded=false;P.support=null;
  if(P.vy>=0){let candidates=[...grounds,...platforms.filter(standable)].filter(r=>P.x+P.w-3>r.x&&P.x+3<r.x+r.w&&oldBottom<=r.y+.2&&P.y+P.h>=r.y).sort((a,b)=>a.y-b.y);if(candidates.length){P.y=candidates[0].y-P.h;P.vy=0;P.grounded=true;P.airJumpUsed=false;landStage(candidates[0]);}}
  if(P.y>H+55){damage(true);if(mode!=='play')return;}
- updateStageHazards();if(mode!=='play')return;followEurydice();
+ updateUpperRoute();updateStageHazards();if(mode!=='play')return;followEurydice();
  for(let g of gates)if(!g.open&&P.x+P.w>=g.x-10&&P.x<g.x+25){P.x=g.x-P.w-10;question({type:'gate',target:g});return}
  if(input.action&&!prevAction){if(exploreAction()){prevAction=input.action;return;}let c=chests.find(c=>!c.used&&Math.abs(P.x+P.w/2-c.x-10)<40&&Math.abs(P.y+P.h-c.y-20)<38);if(c){question({type:'chest',target:c});return}else if(!protectEurydice())notice('ACÉRCATE A UN COFRE O PASAJE',90);}
  prevAction=input.action;
  for(let c of coins)if(c.on&&hit(P,c)){c.on=false;score+=20;addResonance(1.5);fx('coin');burst(c.x,c.y,'#ffde87',5);}
  for(let s of shields)if(s.on&&P.shield<P.shieldMax&&hit(P,s)){P.shield=P.shieldMax;s.on=false;fx('shield');burst(s.x+7,s.y+8,'#75eedf',18);notice('ESCUDO RESTAURADO · '+P.shield+' IMPACTO(S)',145);}updateDrops();collectRelics();exploreCollect();
- for(let e of enemies){if(!e.alive)continue;let active=Math.abs(P.x-e.x)<560;if(!active)continue;
+ for(let e of enemies){if(!e.alive)continue;if(e.upperGuard&&(!exploreRoute?.active||P.y>60||Math.abs(P.y-e.y)>136)){e.charge=0;continue;}let active=Math.abs(P.x-e.x)<560;if(!active)continue;
  e.x+=e.dir*(e.type==='bat'?1.25:e.type==='caster'?.52:.83)*cfg.enemy*slowFactor();if(e.x>e.base+e.range||e.x<e.base-e.range){e.x=clamp(e.x,e.base-e.range,e.base+e.range);e.dir*=-1}
- if(e.type==='bat'){e.phase+=.045*cfg.enemy*slowFactor();e.y=158+Math.sin(e.phase)*37;}
+ if(e.type==='bat'){e.phase+=.045*cfg.enemy*slowFactor();e.y=(e.upperGuard?e.upperY:158)+Math.sin(e.phase)*(e.upperGuard?17:37);}
  if(e.hitFlash>0)e.hitFlash--;
  let distance=Math.abs(P.x+P.w/2-e.x-e.w/2);
  let canShoot=!powerOn('pianissimo')&&cfg.shooters.includes(e.type)&&distance<245&&distance>42&&!gateBetween(P.x+P.w/2,e.x+e.w/2);
@@ -1503,7 +1504,7 @@ function step(){
  if(s.life>0&&bossActive&&boss.alive&&hit(s,boss)){s.life=0;burst(s.x,s.y,boss.shield?'#a1f2c8':'#ffb6a2',7);if(!boss.shield){boss.hp-=(s.dmg??(1+upgrades.power));boss.hitFlash=8;score+=35;fx('coin');if(!boss.phase&&boss.hp<=Math.ceil(boss.max/2)){boss.hp=Math.ceil(boss.max/2);boss.phase=1;boss.shield=true;boss.windup=0;boss.dash=0;hazards=[];question({type:'boss',target:boss});return;}if(boss.hp<=0){boss.alive=false;burst(boss.x+20,boss.y+30,'#ffdf95',48);completeLevel();return;}}}
  }
  shots=shots.filter(s=>s.life>0&&s.x>=0&&s.x<=END+30);
- hazards=hazards.filter(h=>{let ox=h.x+h.w/2;h.x+=h.vx*slowFactor();h.y+=h.vy*slowFactor();h.life--;if(h.life<=0||h.y<33||h.y>H||gateBetween(ox,h.x+h.w/2)||gates.some(g=>!g.open&&h.x<g.x+20&&h.x+h.w>g.x))return false;if(hit(P,h)){if(mode==='play'){if(upgrades.reflect&&P.shield>0&&P.inv<=0){let face=P.face;P.face=h.vx>0?-1:h.vx<0?1:face;createNote(1,0,false,false);P.face=face;}damage();}return false}if(escortActive()&&eurydice&&hit(eurydice,h)&&harmEurydice())return false;return true});
+ hazards=hazards.filter(h=>{let ox=h.x+h.w/2;h.x+=h.vx*slowFactor();h.y+=h.vy*slowFactor();h.life--;if(h.life<=0||(h.upperGuard&&(!exploreRoute?.active||P.y>80))||h.y<(exploreRoute?.active&&!inVault()&&cameraY<0?cameraY-42:33)||h.y>H||gateBetween(ox,h.x+h.w/2)||gates.some(g=>!g.open&&h.x<g.x+20&&h.x+h.w>g.x))return false;if(hit(P,h)){if(mode==='play'){if(upgrades.reflect&&P.shield>0&&P.inv<=0){let face=P.face;P.face=h.vx>0?-1:h.vx<0?1:face;createNote(1,0,false,false);P.face=face;}damage();}return false}if(escortActive()&&eurydice&&hit(eurydice,h)&&harmEurydice())return false;return true});
  particles=particles.filter(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.08;return --p.life>0});
  camera=clamp(camera+(clamp(P.x-145,0,END-W)-camera)*.16,0,END-W);
  progressMax=Math.max(progressMax,P.x);upProgress100();
@@ -1813,10 +1814,10 @@ function story16(art){
 function drawStory(art){story16(art)}
 function draw(){
  ticks++;let cam=mode==='menu'?0:camera;let oldCam=camera;if(mode==='menu')camera=0;
- background16(cam);drawAmbient08(cam);if(inVault())rect(0,30,W,H-30,"#100c2b88");ctx.save();if(shake&&mode==='play'&&effectsEnabled)ctx.translate(Math.round(hash(elapsed*13+shake)*4-2),0);
+ background16(cam);drawAmbient08(cam);let cy=mode==='menu'||inVault()?0:cameraY;drawUpperBackdrop(cam,cy);if(inVault())rect(0,30,W,H-30,"#100c2b88");ctx.save();ctx.translate(0,-Math.round(cy));if(shake&&mode==='play'&&effectsEnabled)ctx.translate(Math.round(hash(elapsed*13+shake)*4-2),0);
  if(!grounds.length){grounds=[{x:0,y:FLOOR,w:395,h:41},{x:459,y:FLOOR,w:336,h:41}];platforms=[{x:170,y:180,w:83,h:10},{x:344,y:193,w:111,h:10}];}
  for(let g of grounds)if(visible100(g.x,g.w,cam)){stone16(g.x-cam,g.y,g.w,g.h);decorateGround(g,cam);}
- for(let p of platforms)drawStagePlatform(p,cam);drawStageHazards(cam);drawRelics(cam);drawExplore(cam);
+ for(let p of platforms)if(p.y-cy>-35&&p.y-cy<H+20)drawStagePlatform(p,cam);drawStageHazards(cam);drawRelics(cam);drawExplore(cam);
  for(let g of gates)drawGate16(g);for(let c of chests)drawChest16(c);
  for(let c of coins){if(c.on&&visible100(c.x,c.w,cam)){let yy=c.y+Math.round(Math.sin(ticks*.07+c.x)*2);note16(c.x-cam,yy,'#ecc875');}}
  for(let s of shields)if(s.on&&visible100(s.x,s.w,cam)){let x=s.x-cam,y=s.y+Math.round(Math.sin(ticks*.065)*2);shield16(x,y,true);rect(x-3,y+6,2,2,'#9bfff2');rect(x+15,y+3,2,2,'#9bfff2');}
@@ -1861,12 +1862,23 @@ const EXPLORE_ZONES=[
  {route:'Las ramas del olvido',vault:'La gruta de las voces',guardian:'Eco de la duda',fragment:'V · La promesa',routeReward:4,wallHp:4},
  {route:'Los pináculos de fuego',vault:'La forja del Abismo',guardian:'Centinela del Tártaro',fragment:'VI · Regreso a la luz',routeReward:5,wallHp:5,skill:true}
 ];
+// Centers are relative to the same safe ground interval used by the original secret.
+// Later chapters require more precision; IV and VI retain their original double-jump requirement.
+// Standard jump: ~87 logical pixels; those two mandatory gaps exceed it.
+const UPPER_ASCENTS=[
+ [[33,184,62],[103,126,54],[168,64,48,'moving'],[97,3,44],[31,-60,46,'crumble'],[105,-124,43,'lift'],[176,-190,62]],
+ [[33,184,60],[104,124,49],[174,62,46,'moving'],[104,0,44,'crumble'],[34,-65,43],[105,-130,42,'lift'],[171,-195,39,'vanish'],[100,-260,60]],
+ [[33,184,58],[102,121,48],[169,55,43,'beat'],[96,-10,40,'moving'],[30,-77,42,'crumble'],[102,-143,40,'beat'],[172,-209,38,'lift'],[100,-276,60]],
+ [[33,184,58],[103,121,47],[170,56,42,'moving'],[99,-11,39,'vanish'],[32,-78,46],[102,-188,42],[171,-253,38,'crumble'],[102,-319,39,'lift'],[170,-385,60]],
+ [[33,184,58],[100,119,46],[170,51,42,'vanish'],[100,-17,39,'moving'],[32,-85,39,'crumble'],[103,-153,42,'beat'],[172,-221,38,'moving'],[102,-289,36,'vanish'],[172,-357,60]],
+ [[8,184,48],[100,120,46],[170,52,40,'moving'],[100,-16,38,'crumble'],[32,-84,38,'beat'],[102,-152,42],[172,-264,42],[102,-333,37,'vanish'],[31,-402,35,'moving'],[103,-471,60]]
+];
 let explored={routes:[],vaults:[],fragments:[]},exploreRoute=null,secretDoor=null,roomContext=null,roomCache=null,vaultPrize=null,mapReturn='pause',mapTravel=false;
 const inVault=()=>!!roomContext;
 const hasExplore=(kind,n=chapter)=>explored[kind].includes(n);
 function markExplore(kind,n=chapter){if(!hasExplore(kind,n))explored[kind].push(n);}
 function recoverExplore(data){let e=data?.explored||{};explored={};for(let k of ['routes','vaults','fragments'])explored[k]=Array.isArray(e[k])?[...new Set(e[k].filter(n=>Number.isInteger(n)&&n>=0&&n<6))]:[];}
-function clearExploreStage(){exploreRoute=null;secretDoor=null;roomContext=null;roomCache=null;vaultPrize=null;}
+function clearExploreStage(){cameraY=0;exploreRoute=null;secretDoor=null;roomContext=null;roomCache=null;vaultPrize=null;}
 function configureExplore(){
  clearExploreStage();
  let z=EXPLORE_ZONES[chapter];
@@ -1888,12 +1900,17 @@ function configureExplore(){
    choices.push({x:g.x+13,score:0});
  }
  let x=choices.sort((a,b)=>b.score-a.score)[0].x;
- let routePlatforms=[{x:x+2,y:184,w:62,h:8,upper:true},{x:x+69,y:143,w:58,h:8,upper:true},{x:x+137,y:z.skill?48:102,w:68,h:8,upper:true}];
- // With double-jump routes, the high balcony's reward remains readable below the HUD.
- if(z.skill){routePlatforms[1].y=172;routePlatforms[2].y=68;}
+ // V1.0.2: a genuine vertical ascent, with an ordered chain of landings.
+ // All ordinary ledges/ground, seal positions and chamber entrances remain unchanged.
+ const specs=UPPER_ASCENTS[chapter];
+ let routePlatforms=specs.map(([center,y,w,kind],i)=>{
+   let p={x:x+center-w/2,y,w,h:8,upper:true,routeStep:i};
+   if(kind)Object.assign(p,{kind,baseX:p.x,baseY:y,phase:(i*37+chapter*19)%120-(chapter===4&&i===7?12:0),active:true,dx:0,dy:0,crack:0,recover:0});
+   return p;
+ });
  platforms.push(...routePlatforms);
- let last=routePlatforms[2];
- exploreRoute={x:last.x+last.w/2-13,y:last.y-20,w:26,h:20,stage:z.route,skill:!!z.skill,claimed:hasExplore('routes'),start:x,platforms:routePlatforms};
+ let last=routePlatforms.at(-1),claimed=hasExplore('routes');
+ exploreRoute={x:last.x+last.w/2-13,y:last.y-20,w:26,h:20,stage:z.route,skill:!!z.skill,claimed,start:x,platforms:routePlatforms,visited:0,active:false};
  // The breakable entrance is a background wall; the main path is never blocked.
  let doorChoices=[];
  for(let g of grounds){if(g.x<400||g.x+g.w>boss.trigger-40)continue;
@@ -1904,12 +1921,70 @@ function configureExplore(){
  let dx=doorChoices.sort((a,b)=>Math.abs(a-END*.68)-Math.abs(b-END*.68))[0];
  if(dx===undefined){let g=grounds.find(g=>g.x>700&&g.x+g.w<boss.trigger&&g.w>140);dx=(g||grounds[1]).x+80;}
  secretDoor={x:dx,y:FLOOR-46,w:32,h:46,hp:z.wallHp,maxHp:z.wallHp,open:hasExplore('vaults')};
+ // Upper-only aerial sentries reuse the existing enemy sprite, damage and shots.
+ // They neither move nor attack on the ordinary path, and award no extra pages.
+ for(let i of (chapter>=3?[3,routePlatforms.length-3]:[4])){
+   let p=routePlatforms[i];spawn(x+109,'bat',57);
+   let e=enemies.at(-1);e.upperGuard=true;e.upperY=p.y-39;e.y=e.upperY;e.pages=0;
+ }
+}
+// An ascent is voluntary. Only the marked ledges count; merely reaching the reward
+// from below, or using a double jump to skip multiple ledges, never grants it.
+function resetUpperAttempt(){
+ if(exploreRoute){exploreRoute.visited=0;exploreRoute.active=false;}
+}
+function updateUpperRoute(){
+ let r=exploreRoute;
+ if(!r||inVault()){cameraY=0;return;}
+ if(P.grounded&&P.support){
+   let i=P.support.routeStep;
+   if(P.support.upper&&Number.isInteger(i)){
+     r.active=true;
+     if(!r.claimed){
+       if(i===r.visited){
+         r.visited++;
+         if(i===0){notice(r.stage.toUpperCase()+' · '+(r.skill?'DOBLE SALTO NECESARIO':'ASCIENDE POR LAS REPISAS'),135);}
+       }else if(i<r.visited-1)r.visited=i+1;
+     }
+   }else if(grounds.includes(P.support)||P.support.y>=135){
+     if(r.active&&!r.claimed&&r.visited>1)notice('RUTA ALTA · VUELVE A INTENTAR LA ASCENSIÓN',90);
+     resetUpperAttempt();
+   }
+ }
+ // Continue tracking a fall until Orfeo returns to the normal height, even if he
+ // drifts beyond the route. An ordinary jump outside the route never pans vertically.
+ if(r.active&&P.y>=120&&(P.x<r.start-60||P.x>r.start+278))resetUpperAttempt();
+ let target=(r.active||cameraY<-.5)?Math.min(0,P.y-105):0;
+ let minY=r.platforms.at(-1).y-164;
+ cameraY=clamp(cameraY+(target-cameraY)*.24,minY,0);
+ if(r.active||cameraY<-.5){
+   // Fast falls must not leave the visible play area; HUD stays in screen space.
+   cameraY=clamp(Math.max(P.y-180,Math.min(cameraY,P.y-58)),minY,0);
+ }
+ if(Math.abs(cameraY)<.5)cameraY=0;
+}
+function drawUpperBackdrop(cam,cy){
+ if(cy>=0)return;
+ const q=ART_COLORS[chapter],fade=Math.min(1,-cy/190);
+ ctx.save();ctx.globalAlpha=.38*fade;rect(0,0,W,H,q[0]);ctx.restore();
+ // Subtle, world-aligned rock strata with slower parallax than the playable ledges.
+ ctx.save();ctx.globalAlpha=.24*fade;
+ for(let row=Math.floor(cy*.55/70)-1;row<=Math.ceil((H+cy*.55)/70)+1;row++){
+   let yy=row*70-cy*.55;
+   for(let col=-1;col<9;col++){
+     let xx=col*76-((cam*.22)%76),seed=row*37+col*13+chapter*91;
+     let h=16+Math.floor(hash(seed)*30);
+     poly([[xx,yy],[xx+34,yy-3],[xx+70,yy+4],[xx+62,yy+h],[xx+24,yy+h+5]],q[1]);
+     rect(xx+9,yy+3,23,1,q[3]);rect(xx+44,yy+13,13,1,q[2]);
+   }
+ }
+ ctx.restore();
 }
 function cloneWorld(){
- return {END,grounds,platforms,gates,chests,coins,shields,enemies,shots,hazards,particles,drops,boss,bossActive,stageTraps,stageFlags,stageChallenges,stageClock,relicItems,progressMax,camera};
+ return {END,grounds,platforms,gates,chests,coins,shields,enemies,shots,hazards,particles,drops,boss,bossActive,stageTraps,stageFlags,stageChallenges,stageClock,relicItems,progressMax,camera,cameraY};
 }
 function installWorld(w){
- ({END,grounds,platforms,gates,chests,coins,shields,enemies,shots,hazards,particles,drops,boss,bossActive,stageTraps,stageFlags,stageChallenges,stageClock,relicItems,progressMax,camera}=w);
+ ({END,grounds,platforms,gates,chests,coins,shields,enemies,shots,hazards,particles,drops,boss,bossActive,stageTraps,stageFlags,stageChallenges,stageClock,relicItems,progressMax,camera,cameraY}=w);
 }
 function enterVault(){
  if(inVault()||!secretDoor?.open||mode!=='play'||Math.abs(P.x+P.w/2-secretDoor.x-secretDoor.w/2)>45||Math.abs(P.y+P.h-FLOOR)>24)return false;
@@ -1933,7 +2008,7 @@ function enterVault(){
   if(vaultPrize.claimed)enemies.forEach(e=>e.alive=false);guard.guardianName=EXPLORE_ZONES[chapter].guardian;
  }
  P.x=39;P.y=FLOOR-P.h;P.vx=P.vy=0;P.face=1;P.checkpoint=35;P.grounded=true;P.support=null;P.airJumpUsed=false;P.inv=Math.max(P.inv,50);
- camera=0;clearInput();notice(EXPLORE_ZONES[chapter].vault.toUpperCase()+' · SALIDA A LA IZQUIERDA',200);return true;
+ camera=0;cameraY=0;clearInput();notice(EXPLORE_ZONES[chapter].vault.toUpperCase()+' · SALIDA A LA IZQUIERDA',200);return true;
 }
 function leaveVault(){
  if(!inVault()||mode!=='play'||P.x>92)return false;
@@ -1941,7 +2016,7 @@ function leaveVault(){
  let saved=roomContext;roomContext=null;installWorld(saved.world);
  // Restore the main world exactly; keep life, power, pages, discoveries and score.
  P.x=saved.x;P.y=saved.y;P.face=saved.face;P.checkpoint=saved.checkpoint;P.vx=P.vy=0;P.grounded=false;P.support=null;P.airJumpUsed=false;P.inv=Math.max(P.inv,65);
- progressMax=saved.progress;camera=clamp(saved.world.camera,0,END-W);clearInput();
+ progressMax=saved.progress;camera=clamp(saved.world.camera,0,END-W);cameraY=saved.world.cameraY||0;clearInput();
  notice('REGRESO AL CAMINO PRINCIPAL',100);return true;
 }
 function exploreAction(){
@@ -1968,8 +2043,8 @@ function exploreCollect(){
   }
   return;
  }
- if(exploreRoute&&!exploreRoute.claimed&&hit(P,exploreRoute)){
-  exploreRoute.claimed=true;markExplore('routes');let reward=EXPLORE_ZONES[chapter].routeReward;pages+=reward;score+=300;addResonance(20);burst(exploreRoute.x+12,exploreRoute.y+10,'#e6d49e',28);fx('ok');notice('RUTA ALTA DESCUBIERTA · +'+reward+' PÁGINAS',155);
+ if(exploreRoute&&!exploreRoute.claimed&&exploreRoute.visited===exploreRoute.platforms.length&&hit(P,exploreRoute)){
+  exploreRoute.claimed=true;markExplore('routes');let reward=EXPLORE_ZONES[chapter].routeReward;pages+=reward;score+=300;addResonance(20);burst(exploreRoute.x+12,exploreRoute.y+10,'#e6d49e',28);fx('ok');notice('¡CIMA ALCANZADA! · +'+reward+' PÁGINAS',155);
  }
 }
 function drawExplore(cam){
@@ -1980,11 +2055,30 @@ function drawExplore(cam){
   }
   return;
  }
- if(exploreRoute&&!exploreRoute.claimed){
-  let x=exploreRoute.x-cam,y=exploreRoute.y;
-  // The fragment is visible at the end of the upper ledges, not on the main path.
-  page16(x+4,y,1.3);page16(x+12,y+4,1);rect(x+11,y-6,3,3,'#f9e5a0');
-  if(Math.abs(P?.x-(exploreRoute.start||0))<225)text(exploreRoute.skill?'RUTA ALTA · DOBLE SALTO':'RUTA ALTA',exploreRoute.start+45-cam,134,'#e9c68a',8,'center');
+ if(exploreRoute){
+  let r=exploreRoute,base=r.platforms[0],x=r.x-cam,y=r.y;
+  // Mark the next required ledge without obscuring its pulse or movement warning.
+  for(let p of r.platforms){
+    let xx=p.x-cam,yy=p.y;
+    if(xx+p.w<0||xx>W||yy-cameraY<-18||yy-cameraY>H+10)continue;
+    let done=r.claimed||p.routeStep<r.visited,next=!r.claimed&&p.routeStep===r.visited;
+    let col=done?'#a3e4c4':next?'#ffde87':'#9586a1';
+    rect(xx+p.w/2-11,yy+2,22,6,'#27202d');
+    text(String(p.routeStep+1),xx+p.w/2,yy+8,col,7,'center');
+    if(next){
+      rect(xx-2,yy-3,3,3,col);rect(xx+p.w-1,yy-3,3,3,col);
+      if(!p.kind)text('↑',xx+p.w/2,yy-7,col,9,'center');
+    }
+  }
+  if(!r.claimed){
+    page16(x+4,y,1.3);page16(x+12,y+4,1);
+    let unlocked=r.visited>=r.platforms.length-1;
+    rect(x+11,y-6,3,3,unlocked?'#f9e5a0':'#ad7f88');
+    text(unlocked?'CIMA':'CIMA · REPISAS',x+13,y-12,unlocked?'#ffe0a2':'#c7afbe',8,'center');
+  }
+  if(Math.abs(P?.x-(r.start||0))<225&&cameraY>-80){
+    text(r.claimed?'RUTA SUPERADA':r.skill?'RUTA ALTA · DOBLE SALTO':'RUTA ALTA ↑',base.x+base.w/2-cam,base.y-18,'#e9c68a',8,'center');
+  }
  }
  if(secretDoor){let d=secretDoor,x=d.x-cam,y=d.y;if(x<-40||x>W)return;
   rect(x-3,y-1,d.w+6,d.h+1,'#302b3d');
@@ -1995,7 +2089,14 @@ function drawExplore(cam){
 function drawExploreHUD(){
  if(!P||mode==='menu')return;
  if(inVault()){rect(116,33,248,15,'#201929');text(EXPLORE_ZONES[chapter].vault.toUpperCase(),240,43,'#e9c98f',8,'center');}
- else {rect(380,33,96,13,'#161522');text('SECRETOS '+(Number(hasExplore('routes'))+Number(hasExplore('vaults')))+ '/2',472,42,'#e3ce9f',8,'right');}
+ else {rect(380,33,96,13,'#161522');text('SECRETOS '+(Number(hasExplore('routes'))+Number(hasExplore('vaults')))+ '/2',472,42,'#e3ce9f',8,'right');
+   let r=exploreRoute;
+   if(r?.active&&!bossActive){
+     rect(115,33,250,17,'#191826');rect(115,49,250,1,'#716048');
+     text(r.claimed?'CIMA SUPERADA · VUELVE AL CAMINO':'RUTA ALTA · REPISAS '+r.visited+'/'+r.platforms.length,240,41,'#ffe0a2',8,'center');
+     if(!r.claimed){rect(122,45,236,2,'#483d49');rect(122,45,236*r.visited/r.platforms.length,2,'#e4bb74');}
+   }
+ }
 }
 function openMap(from=mode,travel=false){
  if(!['pause','market','end','menu'].includes(from))return;
@@ -2165,7 +2266,7 @@ function resetEscortPosition(){eurydice=null;eurydiceInv=0;eurydiceGuard=0;if(es
 function followEurydice(){
  if(!escortActive()){eurydice=null;return;}
  if(eurydiceInv>0)eurydiceInv--;if(eurydiceGuard>0)eurydiceGuard--;
- let tx=Math.max(0,P.x-44),ty=clamp(P.y+4,30,FLOOR-35);
+ let tx=Math.max(0,P.x-44),ty=clamp(P.y+4,exploreRoute?.active?exploreRoute.platforms.at(-1).y-60:30,FLOOR-35);
  if(!eurydice||Math.abs(eurydice.x-tx)>140||P.y>H){eurydice={x:tx,y:ty,w:24,h:35};eurydiceInv=Math.max(80,eurydiceInv);return;}
  eurydice.x+=(tx-eurydice.x)*.18;eurydice.y+=(ty-eurydice.y)*.18;
 }
