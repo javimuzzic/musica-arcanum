@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#141226"><title>Musica Arcanum · V1.0.0</title>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#141226"><title>Musica Arcanum · V1.0.1</title>
 <style>
 :root{color-scheme:dark;--ink:#13101f;--panel:#201b32;--line:#5a456e;--gold:#ffcf77;--mint:#83dfbe;--muted:#bcb2d0;--pink:#fa8daa}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#100f1c;color:#fff4d7;font-family:ui-monospace,SFMono-Regular,Consolas,"Courier New",monospace}body{background:radial-gradient(ellipse at 50% 0,#27213e 0,#100f1c 60%);padding:14px max(10px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));overscroll-behavior:none}button,select{font:inherit}button{cursor:pointer;touch-action:manipulation;color:#fff4d7;background:#302742;border:2px solid #6c5584;padding:9px 13px;border-radius:3px;box-shadow:0 3px #100d18;font-weight:bold}button:hover,button:focus-visible{border-color:var(--gold);outline:0;background:#433453}button:active{transform:translateY(2px);box-shadow:none}button:disabled{opacity:.55;cursor:default}select{background:#211c34;color:#fff4d7;padding:8px;border:1px solid #7b6393;border-radius:2px;max-width:100%}.wrap{max-width:1120px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.brand{font-weight:900;color:var(--gold);letter-spacing:1px;font-size:clamp(12px,2.1vw,19px)}.tools{display:flex;gap:6px;align-items:center}.tools button{padding:7px 9px;font-size:12px}.frame{position:relative;background:#090914;border:3px solid #66517b;box-shadow:0 0 0 4px #1e1830,0 10px 40px #0009;overflow:hidden}.frame canvas{width:100%;display:block;aspect-ratio:16/9;image-rendering:pixelated;background:#17162e;touch-action:none}.scan{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#08071926 0px,#08071926 1px,transparent 1px,transparent 4px);opacity:.28}.overlay{position:absolute;inset:0;background:#0d0b1bd6;display:flex;align-items:center;justify-content:center;padding:12px;z-index:5;overflow:auto}.overlay[hidden]{display:none!important}.panel{width:min(650px,95%);max-height:100%;overflow:auto;background:linear-gradient(150deg,#292139,#1d192c);border:2px solid #a48ac0;box-shadow:5px 5px #090812,inset 0 0 0 3px #34283f;padding:clamp(12px,2.3vw,26px)}.startpanel{text-align:center;background:#16132cea;border:2px solid #c69b6b}.eyebrow{font-size:12px;color:var(--mint);letter-spacing:2px;font-weight:bold;text-transform:uppercase}.game-title{font-size:clamp(32px,6.8vw,82px);font-weight:1000;line-height:.9;letter-spacing:-.07em;margin:12px 0;color:var(--gold);text-shadow:3px 3px #a95f64,6px 6px #40293e,-1px -1px #fff4bc}.game-title span{display:block;color:#ffaf95;font-size:.69em;letter-spacing:.08em;text-shadow:3px 3px #814159,5px 5px #40293e}.subtitle{font-size:clamp(12px,1.8vw,16px);color:#e2c7af;margin:10px 0 16px}.config{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;text-align:left;margin:12px 0}.config label{font-size:12px;display:grid;gap:4px;color:#ded0e8}.primary{background:#a96842;border-color:#ffc986;color:#fff9e6;box-shadow:0 4px #502d2b;padding:12px 22px}.primary:hover{background:#c0804d}.startpanel .help{margin:12px 0 0;font-size:11px;color:#c6bbd1;line-height:1.55}.panel h2{color:var(--gold);font-size:clamp(18px,3vw,29px);margin:7px 0 10px;line-height:1.2}.question{font-size:clamp(14px,2.1vw,19px);font-weight:bold;line-height:1.4;margin:12px 0}.answers{display:grid;gap:7px}.answers button{text-align:left;font-size:clamp(12px,1.6vw,16px);padding:10px;line-height:1.25}.answers button.good{border-color:#82ebbc;background:#205443}.answers button.bad{border-color:#fa8daa;background:#6c3044}.feedback{margin:10px 0;font-size:13px;line-height:1.4;color:#e3def3}.feedback.ok{color:#a5f2c7}.feedback.no{color:#ffb5c5}.foot{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.hudnote{font-size:11px;color:var(--muted);line-height:1.5}.touch{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;touch-action:none;user-select:none;-webkit-user-select:none}.cluster{display:flex;gap:7px}.key{min-width:60px;height:53px;padding:4px 12px;font-size:22px;border-color:#766089;touch-action:none;user-select:none;-webkit-user-select:none}.key small{display:block;font-size:9px;color:#c7bad6;letter-spacing:.7px}.key.pressed{background:#80546c;transform:translateY(2px);box-shadow:none;border-color:#ffc986}.key[data-control=jump]{border-color:#deac67;color:#ffcf77}.key[data-control=shoot]{border-color:#7bb49a;color:#a1e5c7}.key[data-control=action]{font-size:15px;min-width:57px}.bottomline{display:flex;justify-content:space-between;gap:12px;margin:12px 0;color:#a99cb9;font-size:11px;line-height:1.4}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}.stat{border:1px solid #594769;background:#171427;padding:10px;color:#cbbcd9;font-size:12px}.stat strong{display:block;font-size:23px;margin-top:3px;color:var(--mint)}.review{font-size:12px;max-height:100px;overflow:auto;line-height:1.45;color:#d0c3e1}.review li{margin-bottom:4px}.progress{height:7px;background:#302742;margin-top:8px}.progress i{display:block;height:100%;background:#f4c679;width:0%}.soundbtn{padding:6px 10px;font-size:12px;margin:0 0 8px}.pauseactions{display:flex;gap:10px;flex-wrap:wrap}.alert{color:#ffb3cb}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
@@ -269,10 +269,16 @@ html:not(.effects-off) #story:not([hidden]) .panel,html:not(.effects-off) #marke
 #saveWarning100{color:#ffbf91;font-size:12px;line-height:1.4;margin:5px 0}
 @media(max-height:500px){.release-actions{margin-top:5px}.release-actions button{font-size:10px;padding:5px 8px;min-height:30px}}
 
+</style><style>
+/* Bluetooth controller focus, visible only when using a gamepad. */
+.pad-focus{outline:3px solid #fff2a1!important;outline-offset:2px!important;box-shadow:0 0 0 5px #0e171c,0 0 14px #ffe2a975!important;}
+#gamepadStatus{font-size:10px;line-height:1.35;color:#e3c991;margin:6px 0 2px;text-align:center}
+.pad-confirm{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:14px;background:#090e18ed}
+.pad-confirm .panel{max-width:460px;width:100%;text-align:center;max-height:90vh;overflow:auto}
 </style></head>
-<body><main class="wrap"><header class="top"><div class="brand">MUSICA ARCANUM <span style="color:#a99cb9;font-size:10px">V1.0.0</span></div><div class="tools"><button id="mute" data-muted="false" aria-label="Activar o desactivar sonido">SONIDO: SÍ</button><button id="pause" type="button" aria-label="Pausa" aria-pressed="false">PAUSA</button><button id="full" type="button" aria-label="Pantalla completa" aria-pressed="false" title="Pantalla completa (F)"><span id="fullIcon" aria-hidden="true">⛶</span><span id="fullLabel" class="full-label">PANTALLA COMPLETA</span></button></div></header>
+<body><main class="wrap"><header class="top"><div class="brand">MUSICA ARCANUM <span style="color:#a99cb9;font-size:10px">V1.0.1</span></div><div class="tools"><button id="mute" data-muted="false" aria-label="Activar o desactivar sonido">SONIDO: SÍ</button><button id="pause" type="button" aria-label="Pausa" aria-pressed="false">PAUSA</button><button id="full" type="button" aria-label="Pantalla completa" aria-pressed="false" title="Pantalla completa (F)"><span id="fullIcon" aria-hidden="true">⛶</span><span id="fullLabel" class="full-label">PANTALLA COMPLETA</span></button></div></header>
 <div class="frame" id="frame"><canvas id="canvas" width="480" height="270" aria-label="Musica Arcanum: Orfeo y el inframundo"></canvas><div class="scan"></div>
-<section class="overlay" id="menu"><div class="panel startpanel"><div class="eyebrow">Música · arcade de 16 bits</div><div class="game-title">MUSICA<span>ARCANUM</span></div><p class="subtitle">ORFEO · EL DESCENSO A LOS INFIERNOS</p><div class="config"><label>CONTENIDO<select id="grade"><option value="1">1.º ESO · Sonido y lenguaje</option><option value="2">2.º ESO · Música e historia</option><option value="mix">Mixto · Todos los contenidos</option></select></label><label>DIFICULTAD<select id="difficulty"><option value="easy">Aprendiz</option><option value="normal" selected>Arcade</option><option value="hard">Recreativa</option></select></label></div><button class="primary" id="start">NUEVA AVENTURA</button> <button id="continueGame" hidden>CONTINUAR CAMPAÑA</button><button id="codexBtn">EL MITO</button><div class="class-entry"><button id="classEntry" type="button">AULA MUSICAL · PROFESOR Y ALUMNO</button><button type="button" id="continueClass" hidden>CONTINUAR MISIÓN DE AULA</button></div><div class="presentation-settings"><button type="button" id="musicMenu" aria-pressed="true">MÚSICA DE FONDO: SÍ</button><button type="button" id="effectsMenu" aria-pressed="true">EFECTOS VISUALES: SÍ</button></div><p class="help">← → mover · ↑ / espacio saltar · X disparar · E interactuar · C poder musical<br>Resuelve retos de ritmo, oído, melodía y pentagrama. Busca cornisas y muros agrietados.<br>En pantalla táctil, mantén pulsadas varias teclas a la vez.</p><div class="release-actions"><button type="button" id="guideBtn100">GUÍA DE JUEGO</button><button type="button" id="backupBtn100">COPIAS DE SEGURIDAD</button></div><div id="saveWarning100" role="status" hidden></div><div id="record" class="hudnote"></div></div></section>
+<section class="overlay" id="menu"><div class="panel startpanel"><div class="eyebrow">Música · arcade de 16 bits</div><div class="game-title">MUSICA<span>ARCANUM</span></div><p class="subtitle">ORFEO · EL DESCENSO A LOS INFIERNOS</p><div class="config"><label>CONTENIDO<select id="grade"><option value="1">1.º ESO · Sonido y lenguaje</option><option value="2">2.º ESO · Música e historia</option><option value="mix">Mixto · Todos los contenidos</option></select></label><label>DIFICULTAD<select id="difficulty"><option value="easy">Aprendiz</option><option value="normal" selected>Arcade</option><option value="hard">Recreativa</option></select></label></div><button class="primary" id="start">NUEVA AVENTURA</button> <button id="continueGame" hidden>CONTINUAR CAMPAÑA</button><button id="codexBtn">EL MITO</button><div class="class-entry"><button id="classEntry" type="button">AULA MUSICAL · PROFESOR Y ALUMNO</button><button type="button" id="continueClass" hidden>CONTINUAR MISIÓN DE AULA</button></div><div class="presentation-settings"><button type="button" id="musicMenu" aria-pressed="true">MÚSICA DE FONDO: SÍ</button><button type="button" id="effectsMenu" aria-pressed="true">EFECTOS VISUALES: SÍ</button></div><p class="help">← → mover · ↑ / espacio saltar · X disparar · E interactuar · C poder musical<br>Resuelve retos de ritmo, oído, melodía y pentagrama. Busca cornisas y muros agrietados.<br>En pantalla táctil, mantén pulsadas varias teclas a la vez.</p><div class="release-actions"><button type="button" id="guideBtn100">GUÍA DE JUEGO</button><button type="button" id="backupBtn100">COPIAS DE SEGURIDAD</button></div><div id="saveWarning100" role="status" hidden></div><p id="gamepadStatus" role="status" aria-live="polite">Mando Bluetooth: conéctalo y pulsa un botón.</p><div id="record" class="hudnote"></div></div></section>
 <section class="overlay" id="story" hidden><div class="panel"><div class="eyebrow" id="storyChapter"></div><h2 id="storyTitle"></h2><canvas id="storyArt" class="storyart" width="320" height="100" aria-label="Ilustración de la escena"></canvas><p class="storybody" id="storyText"></p><div class="foot"><span class="storyindex" id="storyIndex"></span><button id="storyNext" class="primary">CONTINUAR</button></div></div></section>
 <section class="overlay" id="market" hidden><div class="panel"><div class="eyebrow" id="marketChapter"></div><h2>El mercader de las Musas</h2><p class="hudnote">Especialízate en las ramas de Apolo, Atenea o Hermes. Las páginas son limitadas: elige tus dones.</p><div class="shopbalance" id="balance"></div><div class="rpg-tabs" id="marketTabs" aria-label="Ramas de habilidades"></div><div class="shoplist" id="shopItems"></div><button id="marketInventory" type="button">PODERES Y RELIQUIAS</button><button id="marketMap" type="button">MAPA Y SECRETOS</button><div id="shopStatus" class="shopstatus" aria-live="polite"></div><div class="foot"><span class="hudnote" id="shopLives"></span><button class="primary" id="depart">PROSIGUE →</button></div></div></section>
 <section class="overlay" id="codex" hidden><div class="panel browse-panel"><div class="browse-head"><div class="browse-title"><div class="eyebrow">Cuaderno de las Musas</div><h2>Orfeo y Eurídice</h2></div><div class="browse-actions"><button id="codexBack" type="button" class="primary">VOLVER</button></div></div><div class="browse-content" id="codexScroll" role="region" aria-label="Cuaderno de las Musas" tabindex="0"><p>Orfeo, cantor de origen tracio, es hijo de la musa Calíope. Las tradiciones divergen sobre su padre: Eagro o Apolo. Su música conmovía incluso a los seres inanimados. Tras la muerte de Eurídice por una mordedura de serpiente, desciende al reino de los muertos y persuade a sus soberanos. Puede llevarla consigo si no vuelve la mirada antes de salir. En la tradición más conocida, la duda vence y pierde a Eurídice.</p><p>Esta recreación transforma el poder de la lira en combate, introduce guardianes, mercado y un desafío final del Diablo del Abismo. Es una licencia fantástica: Hades no es el diablo de las tradiciones cristianas, y la posibilidad de rescatar a Eurídice al final es un desenlace alternativo original.</p><p>Fuentes clásicas: <a href="https://ovid.lib.virginia.edu/book10.html" target="_blank" rel="noopener">Ovidio, Metamorfosis X, 1–85</a>; <a href="https://www.theoi.com/Text/Apollodorus1.html" target="_blank" rel="noopener">Pseudo-Apolodoro, Biblioteca I, 3, 2</a>; Virgilio, Geórgicas IV, 453–527.</p></div></div></section>
@@ -324,6 +330,7 @@ html:not(.effects-off) #story:not([hidden]) .panel,html:not(.effects-off) #marke
   <h3>Tu misión</h3><p>Orfeo desciende al Hades para recuperar a Eurídice. Supera los seis capítulos, rompe los sellos musicales, vence a los guardianes y reúne los fragmentos ocultos de la partitura.</p>
   <h3>Controles</h3><div class="class-summary"><div class="class-row"><strong>Mover</strong><span>← / → · A / D · IZQ. / DER.</span></div><div class="class-row"><strong>Saltar</strong><span>↑ / Espacio / W · SALTO</span></div><div class="class-row"><strong>Disparar</strong><span>X / J · NOTA</span></div><div class="class-row"><strong>Interactuar</strong><span>E / K · ACCIÓN</span></div><div class="class-row"><strong>Don musical</strong><span>C · DON</span></div><div class="class-row"><strong>Pausa / pantalla completa</strong><span>P / F · botones superiores</span></div></div>
   <p>En pantallas táctiles puedes mover, saltar y disparar al mismo tiempo. Pulsa salto otra vez en el aire cuando hayas adquirido el Salto de Hermes. Espera el momento oportuno en plataformas móviles, intermitentes y frágiles.</p>
+<h3>Mando Bluetooth · MFi</h3><p>En el iPhone o iPad, enlaza el mando en Ajustes › Bluetooth. Abre el juego en Safari y pulsa un botón del mando para detectarlo. Usa la cruceta o el stick izquierdo para moverte y navegar. A / ✕: salto o aceptar; X / □, R1 o R2: disparar; B / ○: interactuar o volver; Y / △: don; START / Options: pausa o reanudar; SELECT / Share: pantalla completa si el navegador lo permite. En los menús, A cambia la opción del selector, izquierda/derecha ajusta su valor; L1/R1 o stick derecho desplazan los paneles. En los retos rítmicos temporizados pulsa A o X en cada ataque. Si el sonido no se activa, toca una vez la pantalla. Los controles táctiles y el teclado siguen disponibles.</p>
   <h3>Modos de dificultad</h3><div class="class-summary"><p><strong>Aprendiz:</strong> 6 vidas iniciales, una carga de escudo como mínimo al entrar en cada capítulo, ataques más espaciados y más margen para saltar.</p><p><strong>Arcade:</strong> 4 vidas iniciales y dificultad equilibrada.</p><p><strong>Recreativa:</strong> 3 vidas iniciales, enemigos resistentes y ataques más rápidos; margen de salto más breve.</p></div>
   <h3>Música, páginas y reliquias</h3><p>Los sellos y la protección de los jefes se rompen al acertar preguntas o retos de ritmo, oído, pentagrama y melodía. Los errores en sellos permiten otro intento. Vence a enemigos para obtener páginas; canjéalas en el mercado por vida, escudo, mejoras o poderes. Busca rutas elevadas y muros secretos. Usa el mapa y el inventario desde la pausa.</p>
   <h3>Protege a Eurídice</h3><p>Durante el regreso evita girar en las zonas de tentación. El don de protección mediante ACCIÓN consume resonancia; los aciertos musicales recuperan su luz. Si la pierdes, aún queda una última oportunidad en el ritual final.</p>
@@ -933,14 +940,14 @@ document.addEventListener('keydown',()=>{if(scoreBlocked&&scoreScene())syncMusic
 function playExample(q){cancelLessonAudio100();initAudio();if(muted){muted=false;updateMute();}let a=q[5];if(!a)return;let t=0;a.tones.forEach((f,i)=>{let d=a.dur?.[i]||.42;tone(f,d,'sine',.19,t,true);t+=d+.23;});}
 function updateMute(){if(muted)cancelLessonAudio100();$('mute').dataset.muted=String(muted);$('mute').textContent='SONIDO: '+(muted?'NO':'SÍ');syncMusic(true);}
 $('mute').onclick=()=>{initAudio();muted=!muted;updateMute();};
-const touchHeld=new Map(),pointerHeld=new Map(),keyboardHeld=new Set();
+const touchHeld=new Map(),pointerHeld=new Map(),keyboardHeld=new Set(),padHeld=new Set();let padResetSerial=0;
 function refreshInput(){
-  const held=new Set([...touchHeld.values(),...pointerHeld.values(),...Array.from(keyboardHeld,code=>KEY[code])]);
+  const held=new Set([...touchHeld.values(),...pointerHeld.values(),...Array.from(keyboardHeld,code=>KEY[code]),...padHeld]);
   for(const k of Object.keys(input))input[k]=held.has(k);
   document.querySelectorAll('.key').forEach(b=>{if(input[b.dataset.control])b.classList.add('pressed');else b.classList.remove('pressed');});
 }
 function clearInput(){
- touchHeld.clear();pointerHeld.clear();keyboardHeld.clear();refreshInput();prevJump=false;prevAction=false;prevPower=false;if(P){P.jumpBuffer=0;P.coyote=0;}
+ touchHeld.clear();pointerHeld.clear();keyboardHeld.clear();padHeld.clear();padResetSerial++;refreshInput();prevJump=false;prevAction=false;prevPower=false;if(P){P.jumpBuffer=0;P.coyote=0;}
 }
 function show(id){cancelLessonAudio100();drawDirty100=true;accum=0;last=performance.now();['menu','quiz','pauseMenu','endMenu','story','market','codex','inventory','campaignMap','challengePanel','classroom','classReport','guide100','backup100'].forEach(x=>$(x).hidden=x!==id);const scrollId={campaignMap:'mapScroll',inventory:'inventoryScroll',codex:'codexScroll',classroom:'classScroll',classReport:'classReportScroll',guide100:'guideScroll100',backup100:'backupScroll100'}[id];if(scrollId)$(scrollId).scrollTop=0;clearInput();document.documentElement?.classList.toggle('arcade-playing',mode==='play');syncPauseButton();syncMusic();refreshClassButtons09();updateSaveWarning100();}
 function record(){try{$('continueGame').hidden=!readSave();let n=localStorage.getItem('ma-record');$('record').textContent=n?'RÉCORD LOCAL: '+Number(n).toLocaleString('es-ES')+' PTS':'';}catch{}}
@@ -2588,6 +2595,7 @@ function updateJump100(){
 }
 function visible100(x,w=0,cam=camera,margin=35){return x+w>=cam-margin&&x<=cam+W+margin;}
 function loop100(t){
+ gamepadSupport.poll(t);
  let dt=Math.max(0,Math.min(100,t-last));last=t;
  if(document.hidden){accum=0;return requestAnimationFrame(loop);}
  tickMagic(t);let steps=0;
@@ -2725,6 +2733,175 @@ function initRelease100(){
  };
  updateSaveWarning100();
 }
+
+// MFi / Gamepad API — independent of keyboard and multi-touch.
+const gamepadSupport=(()=>{
+ const status=document.getElementById('gamepadStatus');
+ const known=typeof navigator!=='undefined'&&typeof navigator.getGamepads==='function';
+ let active=-1,previous=new Set(),blocked=new Set(),lastMode=null,lastReset=-1;
+ let selected=null,focusRoot=null,usingPad=false,usedInPlay=false,hidden=false,nextRepeat=0,lastDir='',axisX=0,axisY=0,lastStatus='',confirmBox=null;
+ const pauseMode='pause';
+ const labels={a:0,b:1,x:2,y:3,lb:4,rb:5,lt:6,rt:7,select:8,start:9,up:12,down:13,left:14,right:15};
+ const updateStatus=(s)=>{if(status&&s!==lastStatus){status.textContent=s;lastStatus=s;}};
+ function apply(actions){
+  if(actions.size===padHeld.size&&[...actions].every(k=>padHeld.has(k)))return;
+  padHeld.clear();for(const k of actions)padHeld.add(k);refreshInput();
+ }
+ function unselect(){if(selected)selected.classList.remove('pad-focus');selected=null;focusRoot=null;}
+ function reset(){previous.clear();blocked.clear();lastMode=null;lastReset=-1;axisX=axisY=0;lastDir='';nextRepeat=0;apply(new Set());unselect();}
+ function visible(e){
+  if(!e||!e.isConnected||e.closest('[hidden],[inert]')||e.matches(':disabled,[aria-disabled="true"]'))return false;
+  const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&getComputedStyle(e).visibility!=='hidden';
+ }
+ function root(){return confirmBox||Array.from(document.querySelectorAll('.overlay')).find(visible)||null;}
+ function options(r){return r?Array.from(r.querySelectorAll('button,select,input:not([type=hidden]),textarea,[role=button],a[href]')).filter(visible):[];}
+ function scrollHost(r,e){
+  if(!r)return null;
+  for(let n=e?.parentElement;n&&n!==r.parentElement;n=n.parentElement){
+   if(n.scrollHeight>n.clientHeight+3&&/auto|scroll/.test(getComputedStyle(n).overflowY))return n;
+  }
+  return Array.from(r.querySelectorAll('.browse-content,.panel')).find(n=>visible(n)&&n.scrollHeight>n.clientHeight+3&&/auto|scroll/.test(getComputedStyle(n).overflowY))||null;
+ }
+ function reveal(r,e){
+  for(let n=e.parentElement;n&&n!==r.parentElement;n=n.parentElement){
+   if(n.scrollHeight<=n.clientHeight+3||!/auto|scroll/.test(getComputedStyle(n).overflowY))continue;
+   const a=e.getBoundingClientRect(),b=n.getBoundingClientRect();
+   const top=b.top+6,bottom=b.bottom-6;
+   if(a.top<top)n.scrollTop+=a.top-top;else if(a.bottom>bottom)n.scrollTop+=a.bottom-bottom;
+  }
+ }
+ function select(r,e,scroll=true){
+  if(selected!==e){if(selected)selected.classList.remove('pad-focus');selected=e;}
+  focusRoot=r;if(e){e.classList.add('pad-focus');if(scroll)reveal(r,e);}
+ }
+ function ensure(r,list){
+  if(r!==focusRoot||!list.includes(selected)){
+   const old=selected;const preferred=r?.id==='menu'?list.find(e=>e.id==='start'):r?.id==='story'?list.find(e=>e.id==='storyNext'):null;
+   const continuation=old&&r===focusRoot?list.find(e=>/^(CONTINUAR|REANUDAR|OTRO RETO)/i.test(e.textContent.trim())&&(e.classList.contains('primary')||/next/i.test(e.id))):null;
+   select(r,preferred||continuation||list[0]||null);
+  }
+ }
+ function adjust(e,dir){
+  if(e?.tagName==='SELECT'){
+   const opts=[...e.options].map((o,i)=>({o,i})).filter(x=>!x.o.disabled&&!x.o.hidden);
+   let i=opts.findIndex(x=>x.i===e.selectedIndex);if(opts.length){let n=opts[(i+dir+opts.length)%opts.length].i;if(n!==e.selectedIndex){e.selectedIndex=n;e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));}}return true;
+  }
+  if(e?.matches('input[type=range],input[type=number]')){
+   try{dir>0?e.stepUp():e.stepDown();e.dispatchEvent(new Event('input',{bubbles:true}));e.dispatchEvent(new Event('change',{bubbles:true}));}catch{}return true;
+  }
+  return false;
+ }
+ function move(r,list,dir){
+  if(!selected)return;
+  if((dir==='left'||dir==='right')&&adjust(selected,dir==='right'?1:-1))return;
+  const box=selected.getBoundingClientRect(),cx=(box.left+box.right)/2,cy=(box.top+box.bottom)/2;
+  const vertical=dir==='up'||dir==='down',sign=dir==='up'||dir==='left'?-1:1;
+  let best=null,score=Infinity;
+  for(const e of list){if(e===selected)continue;const b=e.getBoundingClientRect(),dx=(b.left+b.right)/2-cx,dy=(b.top+b.bottom)/2-cy;
+   const ahead=(vertical?dy:dx)*sign,side=Math.abs(vertical?dx:dy);if(ahead<5)continue;
+   const s=ahead+side*2.7;if(s<score){score=s;best=e;}
+  }
+  if(best){select(r,best);return;}
+  if(vertical){
+   const scroll=scrollHost(r,selected);if(scroll){const before=scroll.scrollTop;scroll.scrollTop+=sign*Math.max(55,scroll.clientHeight*.65);if(Math.abs(scroll.scrollTop-before)>1)return;}
+  }
+  const i=list.indexOf(selected);if(list.length>1)select(r,list[(i+sign+list.length)%list.length]);
+ }
+ function cancel(r,list){
+  if(confirmBox){closeConfirm();return;}
+  if(mode===pauseMode){pause();return;}
+  const back=list.find(e=>/^(VOLVER(?:$| AL )|REGRESAR(?:$| AL ))/i.test((e.textContent||'').trim()));
+  if(back)back.click();
+ }
+ function closeConfirm(){if(confirmBox){confirmBox.remove();confirmBox=null;unselect();}}
+ function confirmNew(){
+  // ABYLA's existing native confirm is kept for touch/keyboard; pad gets a navigable equivalent.
+  if(confirmBox)return;
+  const box=document.createElement('div');box.className='pad-confirm';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Nueva aventura');
+  box.innerHTML='<div class="panel"><h2>¿Empezar una nueva aventura?</h2><p>Sustituirá el guardado de ABYLA. Puedes exportar una copia antes en Archivo.</p><button type="button" class="primary" data-pad-cancel>CANCELAR</button> <button type="button" data-pad-new>EMPEZAR NUEVA AVENTURA</button></div>';
+  document.body.appendChild(box);confirmBox=box;box.querySelector('[data-pad-cancel]').onclick=closeConfirm;
+  box.querySelector('[data-pad-new]').onclick=()=>{closeConfirm();void 0;};
+  unselect();ensure(box,options(box));
+ }
+ function activate(r,e){
+  if(!visible(e))return;
+  if(e.tagName==='SELECT'||e.matches('input[type=range],input[type=number]')){adjust(e,1);return;}
+  if(e.matches('input:not([type=checkbox],[type=radio],[type=button],[type=submit],[type=file]),textarea')){e.focus();return;}
+  if(false){confirmNew();return;}
+  e.click();
+ }
+ function read(p){
+  const down=new Set(),b=p.buttons||[],axes=p.axes||[];
+  for(const [name,i] of Object.entries(labels)){const item=b[i];if(item&&(item.pressed||item.value>=.55))down.add(name);}
+  // Standard left stick + digital cross. Hysteresis prevents stick drift/flicker.
+  const axis=(v,old)=>v>=((old===1)?.23:.35)?1:v<=-((old===-1)?.23:.35)?-1:0;
+  axisX=axis(Number(axes[0])||0,axisX);axisY=axis(Number(axes[1])||0,axisY);
+  if(axisX<0)down.add('left');if(axisX>0)down.add('right');if(axisY<0)down.add('up');if(axisY>0)down.add('down');
+  if(down.has('left')&&down.has('right')){down.delete('left');down.delete('right');}
+  if(down.has('up')&&down.has('down')){down.delete('up');down.delete('down');}
+  return down;
+ }
+ function poll(t){
+  if(!known){updateStatus('Mando: navegador sin Gamepad API.');return;}
+  if(document.hidden||hidden)return;
+  let devices;try{devices=Array.from(navigator.getGamepads()||[]).filter(p=>p&&p.connected!==false&&p.buttons?.length);}catch{if(active!==-1){active=-1;reset();if(usedInPlay&&mode==='play')pause();usedInPlay=false;}updateStatus('Mando: requiere un navegador compatible y acceso HTTPS.');return;}
+  const p=devices.find(x=>x.index===active)||devices[0];
+  if(!p){
+   if(active!==-1){active=-1;reset();if(usedInPlay&&mode==='play')pause();usedInPlay=false;}
+   updateStatus('Mando Bluetooth: conéctalo y pulsa un botón.');return;
+  }
+  if(active!==p.index){if(active!==-1&&usedInPlay&&mode==='play')pause();active=p.index;reset();usingPad=true;usedInPlay=false;}
+  updateStatus('Mando conectado · '+(p.mapping==='standard'?'controles estándar':'mapeo básico')+' · A aceptar / B volver');
+  const raw=read(p);
+  const scene=mode+(confirmBox?':confirm':'');
+  if(scene!==lastMode||lastReset!==padResetSerial){
+   blocked=new Set(raw);previous=new Set();lastMode=scene;lastReset=padResetSerial;nextRepeat=0;lastDir='';apply(new Set());unselect();
+   if(usingPad&&mode!=='play'){const r=root();if(r)ensure(r,options(r));}
+   return;
+  }
+  for(const k of [...blocked])if(!raw.has(k))blocked.delete(k);
+  const now=new Set([...raw].filter(k=>!blocked.has(k))),prior=previous,edge=k=>now.has(k)&&!prior.has(k);
+  previous=now;
+  if(now.size)usingPad=true;
+  if(edge('start')&&(mode==='play'||mode===pauseMode)){apply(new Set());pause();return;}
+  if(edge('select')){toggleFullscreen();return;}
+  if(mode==='play'){
+   if(now.size&&!usedInPlay){usedInPlay=true;initAudio();}
+   const a=new Set();
+   if(now.has('left'))a.add('left');if(now.has('right'))a.add('right');
+   if(now.has('a')||now.has('lb'))a.add('jump');
+   if(now.has('x')||now.has('rb')||now.has('rt'))a.add('shoot');
+   if(now.has('b'))a.add('action');if(now.has('y'))a.add('power');
+   apply(a);return;
+  }
+  apply(new Set());if(!usingPad)return;
+  const r=root();if(!r){unselect();return;}
+  const list=options(r);ensure(r,list);
+  if(mode==='challenge'&&magic?.kind==='rhythm'&&!magic.visual&&magic.phase==='playing'&&!magic.done){if(edge('a')||edge('x')||edge('rb')||edge('rt'))tapRhythm();return;}
+  if(edge('b')){cancel(r,list);return;}
+  if(edge('a')){activate(r,selected);return;}
+  const dir=['up','down','left','right'].find(k=>now.has(k))||'';
+  if(dir&&(dir!==lastDir||t>=nextRepeat)){
+   move(r,list,dir);nextRepeat=t+(dir===lastDir?105:340);
+  }lastDir=dir;
+  const scroll=scrollHost(r,selected);
+  if(scroll){
+   const stick=Number(p.axes?.[3])||0,amount=(now.has('rb')?10:0)-(now.has('lb')?10:0)+(Math.abs(stick)>.3?stick*13:0);
+   if(amount)scroll.scrollTop+=amount;
+  }
+ }
+ function suspend(){hidden=true;reset();}
+ function resume(){hidden=false;reset();}
+ window.addEventListener('blur',suspend);window.addEventListener('focus',resume);
+ window.addEventListener('pagehide',suspend);window.addEventListener('pageshow',resume);
+ document.addEventListener('visibilitychange',()=>document.hidden?suspend():resume());
+ window.addEventListener('gamepaddisconnected',e=>{
+  if(e.gamepad?.index===active){active=-1;reset();if(usedInPlay&&mode==='play')pause();usedInPlay=false;updateStatus('Mando desconectado. Puedes continuar con teclado o controles táctiles.');}
+ });
+ document.addEventListener('pointerdown',e=>{if(!confirmBox||!confirmBox.contains(e.target)){usingPad=false;unselect();}},true);
+ document.addEventListener('keydown',()=>{usingPad=false;unselect();},true);
+ return {poll};
+})();
 
 initClass09();initRelease100();syncArcadeViewport();syncPauseButton();record();syncPreferences08();syncMusic();requestAnimationFrame(loop);
 </script></body></html>
